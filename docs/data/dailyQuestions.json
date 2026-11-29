@@ -1,59 +1,111 @@
 [
   {
-    "id": "605",
-    "question": "Qui est le dieu japonais de la littérature, de l'éducation et de l'érudition ?",
-    "answer": "Tenjin",
+    "id": "1463",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1963 ?",
+    "answer": "Tom Jones",
     "badAnswers": [
-      "Hachiman",
-      "Jizo",
-      "Shitenno"
-    ],
-    "category": "Mythologie",
-    "difficulty": "normal",
-    "description": "Tenjin est la divinisation de Sugawara-no-Michizane, vénéré pour protéger les étudiants."
-  },
-  {
-    "id": "31",
-    "question": "Qui est le créateur de la saga 'Star Wars' ?",
-    "answer": "George Lucas",
-    "badAnswers": [
-      "Steven Spielberg",
-      "James Cameron",
-      "J.J. Abrams"
-    ],
-    "category": "Divertissement",
-    "difficulty": "facile",
-    "description": "Sorti en 1977, ce premier film réalisé par George Lucas a lancé l'une des franchises cinématographiques les plus lucratives et influentes de l'histoire."
-  },
-  {
-    "id": "1037",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1994 ?",
-    "answer": "Forrest Gump",
-    "badAnswers": [
-      "Pulp Fiction",
-      "Les Évadés",
-      "Le Roi Lion"
+      "Cleopatra",
+      "How the West Was Won",
+      "Lilies of the Field"
     ],
     "category": "Cinéma",
     "difficulty": "normal",
-    "description": "Forrest Gump, réalisé par Robert Zemeckis et avec Tom Hanks, a remporté l'Oscar du meilleur film en 1994, célébré pour son histoire émouvante."
+    "description": "Tom Jones, réalisé par Tony Richardson, a remporté l'Oscar du meilleur film en 1963, une comédie d'aventure basée sur le roman de Henry Fielding."
   },
   {
-    "id": "194",
-    "question": "Quel est le nom de la planète rouge ?",
-    "answer": "Mars",
+    "id": "717",
+    "question": "Dans Harry Potter, quel est le nom de l'elfe de maison libéré par Harry ?",
+    "answer": "Dobby",
     "badAnswers": [
-      "Vénus",
-      "Jupiter",
-      "Saturne"
+      "Kreattur",
+      "Winky",
+      "Hokey"
     ],
-    "category": "Astronomie",
+    "category": "Littérature",
     "difficulty": "facile",
-    "description": "Mars est surnommée la planète rouge en raison de sa surface riche en oxyde de fer, lui donnant une couleur rougeâtre. Vénus, Jupiter et Saturne sont d'autres planètes du système solaire, mais ne sont pas associées à cette couleur."
+    "description": "Dobby est l'elfe de maison libéré par Harry Potter dans La Chambre des secrets en lui offrant une chaussette. Kreattur, Winky et Hokey sont d'autres elfes de maison de la série."
   },
   {
-    "id": "2044",
-    "question": "Quel est le nom du groupe qui a chanté 'I Want You (She's So Heavy)' ?",
+    "id": "1123",
+    "question": "Quelle déesse grecque est associée à l’amour maternel et à la protection des enfants ?",
+    "answer": "Déméter",
+    "badAnswers": [
+      "Aphrodite",
+      "Héra",
+      "Artémis"
+    ],
+    "category": "Mythologie",
+    "difficulty": "normal",
+    "description": "Déméter est la déesse grecque de l’agriculture et de la maternité. Elle est particulièrement connue pour son amour profond envers sa fille Perséphone, ce qui symbolise l’amour maternel dans la mythologie grecque."
+  },
+  {
+    "id": "149",
+    "question": "Quel est l'animal emblématique de l'Australie ?",
+    "answer": "Kangourou",
+    "badAnswers": [
+      "Koala",
+      "Crocodile",
+      "Émeu"
+    ],
+    "category": "Nature",
+    "difficulty": "facile",
+    "description": "Le kangourou, marsupial sauteur, est l'animal emblématique de l'Australie et figure même sur ses armoiries. Le koala, le crocodile et l'émeu sont aussi australiens, mais moins symboliques."
+  },
+  {
+    "id": "1866",
+    "question": "Quel est le nom du groupe qui a chanté 'Pinball Wizard' ?",
+    "answer": "The Who",
+    "badAnswers": [
+      "The Rolling Stones",
+      "The Doors",
+      "Led Zeppelin"
+    ],
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Pinball Wizard', sorti en 1969 par The Who, est une chanson rock tirée de l'opéra rock Tommy."
+  },
+  {
+    "id": "1339",
+    "question": "Quel est la capitale du Honduras ?",
+    "answer": "Tegucigalpa",
+    "badAnswers": [
+      "San Pedro Sula",
+      "La Ceiba",
+      "Comayagua"
+    ],
+    "category": "Géographie",
+    "difficulty": "normal",
+    "description": "Tegucigalpa, capitale du Honduras, est une ville montagneuse connue pour ses églises coloniales et son marché animé."
+  },
+  {
+    "id": "1457",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Tl ?",
+    "answer": "Thallium",
+    "badAnswers": [
+      "Tellure",
+      "Thorium",
+      "Technétium"
+    ],
+    "category": "Science",
+    "difficulty": "difficile",
+    "description": "Le thallium, symbolisé par Tl, est un métal toxique autrefois utilisé dans les poisons et aujourd'hui dans certains appareils électroniques."
+  },
+  {
+    "id": "705",
+    "question": "Quel yōkai farceur est un chien viverrin capable de se transformer ?",
+    "answer": "Tanuki",
+    "badAnswers": [
+      "Kitsune",
+      "Kappa",
+      "Bakeneko"
+    ],
+    "category": "Mythologie",
+    "difficulty": "normal",
+    "description": "Le Tanuki est un animal légendaire farceur, maître de la métamorphose et symbole de chance."
+  },
+  {
+    "id": "2051",
+    "question": "Quel est le nom du groupe qui a chanté 'Golden Slumbers' ?",
     "answer": "The Beatles",
     "badAnswers": [
       "The Rolling Stones",
@@ -62,71 +114,19 @@
     ],
     "category": "Musique",
     "difficulty": "facile",
-    "description": "'I Want You (She's So Heavy)', sorti en 1969 par The Beatles, est une chanson rock intense tirée de l'album Abbey Road."
+    "description": "'Golden Slumbers', sorti en 1969 par The Beatles, est une ballade douce tirée de l'album Abbey Road."
   },
   {
-    "id": "1475",
-    "question": "Quel est le nom de l'élément chimique avec le symbole Ra ?",
-    "answer": "Radium",
+    "id": "1478",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Ac ?",
+    "answer": "Actinium",
     "badAnswers": [
-      "Rhodium",
-      "Ruthénium",
-      "Rubidium"
+      "Aluminium",
+      "Argon",
+      "Astatine"
     ],
     "category": "Science",
-    "difficulty": "normal",
-    "description": "Le radium, symbolisé par Ra, est un élément radioactif découvert par Marie et Pierre Curie, utilisé autrefois en médecine et pour les montres lumineuses."
-  },
-  {
-    "id": "110",
-    "question": "Qui a été surnommé l'entraineur le plus nul du football français depuis Louis XVI?",
-    "answer": "Raymond Domenech",
-    "badAnswers": [
-      "Paul Le Guen",
-      "Pascal Dupraz",
-      "Jocelyn Gourvennec"
-    ],
-    "category": "Sports",
     "difficulty": "difficile",
-    "description": "Raymond Domenech a été critiqué pour ses performances en tant que sélectionneur de l'équipe de France, notamment lors de la Coupe du Monde 2010. Paul Le Guen, Pascal Dupraz et Jocelyn Gourvennec sont d'autres entraîneurs français."
-  },
-  {
-    "id": "873",
-    "question": "Dans Control, quel est le nom de la protagoniste ?",
-    "answer": "Jesse Faden",
-    "badAnswers": [
-      "Emily Pope",
-      "Courtney Hope",
-      "Helen Marshall"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Jesse Faden est la protagoniste de Control, explorant le Bureau Fédéral du Contrôle. Emily Pope et Helen Marshall sont d'autres personnages, et Courtney Hope est l'actrice jouant Jesse."
-  },
-  {
-    "id": "1295",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1992 ?",
-    "answer": "Unforgiven",
-    "badAnswers": [
-      "A Few Good Men",
-      "Scent of a Woman",
-      "Howards End"
-    ],
-    "category": "Cinéma",
-    "difficulty": "normal",
-    "description": "Unforgiven, réalisé par Clint Eastwood, a remporté l'Oscar du meilleur film en 1992, un western revisitant les thèmes de la violence et de la rédemption."
-  },
-  {
-    "id": "1048",
-    "question": "Dans quel jeu vidéo trouve-t-on le personnage Kratos ?",
-    "answer": "God of War",
-    "badAnswers": [
-      "Dante's Inferno",
-      "Devil May Cry",
-      "Bayonetta"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Kratos est le protagoniste brutal de la série God of War, un guerrier spartiate en quête de vengeance contre les dieux de l'Olympe."
+    "description": "L'actinium, symbolisé par Ac, est un élément radioactif utilisé dans la recherche scientifique et les traitements contre le cancer."
   }
 ]
