@@ -1,111 +1,124 @@
 [
   {
-    "id": "1463",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1963 ?",
-    "answer": "Tom Jones",
+    "id": "1697",
+    "question": "Quel est le nom du groupe qui a chanté 'Another Brick in the Wall' ?",
+    "answer": "Pink Floyd",
     "badAnswers": [
-      "Cleopatra",
-      "How the West Was Won",
-      "Lilies of the Field"
-    ],
-    "category": "Cinéma",
-    "difficulty": "normal",
-    "description": "Tom Jones, réalisé par Tony Richardson, a remporté l'Oscar du meilleur film en 1963, une comédie d'aventure basée sur le roman de Henry Fielding."
-  },
-  {
-    "id": "717",
-    "question": "Dans Harry Potter, quel est le nom de l'elfe de maison libéré par Harry ?",
-    "answer": "Dobby",
-    "badAnswers": [
-      "Kreattur",
-      "Winky",
-      "Hokey"
-    ],
-    "category": "Littérature",
-    "difficulty": "facile",
-    "description": "Dobby est l'elfe de maison libéré par Harry Potter dans La Chambre des secrets en lui offrant une chaussette. Kreattur, Winky et Hokey sont d'autres elfes de maison de la série."
-  },
-  {
-    "id": "1123",
-    "question": "Quelle déesse grecque est associée à l’amour maternel et à la protection des enfants ?",
-    "answer": "Déméter",
-    "badAnswers": [
-      "Aphrodite",
-      "Héra",
-      "Artémis"
-    ],
-    "category": "Mythologie",
-    "difficulty": "normal",
-    "description": "Déméter est la déesse grecque de l’agriculture et de la maternité. Elle est particulièrement connue pour son amour profond envers sa fille Perséphone, ce qui symbolise l’amour maternel dans la mythologie grecque."
-  },
-  {
-    "id": "149",
-    "question": "Quel est l'animal emblématique de l'Australie ?",
-    "answer": "Kangourou",
-    "badAnswers": [
-      "Koala",
-      "Crocodile",
-      "Émeu"
-    ],
-    "category": "Nature",
-    "difficulty": "facile",
-    "description": "Le kangourou, marsupial sauteur, est l'animal emblématique de l'Australie et figure même sur ses armoiries. Le koala, le crocodile et l'émeu sont aussi australiens, mais moins symboliques."
-  },
-  {
-    "id": "1866",
-    "question": "Quel est le nom du groupe qui a chanté 'Pinball Wizard' ?",
-    "answer": "The Who",
-    "badAnswers": [
-      "The Rolling Stones",
-      "The Doors",
-      "Led Zeppelin"
+      "Led Zeppelin",
+      "The Who",
+      "Deep Purple"
     ],
     "category": "Musique",
     "difficulty": "facile",
-    "description": "'Pinball Wizard', sorti en 1969 par The Who, est une chanson rock tirée de l'opéra rock Tommy."
+    "description": "'Another Brick in the Wall', sorti en 1979 par Pink Floyd, est une chanson rock tirée de l'album The Wall."
   },
   {
-    "id": "1339",
-    "question": "Quel est la capitale du Honduras ?",
-    "answer": "Tegucigalpa",
+    "id": "211",
+    "question": "Comment s'appelle l'héroïne des jeux Metroid ?",
+    "answer": "Samus Aran",
     "badAnswers": [
-      "San Pedro Sula",
-      "La Ceiba",
-      "Comayagua"
+      "Sheamus",
+      "Darius",
+      "Prepus"
     ],
-    "category": "Géographie",
+    "category": "Jeux vidéo",
     "difficulty": "normal",
-    "description": "Tegucigalpa, capitale du Honduras, est une ville montagneuse connue pour ses églises coloniales et son marché animé."
+    "description": "Samus Aran est la chasseuse de primes protagoniste de 'Metroid', souvent considérée comme la première héroïne de jeu vidéo. Les autres noms sont inventés."
   },
   {
-    "id": "1457",
-    "question": "Quel est le nom de l'élément chimique avec le symbole Tl ?",
-    "answer": "Thallium",
+    "id": "469",
+    "question": "Quel artiste a peint Le Baiser ?",
+    "answer": "Gustav Klimt",
     "badAnswers": [
-      "Tellure",
-      "Thorium",
-      "Technétium"
+      "Edvard Munch",
+      "Egon Schiele",
+      "Marc Chagall"
+    ],
+    "category": "Art",
+    "difficulty": "normal",
+    "description": "Le Baiser (1907–1908) de Gustav Klimt est une œuvre emblématique de l'Art nouveau, représentant un couple enlacé avec des motifs dorés. Munch, Schiele et Chagall sont d'autres artistes modernes, mais n'ont pas peint ce tableau."
+  },
+  {
+    "id": "1473",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Fr ?",
+    "answer": "Francium",
+    "badAnswers": [
+      "Fermium",
+      "Fluor",
+      "Fer"
     ],
     "category": "Science",
     "difficulty": "difficile",
-    "description": "Le thallium, symbolisé par Tl, est un métal toxique autrefois utilisé dans les poisons et aujourd'hui dans certains appareils électroniques."
+    "description": "Le francium, symbolisé par Fr, est un métal alcalin hautement radioactif, découvert par Marguerite Perey en 1939, rarement observé en raison de sa demi-vie courte."
   },
   {
-    "id": "705",
-    "question": "Quel yōkai farceur est un chien viverrin capable de se transformer ?",
-    "answer": "Tanuki",
+    "id": "601",
+    "question": "Dans Pokémon Épée et Bouclier, quel est le Pokémon légendaire associé à l'Épée ?",
+    "answer": "Zacian",
     "badAnswers": [
-      "Kitsune",
-      "Kappa",
-      "Bakeneko"
+      "Zamazenta",
+      "Éthernatos",
+      "Dracaufeu"
     ],
-    "category": "Mythologie",
-    "difficulty": "normal",
-    "description": "Le Tanuki est un animal légendaire farceur, maître de la métamorphose et symbole de chance."
+    "category": "Jeux vidéo",
+    "difficulty": "facile",
+    "description": "Zacian est le Pokémon légendaire associé à l'Épée dans Pokémon Épée, prenant la forme d'un loup avec une épée. Zamazenta est lié au Bouclier, Éthernatos est un autre légendaire, et Dracaufeu est un Pokémon non légendaire."
   },
   {
-    "id": "2051",
-    "question": "Quel est le nom du groupe qui a chanté 'Golden Slumbers' ?",
+    "id": "2109",
+    "question": "Quel est le nom de l'inventeur du premier système de radar météorologique ?",
+    "answer": "David Atlas",
+    "badAnswers": [
+      "Robert Watson-Watt",
+      "Christian Hülsmeyer",
+      "Heinrich Hertz"
+    ],
+    "category": "Technologie",
+    "difficulty": "normal",
+    "description": "David Atlas a développé le premier radar météorologique dans les années 1940, utilisé pour prévoir les tempêtes."
+  },
+  {
+    "id": "1506",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Am ?",
+    "answer": "Américium",
+    "badAnswers": [
+      "Aluminium",
+      "Antimoine",
+      "Argon"
+    ],
+    "category": "Science",
+    "difficulty": "difficile",
+    "description": "L'américium, symbolisé par Am, est un élément radioactif utilisé dans les détecteurs de fumée et les instruments scientifiques."
+  },
+  {
+    "id": "230",
+    "question": "À quelle distance, en moyenne, la Lune se trouve-t-elle de la Terre ?",
+    "answer": "384 400 km",
+    "badAnswers": [
+      "284 400 km",
+      "484 400 km",
+      "584 400 km"
+    ],
+    "category": "Astronomie",
+    "difficulty": "normal",
+    "description": "La distance Terre-Lune moyenne est de 384 400 km (périgée : 363 300 km, apogée : 405 500 km). Les autres valeurs sont incorrectes."
+  },
+  {
+    "id": "2078",
+    "question": "Quel est le nom de l'auteur de 'Pars vite et reviens tard' ?",
+    "answer": "Fred Vargas",
+    "badAnswers": [
+      "Jean-Paul Sartre",
+      "Albert Camus",
+      "André Gide"
+    ],
+    "category": "Livres",
+    "difficulty": "normal",
+    "description": "Fred Vargas a écrit 'Pars vite et reviens tard' (2001), un roman policier mettant en scène le commissaire Adamsberg."
+  },
+  {
+    "id": "1982",
+    "question": "Quel est le nom du groupe qui a chanté 'Here Comes the Sun' ?",
     "answer": "The Beatles",
     "badAnswers": [
       "The Rolling Stones",
@@ -114,19 +127,6 @@
     ],
     "category": "Musique",
     "difficulty": "facile",
-    "description": "'Golden Slumbers', sorti en 1969 par The Beatles, est une ballade douce tirée de l'album Abbey Road."
-  },
-  {
-    "id": "1478",
-    "question": "Quel est le nom de l'élément chimique avec le symbole Ac ?",
-    "answer": "Actinium",
-    "badAnswers": [
-      "Aluminium",
-      "Argon",
-      "Astatine"
-    ],
-    "category": "Science",
-    "difficulty": "difficile",
-    "description": "L'actinium, symbolisé par Ac, est un élément radioactif utilisé dans la recherche scientifique et les traitements contre le cancer."
+    "description": "'Here Comes the Sun', sorti en 1969 par The Beatles, est une chanson optimiste écrite par George Harrison, tirée de l'album Abbey Road."
   }
 ]
