@@ -1,112 +1,60 @@
 [
   {
-    "id": "1697",
-    "question": "Quel est le nom du groupe qui a chanté 'Another Brick in the Wall' ?",
-    "answer": "Pink Floyd",
+    "id": "724",
+    "question": "Quel est le nom de l'auteur de 'Le Procès' ?",
+    "answer": "Franz Kafka",
     "badAnswers": [
-      "Led Zeppelin",
-      "The Who",
-      "Deep Purple"
+      "Albert Camus",
+      "Thomas Mann",
+      "Hermann Hesse"
     ],
-    "category": "Musique",
+    "category": "Littérature",
+    "difficulty": "normal",
+    "description": "Franz Kafka a écrit Le Procès (1925), un roman existentialiste sur l'absurde et la bureaucratie. Camus, Mann et Hesse sont d'autres écrivains, mais n'ont pas écrit ce roman."
+  },
+  {
+    "id": "934",
+    "question": "Quel est le nom collectif pour un groupe de dauphins ?",
+    "answer": "Pod",
+    "badAnswers": [
+      "Baleine",
+      "Banc",
+      "Horde"
+    ],
+    "category": "Animaux",
     "difficulty": "facile",
-    "description": "'Another Brick in the Wall', sorti en 1979 par Pink Floyd, est une chanson rock tirée de l'album The Wall."
+    "description": "Un groupe de dauphins est appelé un 'pod', un terme qui reflète leur nature sociale et leur comportement grégaire. Les autres termes, comme 'banc' ou 'horde', sont utilisés pour d'autres espèces marines."
   },
   {
-    "id": "211",
-    "question": "Comment s'appelle l'héroïne des jeux Metroid ?",
-    "answer": "Samus Aran",
+    "id": "1067",
+    "question": "Quel est le nom de l'élément chimique avec le symbole N ?",
+    "answer": "Azote",
     "badAnswers": [
-      "Sheamus",
-      "Darius",
-      "Prepus"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "normal",
-    "description": "Samus Aran est la chasseuse de primes protagoniste de 'Metroid', souvent considérée comme la première héroïne de jeu vidéo. Les autres noms sont inventés."
-  },
-  {
-    "id": "469",
-    "question": "Quel artiste a peint Le Baiser ?",
-    "answer": "Gustav Klimt",
-    "badAnswers": [
-      "Edvard Munch",
-      "Egon Schiele",
-      "Marc Chagall"
-    ],
-    "category": "Art",
-    "difficulty": "normal",
-    "description": "Le Baiser (1907–1908) de Gustav Klimt est une œuvre emblématique de l'Art nouveau, représentant un couple enlacé avec des motifs dorés. Munch, Schiele et Chagall sont d'autres artistes modernes, mais n'ont pas peint ce tableau."
-  },
-  {
-    "id": "1473",
-    "question": "Quel est le nom de l'élément chimique avec le symbole Fr ?",
-    "answer": "Francium",
-    "badAnswers": [
-      "Fermium",
-      "Fluor",
-      "Fer"
+      "Neon",
+      "Nickel",
+      "Sodium"
     ],
     "category": "Science",
-    "difficulty": "difficile",
-    "description": "Le francium, symbolisé par Fr, est un métal alcalin hautement radioactif, découvert par Marguerite Perey en 1939, rarement observé en raison de sa demi-vie courte."
-  },
-  {
-    "id": "601",
-    "question": "Dans Pokémon Épée et Bouclier, quel est le Pokémon légendaire associé à l'Épée ?",
-    "answer": "Zacian",
-    "badAnswers": [
-      "Zamazenta",
-      "Éthernatos",
-      "Dracaufeu"
-    ],
-    "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "Zacian est le Pokémon légendaire associé à l'Épée dans Pokémon Épée, prenant la forme d'un loup avec une épée. Zamazenta est lié au Bouclier, Éthernatos est un autre légendaire, et Dracaufeu est un Pokémon non légendaire."
+    "description": "L'azote, symbolisé par N, constitue environ 78 % de l'atmosphère terrestre et est essentiel pour la synthèse des protéines dans les organismes vivants."
   },
   {
-    "id": "2109",
-    "question": "Quel est le nom de l'inventeur du premier système de radar météorologique ?",
-    "answer": "David Atlas",
+    "id": "429",
+    "question": "Quel est la capitale de la Russie ?",
+    "answer": "Moscou",
     "badAnswers": [
-      "Robert Watson-Watt",
-      "Christian Hülsmeyer",
-      "Heinrich Hertz"
+      "Saint-Pétersbourg",
+      "Kazan",
+      "Novossibirsk"
     ],
-    "category": "Technologie",
-    "difficulty": "normal",
-    "description": "David Atlas a développé le premier radar météorologique dans les années 1940, utilisé pour prévoir les tempêtes."
+    "category": "Géographie",
+    "difficulty": "facile",
+    "description": "Moscou est la capitale de la Russie, centre politique et culturel abritant le Kremlin et la place Rouge. Saint-Pétersbourg, Kazan et Novossibirsk sont d’autres grandes villes russes, mais pas la capitale."
   },
   {
-    "id": "1506",
-    "question": "Quel est le nom de l'élément chimique avec le symbole Am ?",
-    "answer": "Américium",
-    "badAnswers": [
-      "Aluminium",
-      "Antimoine",
-      "Argon"
-    ],
-    "category": "Science",
-    "difficulty": "difficile",
-    "description": "L'américium, symbolisé par Am, est un élément radioactif utilisé dans les détecteurs de fumée et les instruments scientifiques."
-  },
-  {
-    "id": "230",
-    "question": "À quelle distance, en moyenne, la Lune se trouve-t-elle de la Terre ?",
-    "answer": "384 400 km",
-    "badAnswers": [
-      "284 400 km",
-      "484 400 km",
-      "584 400 km"
-    ],
-    "category": "Astronomie",
-    "difficulty": "normal",
-    "description": "La distance Terre-Lune moyenne est de 384 400 km (périgée : 363 300 km, apogée : 405 500 km). Les autres valeurs sont incorrectes."
-  },
-  {
-    "id": "2078",
-    "question": "Quel est le nom de l'auteur de 'Pars vite et reviens tard' ?",
-    "answer": "Fred Vargas",
+    "id": "2005",
+    "question": "Quel est le nom de l'auteur de 'La Nuit des temps' ?",
+    "answer": "René Barjavel",
     "badAnswers": [
       "Jean-Paul Sartre",
       "Albert Camus",
@@ -114,19 +62,71 @@
     ],
     "category": "Livres",
     "difficulty": "normal",
-    "description": "Fred Vargas a écrit 'Pars vite et reviens tard' (2001), un roman policier mettant en scène le commissaire Adamsberg."
+    "description": "René Barjavel a écrit 'La Nuit des temps' (1968), un roman de science-fiction sur l'amour et une civilisation perdue."
   },
   {
-    "id": "1982",
-    "question": "Quel est le nom du groupe qui a chanté 'Here Comes the Sun' ?",
-    "answer": "The Beatles",
+    "id": "1683",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1940 ?",
+    "answer": "Gone with the Wind",
     "badAnswers": [
-      "The Rolling Stones",
-      "The Who",
-      "The Doors"
+      "Le Magicien d'Oz",
+      "Monsieur Smith au Sénat",
+      "La Chevauchée fantastique"
     ],
-    "category": "Musique",
+    "category": "Cinéma",
     "difficulty": "facile",
-    "description": "'Here Comes the Sun', sorti en 1969 par The Beatles, est une chanson optimiste écrite par George Harrison, tirée de l'album Abbey Road."
+    "description": "Gone with the Wind, réalisé par Victor Fleming, a remporté l'Oscar du meilleur film en 1940, un drame épique sur la guerre de Sécession."
+  },
+  {
+    "id": "1007",
+    "question": "Quel est la capitale de la Mongolie ?",
+    "answer": "Oulan-Bator",
+    "badAnswers": [
+      "Astana",
+      "Bichkek",
+      "Tachkent"
+    ],
+    "category": "Géographie",
+    "difficulty": "normal",
+    "description": "Oulan-Bator est la capitale de la Mongolie, une ville qui combine modernité et traditions nomades, située dans une vallée entourée de montagnes."
+  },
+  {
+    "id": "262",
+    "question": "Quel est le nom du célèbre jeu de société où les joueurs achètent des propriétés ?",
+    "answer": "Monopoly",
+    "badAnswers": [
+      "Risk",
+      "Cluedo",
+      "Scrabble"
+    ],
+    "category": "Jeux de société",
+    "difficulty": "facile",
+    "description": "'Monopoly' est un jeu de société où les joueurs achètent, échangent et développent des propriétés pour gagner de l'argent. Il a été créé par Charles Darrow en 1935 et est devenu l'un des jeux les plus populaires au monde."
+  },
+  {
+    "id": "1427",
+    "question": "Quel est la capitale de la Géorgie (pays) ?",
+    "answer": "Tbilissi",
+    "badAnswers": [
+      "Koutaïssi",
+      "Batoumi",
+      "Gori"
+    ],
+    "category": "Géographie",
+    "difficulty": "facile",
+    "description": "Tbilissi, capitale de la Géorgie, est une ville historique sur la rivière Koura, connue pour ses thermes et son architecture éclectique."
+  },
+  {
+    "id": "863",
+    "question": "Quel est le plus grand crustacé du monde ?",
+    "answer": "Araignée de mer japonaise",
+    "badAnswers": [
+      "Homard américain",
+      "Crabe des cocotiers",
+      "Crevette tigrée"
+    ],
+    "category": "Animaux",
+    "difficulty": "normal",
+    "description": "L'araignée de mer japonaise (Macrocheira kaempferi) est le plus grand crustacé du monde, avec une envergure pouvant atteindre 3,7 mètres pattes étendues. Le homard américain est le plus massif en poids, mais plus petit en taille. Le crabe des cocotiers et la crevette tigrée sont également plus petits."
   }
 ]
