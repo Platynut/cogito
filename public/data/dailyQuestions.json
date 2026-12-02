@@ -1,132 +1,132 @@
 [
   {
-    "id": "724",
-    "question": "Quel est le nom de l'auteur de 'Le Procès' ?",
-    "answer": "Franz Kafka",
+    "id": "516",
+    "question": "Quel est la capitale de l'Inde ?",
+    "answer": "New Delhi",
     "badAnswers": [
-      "Albert Camus",
-      "Thomas Mann",
-      "Hermann Hesse"
+      "Mumbai",
+      "Kolkata",
+      "Chennai"
+    ],
+    "category": "Géographie",
+    "difficulty": "facile",
+    "description": "New Delhi est la capitale de l'Inde, abritant le Parlement et la Porte de l'Inde. C'est une ville planifiée distincte de Delhi. Mumbai, Kolkata et Chennai sont d'autres grandes villes indiennes, mais pas la capitale."
+  },
+  {
+    "id": "1071",
+    "question": "Dans quel jeu vidéo trouve-t-on le personnage Mario ?",
+    "answer": "Super Mario Bros.",
+    "badAnswers": [
+      "The Legend of Zelda",
+      "Donkey Kong",
+      "Metroid"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "facile",
+    "description": "Mario, créé par Nintendo, est le héros de Super Mario Bros., une série de jeux de plateforme emblématiques débutée en 1985."
+  },
+  {
+    "id": "2031",
+    "question": "Quel est le nom du groupe qui a chanté 'Run for Your Life' ?",
+    "answer": "The Beatles",
+    "badAnswers": [
+      "The Rolling Stones",
+      "The Who",
+      "The Doors"
+    ],
+    "category": "Musique",
+    "difficulty": "normal",
+    "description": "'Run for Your Life', sorti en 1965 par The Beatles, est une chanson rock tirée de l'album Rubber Soul."
+  },
+  {
+    "id": "1179",
+    "question": "Quel est le nom du groupe qui a chanté 'Born to Run' ?",
+    "answer": "Bruce Springsteen",
+    "badAnswers": [
+      "Bob Dylan",
+      "Tom Petty",
+      "John Mellencamp"
+    ],
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Born to Run', sorti en 1975 par Bruce Springsteen, est une chanson rock emblématique célébrant la liberté et l'évasion."
+  },
+  {
+    "id": "23",
+    "question": "Qui a écrit 'Le Petit Prince' ?",
+    "answer": "Antoine de Saint-Exupéry",
+    "badAnswers": [
+      "Jules Verne",
+      "Victor Hugo",
+      "Albert Camus"
     ],
     "category": "Littérature",
-    "difficulty": "normal",
-    "description": "Franz Kafka a écrit Le Procès (1925), un roman existentialiste sur l'absurde et la bureaucratie. Camus, Mann et Hesse sont d'autres écrivains, mais n'ont pas écrit ce roman."
-  },
-  {
-    "id": "934",
-    "question": "Quel est le nom collectif pour un groupe de dauphins ?",
-    "answer": "Pod",
-    "badAnswers": [
-      "Baleine",
-      "Banc",
-      "Horde"
-    ],
-    "category": "Animaux",
     "difficulty": "facile",
-    "description": "Un groupe de dauphins est appelé un 'pod', un terme qui reflète leur nature sociale et leur comportement grégaire. Les autres termes, comme 'banc' ou 'horde', sont utilisés pour d'autres espèces marines."
+    "description": "Publié en 1943, ce conte philosophique d’Antoine de Saint-Exupéry est l’une des œuvres françaises les plus célèbres et les plus traduites au monde, avec plus de 300 versions linguistiques.<br />Il aborde des thèmes universels tels que l’amitié, la perte et le sens de la vie."
   },
   {
-    "id": "1067",
-    "question": "Quel est le nom de l'élément chimique avec le symbole N ?",
-    "answer": "Azote",
+    "id": "1651",
+    "question": "Dans quel jeu vidéo trouve-t-on le personnage Rondoudou ?",
+    "answer": "Pokémon",
     "badAnswers": [
-      "Neon",
-      "Nickel",
-      "Sodium"
+      "Super Mario",
+      "The Legend of Zelda",
+      "Kirby"
     ],
-    "category": "Science",
+    "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "L'azote, symbolisé par N, constitue environ 78 % de l'atmosphère terrestre et est essentiel pour la synthèse des protéines dans les organismes vivants."
+    "description": "Rondoudou, Pokémon de type fée, est connu pour endormir ses adversaires avec sa chanson dans la série Pokémon."
   },
   {
-    "id": "429",
-    "question": "Quel est la capitale de la Russie ?",
-    "answer": "Moscou",
+    "id": "1287",
+    "question": "Quel est la capitale de Singapour ?",
+    "answer": "Singapour",
     "badAnswers": [
-      "Saint-Pétersbourg",
-      "Kazan",
-      "Novossibirsk"
+      "Jurong",
+      "Tampines",
+      "Woodlands"
     ],
     "category": "Géographie",
     "difficulty": "facile",
-    "description": "Moscou est la capitale de la Russie, centre politique et culturel abritant le Kremlin et la place Rouge. Saint-Pétersbourg, Kazan et Novossibirsk sont d’autres grandes villes russes, mais pas la capitale."
+    "description": "Singapour, une ville-État, sert également de capitale, connue pour son port, ses gratte-ciel et son rôle de centre financier mondial."
   },
   {
-    "id": "2005",
-    "question": "Quel est le nom de l'auteur de 'La Nuit des temps' ?",
-    "answer": "René Barjavel",
+    "id": "1162",
+    "question": "Quelle est la capitale administrative de la Bolivie ?",
+    "answer": "La Paz",
     "badAnswers": [
-      "Jean-Paul Sartre",
-      "Albert Camus",
-      "André Gide"
-    ],
-    "category": "Livres",
-    "difficulty": "normal",
-    "description": "René Barjavel a écrit 'La Nuit des temps' (1968), un roman de science-fiction sur l'amour et une civilisation perdue."
-  },
-  {
-    "id": "1683",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1940 ?",
-    "answer": "Gone with the Wind",
-    "badAnswers": [
-      "Le Magicien d'Oz",
-      "Monsieur Smith au Sénat",
-      "La Chevauchée fantastique"
-    ],
-    "category": "Cinéma",
-    "difficulty": "facile",
-    "description": "Gone with the Wind, réalisé par Victor Fleming, a remporté l'Oscar du meilleur film en 1940, un drame épique sur la guerre de Sécession."
-  },
-  {
-    "id": "1007",
-    "question": "Quel est la capitale de la Mongolie ?",
-    "answer": "Oulan-Bator",
-    "badAnswers": [
-      "Astana",
-      "Bichkek",
-      "Tachkent"
-    ],
-    "category": "Géographie",
-    "difficulty": "normal",
-    "description": "Oulan-Bator est la capitale de la Mongolie, une ville qui combine modernité et traditions nomades, située dans une vallée entourée de montagnes."
-  },
-  {
-    "id": "262",
-    "question": "Quel est le nom du célèbre jeu de société où les joueurs achètent des propriétés ?",
-    "answer": "Monopoly",
-    "badAnswers": [
-      "Risk",
-      "Cluedo",
-      "Scrabble"
-    ],
-    "category": "Jeux de société",
-    "difficulty": "facile",
-    "description": "'Monopoly' est un jeu de société où les joueurs achètent, échangent et développent des propriétés pour gagner de l'argent. Il a été créé par Charles Darrow en 1935 et est devenu l'un des jeux les plus populaires au monde."
-  },
-  {
-    "id": "1427",
-    "question": "Quel est la capitale de la Géorgie (pays) ?",
-    "answer": "Tbilissi",
-    "badAnswers": [
-      "Koutaïssi",
-      "Batoumi",
-      "Gori"
+      "Sucre",
+      "Santa Cruz",
+      "Cochabamba"
     ],
     "category": "Géographie",
     "difficulty": "facile",
-    "description": "Tbilissi, capitale de la Géorgie, est une ville historique sur la rivière Koura, connue pour ses thermes et son architecture éclectique."
+    "description": "La Paz est la capitale administrative de la Bolivie et la plus haute capitale du monde, située à plus de 3 600 mètres d'altitude."
   },
   {
-    "id": "863",
-    "question": "Quel est le plus grand crustacé du monde ?",
-    "answer": "Araignée de mer japonaise",
+    "id": "748",
+    "question": "Quel est le plus grand reptile terrestre actuel ?",
+    "answer": "Crocodile marin",
     "badAnswers": [
-      "Homard américain",
-      "Crabe des cocotiers",
-      "Crevette tigrée"
+      "Varan de Komodo",
+      "Tortue des Galápagos",
+      "Anaconda vert"
     ],
     "category": "Animaux",
     "difficulty": "normal",
-    "description": "L'araignée de mer japonaise (Macrocheira kaempferi) est le plus grand crustacé du monde, avec une envergure pouvant atteindre 3,7 mètres pattes étendues. Le homard américain est le plus massif en poids, mais plus petit en taille. Le crabe des cocotiers et la crevette tigrée sont également plus petits."
+    "description": "Le crocodile marin est le plus grand reptile terrestre actuel, pouvant atteindre 7 mètres de long. Le varan de Komodo, la tortue des Galápagos et l'anaconda vert sont plus petits."
+  },
+  {
+    "id": "547",
+    "question": "Dans Fortnite, quel est le nom de l'événement final d'une partie de Battle Royale ?",
+    "answer": "Cercle final",
+    "badAnswers": [
+      "Tempête ultime",
+      "Zone finale",
+      "Anneau de feu"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "facile",
+    "description": "Le Cercle final est l'événement final d'une partie de Fortnite Battle Royale, où la tempête se referme complètement, forçant les derniers joueurs à s'affronter. Les autres termes sont fictifs ou incorrects."
   }
 ]
