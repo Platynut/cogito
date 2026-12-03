@@ -1,132 +1,132 @@
 [
   {
-    "id": "516",
-    "question": "Quel est la capitale de l'Inde ?",
-    "answer": "New Delhi",
+    "id": "1291",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1993 ?",
+    "answer": "Schindler's List",
     "badAnswers": [
-      "Mumbai",
-      "Kolkata",
-      "Chennai"
+      "The Piano",
+      "The Fugitive",
+      "In the Name of the Father"
     ],
-    "category": "Géographie",
+    "category": "Cinéma",
     "difficulty": "facile",
-    "description": "New Delhi est la capitale de l'Inde, abritant le Parlement et la Porte de l'Inde. C'est une ville planifiée distincte de Delhi. Mumbai, Kolkata et Chennai sont d'autres grandes villes indiennes, mais pas la capitale."
+    "description": "Schindler's List, réalisé par Steven Spielberg, a remporté l'Oscar du meilleur film en 1993, un drame poignant sur l'Holocauste."
   },
   {
-    "id": "1071",
-    "question": "Dans quel jeu vidéo trouve-t-on le personnage Mario ?",
-    "answer": "Super Mario Bros.",
+    "id": "491",
+    "question": "Quel est le nom du plus grand volcan d'Europe ?",
+    "answer": "Etna",
     "badAnswers": [
-      "The Legend of Zelda",
-      "Donkey Kong",
-      "Metroid"
+      "Vésuve",
+      "Stromboli",
+      "Hekla"
+    ],
+    "category": "Géographie",
+    "difficulty": "normal",
+    "description": "L'Etna, situé en Sicile, Italie, est le plus grand volcan actif d'Europe, culminant à environ 3 326 mètres. Il est connu pour ses fréquentes éruptions. Le Vésuve, Stromboli et Hekla sont d'autres volcans européens, mais plus petits."
+  },
+  {
+    "id": "1643",
+    "question": "Quel est le nom du groupe qui a chanté 'Paranoid Android' ?",
+    "answer": "Radiohead",
+    "badAnswers": [
+      "Oasis",
+      "Blur",
+      "The Verve"
+    ],
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Paranoid Android', sorti en 1997 par Radiohead, est une chanson alternative rock complexe tirée de l'album OK Computer."
+  },
+  {
+    "id": "1798",
+    "question": "Quel est le nom du groupe qui a chanté 'Brown Sugar' ?",
+    "answer": "The Rolling Stones",
+    "badAnswers": [
+      "The Who",
+      "The Doors",
+      "The Kinks"
+    ],
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Brown Sugar', sorti en 1971 par The Rolling Stones, est une chanson rock tirée de l'album Sticky Fingers."
+  },
+  {
+    "id": "864",
+    "question": "Dans Undertale, quel est le nom du premier boss rencontré dans les Ruines ?",
+    "answer": "Toriel",
+    "badAnswers": [
+      "Sans",
+      "Papyrus",
+      "Undyne"
     ],
     "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "Mario, créé par Nintendo, est le héros de Super Mario Bros., une série de jeux de plateforme emblématiques débutée en 1985."
+    "description": "Toriel est le premier boss rencontré dans les Ruines d'Undertale, une figure maternelle. Sans, Papyrus et Undyne sont d'autres personnages rencontrés plus tard."
   },
   {
-    "id": "2031",
-    "question": "Quel est le nom du groupe qui a chanté 'Run for Your Life' ?",
-    "answer": "The Beatles",
+    "id": "1793",
+    "question": "Quel est la capitale du Soudan du Sud ?",
+    "answer": "Djouba",
     "badAnswers": [
-      "The Rolling Stones",
-      "The Who",
-      "The Doors"
+      "Wau",
+      "Malakal",
+      "Bor"
     ],
-    "category": "Musique",
+    "category": "Géographie",
     "difficulty": "normal",
-    "description": "'Run for Your Life', sorti en 1965 par The Beatles, est une chanson rock tirée de l'album Rubber Soul."
+    "description": "Djouba, capitale du Soudan du Sud, est une ville en développement située sur les rives du Nil blanc."
   },
   {
-    "id": "1179",
-    "question": "Quel est le nom du groupe qui a chanté 'Born to Run' ?",
-    "answer": "Bruce Springsteen",
+    "id": "218",
+    "question": "Quelle est la superficie de l’île de la Réunion ?",
+    "answer": "2 512 km²",
     "badAnswers": [
-      "Bob Dylan",
-      "Tom Petty",
-      "John Mellencamp"
+      "992 km²",
+      "2 150 km²",
+      "5 240 km²"
     ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Born to Run', sorti en 1975 par Bruce Springsteen, est une chanson rock emblématique célébrant la liberté et l'évasion."
+    "category": "Géographie",
+    "difficulty": "normal",
+    "description": "La Réunion couvre 2 512 km², soit environ 4 fois Paris. La Corse fait 8 700 km², et Mayotte 374 km²."
   },
   {
-    "id": "23",
-    "question": "Qui a écrit 'Le Petit Prince' ?",
-    "answer": "Antoine de Saint-Exupéry",
+    "id": "724",
+    "question": "Quel est le nom de l'auteur de 'Le Procès' ?",
+    "answer": "Franz Kafka",
     "badAnswers": [
-      "Jules Verne",
-      "Victor Hugo",
-      "Albert Camus"
+      "Albert Camus",
+      "Thomas Mann",
+      "Hermann Hesse"
     ],
     "category": "Littérature",
-    "difficulty": "facile",
-    "description": "Publié en 1943, ce conte philosophique d’Antoine de Saint-Exupéry est l’une des œuvres françaises les plus célèbres et les plus traduites au monde, avec plus de 300 versions linguistiques.<br />Il aborde des thèmes universels tels que l’amitié, la perte et le sens de la vie."
-  },
-  {
-    "id": "1651",
-    "question": "Dans quel jeu vidéo trouve-t-on le personnage Rondoudou ?",
-    "answer": "Pokémon",
-    "badAnswers": [
-      "Super Mario",
-      "The Legend of Zelda",
-      "Kirby"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Rondoudou, Pokémon de type fée, est connu pour endormir ses adversaires avec sa chanson dans la série Pokémon."
-  },
-  {
-    "id": "1287",
-    "question": "Quel est la capitale de Singapour ?",
-    "answer": "Singapour",
-    "badAnswers": [
-      "Jurong",
-      "Tampines",
-      "Woodlands"
-    ],
-    "category": "Géographie",
-    "difficulty": "facile",
-    "description": "Singapour, une ville-État, sert également de capitale, connue pour son port, ses gratte-ciel et son rôle de centre financier mondial."
-  },
-  {
-    "id": "1162",
-    "question": "Quelle est la capitale administrative de la Bolivie ?",
-    "answer": "La Paz",
-    "badAnswers": [
-      "Sucre",
-      "Santa Cruz",
-      "Cochabamba"
-    ],
-    "category": "Géographie",
-    "difficulty": "facile",
-    "description": "La Paz est la capitale administrative de la Bolivie et la plus haute capitale du monde, située à plus de 3 600 mètres d'altitude."
-  },
-  {
-    "id": "748",
-    "question": "Quel est le plus grand reptile terrestre actuel ?",
-    "answer": "Crocodile marin",
-    "badAnswers": [
-      "Varan de Komodo",
-      "Tortue des Galápagos",
-      "Anaconda vert"
-    ],
-    "category": "Animaux",
     "difficulty": "normal",
-    "description": "Le crocodile marin est le plus grand reptile terrestre actuel, pouvant atteindre 7 mètres de long. Le varan de Komodo, la tortue des Galápagos et l'anaconda vert sont plus petits."
+    "description": "Franz Kafka a écrit Le Procès (1925), un roman existentialiste sur l'absurde et la bureaucratie. Camus, Mann et Hesse sont d'autres écrivains, mais n'ont pas écrit ce roman."
   },
   {
-    "id": "547",
-    "question": "Dans Fortnite, quel est le nom de l'événement final d'une partie de Battle Royale ?",
-    "answer": "Cercle final",
+    "id": "1929",
+    "question": "Quel est le nom de l'auteur de 'Belle du Seigneur' ?",
+    "answer": "Albert Cohen",
     "badAnswers": [
-      "Tempête ultime",
-      "Zone finale",
-      "Anneau de feu"
+      "Jean-Paul Sartre",
+      "Albert Camus",
+      "André Gide"
     ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Le Cercle final est l'événement final d'une partie de Fortnite Battle Royale, où la tempête se referme complètement, forçant les derniers joueurs à s'affronter. Les autres termes sont fictifs ou incorrects."
+    "category": "Livres",
+    "difficulty": "normal",
+    "description": "Albert Cohen a écrit 'Belle du Seigneur' (1968), un roman sur l'amour passionnel et ses contradictions."
+  },
+  {
+    "id": "1199",
+    "question": "Quel est le nom de l'auteur de 'Les Fleurs du mal' ?",
+    "answer": "Charles Baudelaire",
+    "badAnswers": [
+      "Paul Verlaine",
+      "Arthur Rimbaud",
+      "Stéphane Mallarmé"
+    ],
+    "category": "Livres",
+    "difficulty": "normal",
+    "description": "Charles Baudelaire a écrit 'Les Fleurs du mal' (1857), un recueil de poèmes symbolistes explorant la beauté, le vice et la modernité."
   }
 ]
