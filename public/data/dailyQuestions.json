@@ -1,132 +1,132 @@
 [
   {
-    "id": "1291",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1993 ?",
-    "answer": "Schindler's List",
+    "id": "1737",
+    "question": "Quel est le nom de l'auteur de 'La Cousine Bette' ?",
+    "answer": "Honoré de Balzac",
     "badAnswers": [
-      "The Piano",
-      "The Fugitive",
-      "In the Name of the Father"
+      "Victor Hugo",
+      "Émile Zola",
+      "Gustave Flaubert"
+    ],
+    "category": "Livres",
+    "difficulty": "normal",
+    "description": "Honoré de Balzac a écrit 'La Cousine Bette' (1846), un roman de la Comédie humaine sur la jalousie et la vengeance."
+  },
+  {
+    "id": "1955",
+    "question": "Quel est le nom de l'inventeur du premier système de lecteur MP3 ?",
+    "answer": "Karlheinz Brandenburg",
+    "badAnswers": [
+      "Steve Jobs",
+      "Tony Fadell",
+      "Jonathan Ive"
+    ],
+    "category": "Technologie",
+    "difficulty": "difficile",
+    "description": "Karlheinz Brandenburg a développé le format MP3 dans les années 1990, révolutionnant la musique numérique."
+  },
+  {
+    "id": "967",
+    "question": "Qui a réalisé le film Scott Pilgrim vs. the World (2010) ?",
+    "answer": "Edgar Wright",
+    "badAnswers": [
+      "Phil Lord",
+      "Chris Miller",
+      "Seth Rogen"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "Edgar Wright, connu pour son style visuel dynamique, a réalisé Scott Pilgrim vs. the World, une adaptation fidèle de la bande dessinée de Bryan Lee O'Malley."
+  },
+  {
+    "id": "1427",
+    "question": "Quel est la capitale de la Géorgie (pays) ?",
+    "answer": "Tbilissi",
+    "badAnswers": [
+      "Koutaïssi",
+      "Batoumi",
+      "Gori"
+    ],
+    "category": "Géographie",
+    "difficulty": "facile",
+    "description": "Tbilissi, capitale de la Géorgie, est une ville historique sur la rivière Koura, connue pour ses thermes et son architecture éclectique."
+  },
+  {
+    "id": "1965",
+    "question": "Quel est le nom du groupe qui a chanté 'While My Guitar Gently Weeps' ?",
+    "answer": "The Beatles",
+    "badAnswers": [
+      "The Rolling Stones",
+      "The Who",
+      "The Doors"
+    ],
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'While My Guitar Gently Weeps', sorti en 1968 par The Beatles, est une chanson rock tirée de l'album The White Album."
+  },
+  {
+    "id": "1087",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 2011 ?",
+    "answer": "The Artist",
+    "badAnswers": [
+      "Hugo",
+      "The Descendants",
+      "Midnight in Paris"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "The Artist, un film muet en noir et blanc réalisé par Michel Hazanavicius, a remporté l'Oscar du meilleur film en 2011, célébrant le cinéma classique."
+  },
+  {
+    "id": "679",
+    "question": "Dans Star Wars, quel est le nom du droïde qui accompagne C-3PO ?",
+    "answer": "R2-D2",
+    "badAnswers": [
+      "BB-8",
+      "D-O",
+      "K-2SO"
     ],
     "category": "Cinéma",
     "difficulty": "facile",
-    "description": "Schindler's List, réalisé par Steven Spielberg, a remporté l'Oscar du meilleur film en 1993, un drame poignant sur l'Holocauste."
+    "description": "R2-D2 est le droïde astromécano qui accompagne C-3PO dans la trilogie originale Star Wars. BB-8, D-O et K-2SO sont d'autres droïdes de la saga."
   },
   {
-    "id": "491",
-    "question": "Quel est le nom du plus grand volcan d'Europe ?",
-    "answer": "Etna",
+    "id": "1854",
+    "question": "Quel est le nom du groupe qui a chanté 'Baba O'Riley' ?",
+    "answer": "The Who",
     "badAnswers": [
-      "Vésuve",
-      "Stromboli",
-      "Hekla"
-    ],
-    "category": "Géographie",
-    "difficulty": "normal",
-    "description": "L'Etna, situé en Sicile, Italie, est le plus grand volcan actif d'Europe, culminant à environ 3 326 mètres. Il est connu pour ses fréquentes éruptions. Le Vésuve, Stromboli et Hekla sont d'autres volcans européens, mais plus petits."
-  },
-  {
-    "id": "1643",
-    "question": "Quel est le nom du groupe qui a chanté 'Paranoid Android' ?",
-    "answer": "Radiohead",
-    "badAnswers": [
-      "Oasis",
-      "Blur",
-      "The Verve"
-    ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Paranoid Android', sorti en 1997 par Radiohead, est une chanson alternative rock complexe tirée de l'album OK Computer."
-  },
-  {
-    "id": "1798",
-    "question": "Quel est le nom du groupe qui a chanté 'Brown Sugar' ?",
-    "answer": "The Rolling Stones",
-    "badAnswers": [
-      "The Who",
+      "The Rolling Stones",
       "The Doors",
-      "The Kinks"
+      "Led Zeppelin"
     ],
     "category": "Musique",
     "difficulty": "facile",
-    "description": "'Brown Sugar', sorti en 1971 par The Rolling Stones, est une chanson rock tirée de l'album Sticky Fingers."
+    "description": "'Baba O'Riley', sorti en 1971 par The Who, est une chanson rock tirée de l'album Who's Next."
   },
   {
-    "id": "864",
-    "question": "Dans Undertale, quel est le nom du premier boss rencontré dans les Ruines ?",
-    "answer": "Toriel",
+    "id": "1662",
+    "question": "Quel est le nom de l'inventeur du premier appareil à rayons X ?",
+    "answer": "Wilhelm Röntgen",
     "badAnswers": [
-      "Sans",
-      "Papyrus",
-      "Undyne"
+      "Marie Curie",
+      "Thomas Edison",
+      "Nikola Tesla"
     ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Toriel est le premier boss rencontré dans les Ruines d'Undertale, une figure maternelle. Sans, Papyrus et Undyne sont d'autres personnages rencontrés plus tard."
-  },
-  {
-    "id": "1793",
-    "question": "Quel est la capitale du Soudan du Sud ?",
-    "answer": "Djouba",
-    "badAnswers": [
-      "Wau",
-      "Malakal",
-      "Bor"
-    ],
-    "category": "Géographie",
+    "category": "Technologie",
     "difficulty": "normal",
-    "description": "Djouba, capitale du Soudan du Sud, est une ville en développement située sur les rives du Nil blanc."
+    "description": "Wilhelm Röntgen a découvert les rayons X en 1895, révolutionnant l'imagerie médicale."
   },
   {
-    "id": "218",
-    "question": "Quelle est la superficie de l’île de la Réunion ?",
-    "answer": "2 512 km²",
+    "id": "1809",
+    "question": "Quel est le nom de l'auteur de 'Le Horla' ?",
+    "answer": "Guy de Maupassant",
     "badAnswers": [
-      "992 km²",
-      "2 150 km²",
-      "5 240 km²"
-    ],
-    "category": "Géographie",
-    "difficulty": "normal",
-    "description": "La Réunion couvre 2 512 km², soit environ 4 fois Paris. La Corse fait 8 700 km², et Mayotte 374 km²."
-  },
-  {
-    "id": "724",
-    "question": "Quel est le nom de l'auteur de 'Le Procès' ?",
-    "answer": "Franz Kafka",
-    "badAnswers": [
-      "Albert Camus",
-      "Thomas Mann",
-      "Hermann Hesse"
-    ],
-    "category": "Littérature",
-    "difficulty": "normal",
-    "description": "Franz Kafka a écrit Le Procès (1925), un roman existentialiste sur l'absurde et la bureaucratie. Camus, Mann et Hesse sont d'autres écrivains, mais n'ont pas écrit ce roman."
-  },
-  {
-    "id": "1929",
-    "question": "Quel est le nom de l'auteur de 'Belle du Seigneur' ?",
-    "answer": "Albert Cohen",
-    "badAnswers": [
-      "Jean-Paul Sartre",
-      "Albert Camus",
-      "André Gide"
+      "Émile Zola",
+      "Victor Hugo",
+      "Gustave Flaubert"
     ],
     "category": "Livres",
     "difficulty": "normal",
-    "description": "Albert Cohen a écrit 'Belle du Seigneur' (1968), un roman sur l'amour passionnel et ses contradictions."
-  },
-  {
-    "id": "1199",
-    "question": "Quel est le nom de l'auteur de 'Les Fleurs du mal' ?",
-    "answer": "Charles Baudelaire",
-    "badAnswers": [
-      "Paul Verlaine",
-      "Arthur Rimbaud",
-      "Stéphane Mallarmé"
-    ],
-    "category": "Livres",
-    "difficulty": "normal",
-    "description": "Charles Baudelaire a écrit 'Les Fleurs du mal' (1857), un recueil de poèmes symbolistes explorant la beauté, le vice et la modernité."
+    "description": "Guy de Maupassant a écrit 'Le Horla' (1887), une nouvelle fantastique sur la peur de l'invisible."
   }
 ]
