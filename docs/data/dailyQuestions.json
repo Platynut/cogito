@@ -1,59 +1,98 @@
 [
   {
-    "id": "1737",
-    "question": "Quel est le nom de l'auteur de 'La Cousine Bette' ?",
-    "answer": "Honoré de Balzac",
+    "id": "87",
+    "question": "Qui a peint 'Le Cri' ?",
+    "answer": "Edvard Munch",
     "badAnswers": [
-      "Victor Hugo",
-      "Émile Zola",
-      "Gustave Flaubert"
+      "Vincent van Gogh",
+      "Pablo Picasso",
+      "Salvador Dalí"
     ],
-    "category": "Livres",
-    "difficulty": "normal",
-    "description": "Honoré de Balzac a écrit 'La Cousine Bette' (1846), un roman de la Comédie humaine sur la jalousie et la vengeance."
+    "category": "Art",
+    "difficulty": "facile",
+    "description": "Cette œuvre expressionniste norvégienne (1893) existe en quatre versions. Elle exprime l'angoisse existentielle, inspirée par un coucher de soleil sanglant."
   },
   {
-    "id": "1955",
-    "question": "Quel est le nom de l'inventeur du premier système de lecteur MP3 ?",
-    "answer": "Karlheinz Brandenburg",
+    "id": "1620",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Ts ?",
+    "answer": "Tennesse",
     "badAnswers": [
-      "Steve Jobs",
-      "Tony Fadell",
-      "Jonathan Ive"
+      "Thallium",
+      "Thulium",
+      "Technétium"
     ],
-    "category": "Technologie",
+    "category": "Science",
     "difficulty": "difficile",
-    "description": "Karlheinz Brandenburg a développé le format MP3 dans les années 1990, révolutionnant la musique numérique."
+    "description": "Le tennesse, symbolisé par Ts, est un élément radioactif synthétique, nommé d'après l'État du Tennessee, utilisé dans la recherche."
   },
   {
-    "id": "967",
-    "question": "Qui a réalisé le film Scott Pilgrim vs. the World (2010) ?",
-    "answer": "Edgar Wright",
+    "id": "825",
+    "question": "Quel scientifique a découvert la loi de la pression des gaz ?",
+    "answer": "Robert Boyle",
     "badAnswers": [
-      "Phil Lord",
-      "Chris Miller",
-      "Seth Rogen"
+      "Jacques Charles",
+      "Joseph Gay-Lussac",
+      "Émile Clapeyron"
     ],
-    "category": "Cinéma",
+    "category": "Science",
     "difficulty": "normal",
-    "description": "Edgar Wright, connu pour son style visuel dynamique, a réalisé Scott Pilgrim vs. the World, une adaptation fidèle de la bande dessinée de Bryan Lee O'Malley."
+    "description": "Robert Boyle a formulé la loi de la pression des gaz (loi de Boyle) au XVIIe siècle, reliant pression et volume. Charles, Gay-Lussac et Clapeyron ont contribué à d'autres lois des gaz."
   },
   {
-    "id": "1427",
-    "question": "Quel est la capitale de la Géorgie (pays) ?",
-    "answer": "Tbilissi",
+    "id": "163",
+    "question": "Qui a été élu 'Personnalité de l’année 2022' par le magazine américain Time ?",
+    "answer": "Volodymyr Zelensky",
     "badAnswers": [
-      "Koutaïssi",
-      "Batoumi",
-      "Gori"
+      "Elon Musk",
+      "Vladimir Poutine",
+      "Kanye West"
+    ],
+    "category": "Politique",
+    "difficulty": "normal",
+    "description": "Volodymyr Zelensky, président ukrainien, a été élu par le Time pour sa résistance lors de l'invasion russe. Elon Musk (Tesla), Poutine et Kanye West étaient également médiatisés mais non primés."
+  },
+  {
+    "id": "1744",
+    "question": "Quel est le nom du groupe qui a chanté 'Master of Puppets' ?",
+    "answer": "Metallica",
+    "badAnswers": [
+      "Guns N' Roses",
+      "Megadeth",
+      "Slayer"
+    ],
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Master of Puppets', sorti en 1986 par Metallica, est une chanson heavy metal tirée de l'album éponyme."
+  },
+  {
+    "id": "921",
+    "question": "Quel est le nom du plus grand glacier d'Asie ?",
+    "answer": "Siachen",
+    "badAnswers": [
+      "Gangotri",
+      "Baltoro",
+      "Zemu"
     ],
     "category": "Géographie",
-    "difficulty": "facile",
-    "description": "Tbilissi, capitale de la Géorgie, est une ville historique sur la rivière Koura, connue pour ses thermes et son architecture éclectique."
+    "difficulty": "difficile",
+    "description": "Le glacier Siachen, dans l'Himalaya, est le plus grand d'Asie, s'étendant sur environ 76 km. Gangotri, Baltoro et Zemu sont d'autres glaciers, mais plus petits."
   },
   {
-    "id": "1965",
-    "question": "Quel est le nom du groupe qui a chanté 'While My Guitar Gently Weeps' ?",
+    "id": "1683",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1940 ?",
+    "answer": "Gone with the Wind",
+    "badAnswers": [
+      "Le Magicien d'Oz",
+      "Monsieur Smith au Sénat",
+      "La Chevauchée fantastique"
+    ],
+    "category": "Cinéma",
+    "difficulty": "facile",
+    "description": "Gone with the Wind, réalisé par Victor Fleming, a remporté l'Oscar du meilleur film en 1940, un drame épique sur la guerre de Sécession."
+  },
+  {
+    "id": "2035",
+    "question": "Quel est le nom du groupe qui a chanté 'What Goes On' ?",
     "answer": "The Beatles",
     "badAnswers": [
       "The Rolling Stones",
@@ -61,72 +100,33 @@
       "The Doors"
     ],
     "category": "Musique",
-    "difficulty": "facile",
-    "description": "'While My Guitar Gently Weeps', sorti en 1968 par The Beatles, est une chanson rock tirée de l'album The White Album."
-  },
-  {
-    "id": "1087",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 2011 ?",
-    "answer": "The Artist",
-    "badAnswers": [
-      "Hugo",
-      "The Descendants",
-      "Midnight in Paris"
-    ],
-    "category": "Cinéma",
     "difficulty": "normal",
-    "description": "The Artist, un film muet en noir et blanc réalisé par Michel Hazanavicius, a remporté l'Oscar du meilleur film en 2011, célébrant le cinéma classique."
+    "description": "'What Goes On', sorti en 1965 par The Beatles, est une chanson country-rock tirée de l'album Rubber Soul."
   },
   {
-    "id": "679",
-    "question": "Dans Star Wars, quel est le nom du droïde qui accompagne C-3PO ?",
-    "answer": "R2-D2",
+    "id": "1807",
+    "question": "Quel est le nom de l'inventeur du premier système de lampe à incandescence pratique ?",
+    "answer": "Thomas Edison",
     "badAnswers": [
-      "BB-8",
-      "D-O",
-      "K-2SO"
-    ],
-    "category": "Cinéma",
-    "difficulty": "facile",
-    "description": "R2-D2 est le droïde astromécano qui accompagne C-3PO dans la trilogie originale Star Wars. BB-8, D-O et K-2SO sont d'autres droïdes de la saga."
-  },
-  {
-    "id": "1854",
-    "question": "Quel est le nom du groupe qui a chanté 'Baba O'Riley' ?",
-    "answer": "The Who",
-    "badAnswers": [
-      "The Rolling Stones",
-      "The Doors",
-      "Led Zeppelin"
-    ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Baba O'Riley', sorti en 1971 par The Who, est une chanson rock tirée de l'album Who's Next."
-  },
-  {
-    "id": "1662",
-    "question": "Quel est le nom de l'inventeur du premier appareil à rayons X ?",
-    "answer": "Wilhelm Röntgen",
-    "badAnswers": [
-      "Marie Curie",
-      "Thomas Edison",
-      "Nikola Tesla"
+      "Humphry Davy",
+      "Nikola Tesla",
+      "George Westinghouse"
     ],
     "category": "Technologie",
-    "difficulty": "normal",
-    "description": "Wilhelm Röntgen a découvert les rayons X en 1895, révolutionnant l'imagerie médicale."
+    "difficulty": "facile",
+    "description": "Thomas Edison a perfectionné la lampe à incandescence en 1879, rendant l'éclairage électrique accessible."
   },
   {
-    "id": "1809",
-    "question": "Quel est le nom de l'auteur de 'Le Horla' ?",
-    "answer": "Guy de Maupassant",
+    "id": "973",
+    "question": "Comment s'appelait le premier ordinateur personnel bulgare ?",
+    "answer": "IMKO-1",
     "badAnswers": [
-      "Émile Zola",
-      "Victor Hugo",
-      "Gustave Flaubert"
+      "Pravetz 82",
+      "Pravetz 8D",
+      "IZOT 1030"
     ],
-    "category": "Livres",
-    "difficulty": "normal",
-    "description": "Guy de Maupassant a écrit 'Le Horla' (1887), une nouvelle fantastique sur la peur de l'invisible."
+    "category": "Informatique",
+    "difficulty": "difficile",
+    "description": "L'IMKO-1, développé dans les années 1970, fut le premier ordinateur personnel bulgare, marquant les débuts de l'informatique dans le pays."
   }
 ]
