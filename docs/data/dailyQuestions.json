@@ -1,132 +1,132 @@
 [
   {
-    "id": "4",
-    "question": "Quel élément chimique a pour symbole 'Fe' ?",
-    "answer": "Fer",
+    "id": "612",
+    "question": "Quel est le plus grand oiseau de proie du monde ?",
+    "answer": "Condor des Andes",
     "badAnswers": [
-      "Fluor",
-      "Francium",
-      "Phosphore"
+      "Aigle harpie",
+      "Vautour royal",
+      "Aigle royal"
     ],
-    "category": "Science",
-    "difficulty": "facile",
-    "description": "Le fer (Fe) est un métal essentiel pour l'hémoglobine. Son symbole vient du latin 'ferrum'."
+    "category": "Animaux",
+    "difficulty": "normal",
+    "description": "Le condor des Andes est le plus grand oiseau de proie, avec une envergure de 3 mètres et des serres puissantes, vivant en Amérique du Sud."
   },
   {
-    "id": "196",
-    "question": "Quel est le nom de la galaxie dans laquelle se trouve la Terre ?",
-    "answer": "Voie lactée",
+    "id": "404",
+    "question": "Quel scientifique a découvert la structure en double hélice de l’ADN ?",
+    "answer": "James Watson",
     "badAnswers": [
-      "Andromède",
-      "Sombrero",
-      "Whirlpool"
+      "Rosalind Franklin",
+      "Gregor Mendel",
+      "Linus Pauling"
+    ],
+    "category": "Science",
+    "difficulty": "normal",
+    "description": "James Watson et Francis Crick ont découvert la structure en double hélice de l’ADN en 1953, une percée majeure en biologie. Rosalind Franklin a fourni des données clés via ses radiographies, Mendel a étudié la génétique, et Pauling a travaillé sur les liaisons chimiques."
+  },
+  {
+    "id": "1817",
+    "question": "Quel est le nom de l'auteur de 'Vingt mille lieues sous les mers' ?",
+    "answer": "Jules Verne",
+    "badAnswers": [
+      "Victor Hugo",
+      "Émile Zola",
+      "Gustave Flaubert"
+    ],
+    "category": "Livres",
+    "difficulty": "facile",
+    "description": "Jules Verne a écrit 'Vingt mille lieues sous les mers' (1870), un roman d'aventure sur le sous-marin Nautilus."
+  },
+  {
+    "id": "1723",
+    "question": "Quel est la capitale du Brunei ?",
+    "answer": "Bandar Seri Begawan",
+    "badAnswers": [
+      "Kuala Belait",
+      "Seria",
+      "Tutong"
+    ],
+    "category": "Géographie",
+    "difficulty": "normal",
+    "description": "Bandar Seri Begawan, capitale du Brunei, est connue pour sa mosquée Omar Ali Saifuddien et son village sur l'eau."
+  },
+  {
+    "id": "1501",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1955 ?",
+    "answer": "Marty",
+    "badAnswers": [
+      "The Rose Tattoo",
+      "Love Is a Many-Splendored Thing",
+      "Mister Roberts"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "Marty, réalisé par Delbert Mann, a remporté l'Oscar du meilleur film en 1955, une comédie dramatique sur un boucher en quête d'amour."
+  },
+  {
+    "id": "668",
+    "question": "Quel est la capitale du Pakistan ?",
+    "answer": "Islamabad",
+    "badAnswers": [
+      "Karachi",
+      "Lahore",
+      "Rawalpindi"
+    ],
+    "category": "Géographie",
+    "difficulty": "facile",
+    "description": "Islamabad est la capitale du Pakistan, une ville planifiée abritant le Parlement. Karachi, Lahore et Rawalpindi sont d'autres grandes villes, mais pas la capitale."
+  },
+  {
+    "id": "689",
+    "question": "Dans Star Wars, quel est le nom de la planète natale de Yoda ?",
+    "answer": "Inconnue",
+    "badAnswers": [
+      "Dagobah",
+      "Coruscant",
+      "Naboo"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "La planète natale de Yoda reste inconnue dans l'univers canonique de Star Wars. Dagobah est où il s'exile, Coruscant est le centre galactique, et Naboo est la planète de Padmé."
+  },
+  {
+    "id": "2113",
+    "question": "Quel est le nom de l'inventeur du premier système de carte mémoire flash ?",
+    "answer": "Fujio Masuoka",
+    "badAnswers": [
+      "Dov Frohman",
+      "Robert Dennard",
+      "Gordon Moore"
+    ],
+    "category": "Informatique",
+    "difficulty": "normal",
+    "description": "Fujio Masuoka a inventé la mémoire flash en 1980 chez Toshiba, une technologie qui a révolutionné le stockage des données dans les appareils modernes."
+  },
+  {
+    "id": "200",
+    "question": "Quel est le nom de la planète la plus proche du Soleil ?",
+    "answer": "Mercure",
+    "badAnswers": [
+      "Vénus",
+      "Mars",
+      "Terre"
     ],
     "category": "Astronomie",
     "difficulty": "facile",
-    "description": "La Terre se situe dans la Voie lactée, une galaxie spirale barrée. Andromède est une autre galaxie, tandis que Sombrero et Whirlpool sont des galaxies spirales distinctes."
+    "description": "Mercure est la planète la plus proche du Soleil, suivie de Vénus, Mars et enfin la Terre. C'est une planète rocheuse sans atmosphère significative."
   },
   {
-    "id": "1875",
-    "question": "Quel est le nom du groupe qui a chanté 'Hey Joe' ?",
-    "answer": "Jimi Hendrix",
+    "id": "771",
+    "question": "Quel artiste a peint Les Ménines ?",
+    "answer": "Diego Vélasquez",
     "badAnswers": [
-      "The Rolling Stones",
-      "The Who",
-      "The Doors"
+      "Francisco Goya",
+      "El Greco",
+      "Bartolomé Esteban Murillo"
     ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Hey Joe', sorti en 1966 par Jimi Hendrix, est une chanson rock tirée de l'album Are You Experienced."
-  },
-  {
-    "id": "749",
-    "question": "Dans The Elder Scrolls V: Skyrim, quel est le nom de la ville principale des Impériaux ?",
-    "answer": "Solitude",
-    "badAnswers": [
-      "Vendeaume",
-      "Faillaise",
-      "Markarth"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Solitude est la ville principale des Impériaux dans The Elder Scrolls V: Skyrim, siège de l'Empire. Vendeaume est la base des Sombrages, et Faillaise et Markarth sont d'autres villes."
-  },
-  {
-    "id": "1835",
-    "question": "Quel est le nom de l'inventeur du premier système de scanner à rayons X ?",
-    "answer": "Godfrey Hounsfield",
-    "badAnswers": [
-      "Wilhelm Röntgen",
-      "Marie Curie",
-      "Raymond Damadian"
-    ],
-    "category": "Médecine",
-    "difficulty": "difficile",
-    "description": "Godfrey Hounsfield a inventé le premier scanner à rayons X (tomographie) en 1971, révolutionnant le diagnostic médical."
-  },
-  {
-    "id": "2147",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1923 ?",
-    "answer": "Aucun Oscar décerné",
-    "badAnswers": [
-      "The Kid",
-      "The Four Horsemen",
-      "Robin Hood"
-    ],
-    "category": "Cinéma",
-    "difficulty": "difficile",
-    "description": "En 1923, les Oscars n'étaient pas encore décernés, la première cérémonie ayant eu lieu en 1929."
-  },
-  {
-    "id": "13",
-    "question": "Qui était le premier président de la Ve République française ?",
-    "answer": "Charles de Gaulle",
-    "badAnswers": [
-      "François Mitterrand",
-      "Georges Pompidou",
-      "Valéry Giscard d'Estaing"
-    ],
-    "category": "Politique",
-    "difficulty": "facile",
-    "description": "Élu en 1958 après la crise algérienne, Charles de Gaulle établit le système semi-présidentiel toujours en vigueur."
-  },
-  {
-    "id": "1064",
-    "question": "Dans quel jeu vidéo trouve-t-on le personnage Sonic ?",
-    "answer": "Sonic the Hedgehog",
-    "badAnswers": [
-      "Super Mario",
-      "Crash Bandicoot",
-      "Spyro the Dragon"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Sonic, créé par Sega, est le héros rapide de la série Sonic the Hedgehog, luttant contre le Dr. Robotnik pour sauver ses amis."
-  },
-  {
-    "id": "1655",
-    "question": "Quel est le nom de l'inventeur du premier ascenseur électrique ?",
-    "answer": "Elisha Otis",
-    "badAnswers": [
-      "Thomas Edison",
-      "George Westinghouse",
-      "Nikola Tesla"
-    ],
-    "category": "Histoire",
+    "category": "Art",
     "difficulty": "normal",
-    "description": "Elisha Otis a inventé le premier ascenseur électrique avec un frein de sécurité en 1852, rendant les gratte-ciel possibles."
-  },
-  {
-    "id": "765",
-    "question": "Quel est le nom du dieu grec des enfers ?",
-    "answer": "Hadès",
-    "badAnswers": [
-      "Zeus",
-      "Poséidon",
-      "Arès"
-    ],
-    "category": "Mythologie",
-    "difficulty": "facile",
-    "description": "Hadès est le dieu grec des enfers, régnant sur le monde souterrain. Zeus est le dieu du ciel, Poséidon de la mer, et Arès de la guerre."
+    "description": "Les Ménines (1656) de Diego Vélasquez est une peinture baroque complexe représentant la cour espagnole. Goya, El Greco et Murillo sont d'autres peintres espagnols, mais n'ont pas peint ce tableau."
   }
 ]
