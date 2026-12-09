@@ -1,132 +1,132 @@
 [
   {
-    "id": "1471",
-    "question": "Quel est le nom de l'inventeur du premier stéthoscope ?",
-    "answer": "René Laennec",
+    "id": "107",
+    "question": "Quel homme politique français a été condamné en 2022 pour violences conjugales ?",
+    "answer": "Adrien Quatennens",
     "badAnswers": [
-      "Edward Jenner",
-      "Louis Pasteur",
-      "Joseph Lister"
+      "Eric Ciotti",
+      "Damien Abad",
+      "Gérald Darmanin"
     ],
-    "category": "Médecine",
+    "category": "Politique",
     "difficulty": "normal",
-    "description": "René Laennec a inventé le stéthoscope en 1816, permettant aux médecins d'écouter les sons internes du corps pour diagnostiquer les maladies."
+    "description": "Adrien Quatennens, député français, a été condamné en 2022 pour violences conjugales. Eric Ciotti, Damien Abad et Gérald Darmanin sont d'autres hommes politiques français non concernés par cette condamnation."
   },
   {
-    "id": "1296",
-    "question": "Quel est le nom de l'élément chimique avec le symbole Xe ?",
-    "answer": "Xénon",
+    "id": "103",
+    "question": "Quel est le point culminant de la France métropolitaine ?",
+    "answer": "Le Mont Blanc",
     "badAnswers": [
-      "Krypton",
-      "Radon",
-      "Argon"
-    ],
-    "category": "Science",
-    "difficulty": "normal",
-    "description": "Le xénon, symbolisé par Xe, est un gaz noble utilisé dans les lampes à décharge et les propulseurs ioniques pour satellites."
-  },
-  {
-    "id": "1303",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1990 ?",
-    "answer": "Dances with Wolves",
-    "badAnswers": [
-      "Goodfellas",
-      "Awakenings",
-      "Ghost"
-    ],
-    "category": "Cinéma",
-    "difficulty": "normal",
-    "description": "Dances with Wolves, réalisé par Kevin Costner, a remporté l'Oscar du meilleur film en 1990, une épopée sur la vie des Lakotas dans l'Ouest américain."
-  },
-  {
-    "id": "2095",
-    "question": "Quel est le nom de l'inventeur du premier système de modem ?",
-    "answer": "Dale Heatherington",
-    "badAnswers": [
-      "Dennis Hayes",
-      "Vinton Cerf",
-      "Ray Tomlinson"
-    ],
-    "category": "Informatique",
-    "difficulty": "normal",
-    "description": "Dale Heatherington a co-développé, avec Dennis Hayes, le premier modem commercial dans les années 1970, permettant la transmission de données via les lignes téléphoniques."
-  },
-  {
-    "id": "325",
-    "question": "Quel est le plus grand lac du monde ?",
-    "answer": "Mer Caspienne",
-    "badAnswers": [
-      "Lac Supérieur",
-      "Lac Victoria",
-      "Lac Tanganyika"
+      "Le Pic du Midi",
+      "Le Puy de Dôme",
+      "Le Mont Ventoux"
     ],
     "category": "Géographie",
-    "difficulty": "difficile",
-    "description": "La mer Caspienne est le plus grand lac du monde en superficie, couvrant environ 371 000 km². Bien qu'elle soit appelée 'mer', elle est en réalité un lac salé. Le lac Supérieur est le plus grand lac d'eau douce, tandis que le lac Victoria est le plus grand lac d'Afrique."
-  },
-  {
-    "id": "260",
-    "question": "Quel est le nom du personnage principal de la série 'Breaking Bad' ?",
-    "answer": "Walter White",
-    "badAnswers": [
-      "Jesse Pinkman",
-      "Saul Goodman",
-      "Gus Fring"
-    ],
-    "category": "Séries",
     "difficulty": "facile",
-    "description": "'Breaking Bad' suit Walter White, un professeur de chimie devenu fabricant de méthamphétamine après un diagnostic de cancer. Jesse Pinkman est son ancien élève associé, Saul Goodman leur avocat."
+    "description": "Le Mont Blanc, culminant à 4 808 mètres, est le plus haut sommet des Alpes et de la France métropolitaine. Les autres montagnes sont moins élevées."
   },
   {
-    "id": "15",
-    "question": "Qui est le créateur de Mario ?",
-    "answer": "Shigeru Miyamoto",
+    "id": "607",
+    "question": "Quel artiste a peint La Persistance de la mémoire ?",
+    "answer": "Salvador Dalí",
     "badAnswers": [
-      "Hideo Kojima",
-      "Satoshi Tajiri",
-      "Yuji Naka"
+      "Pablo Picasso",
+      "Joan Miró",
+      "Max Ernst"
     ],
-    "category": "Divertissement",
-    "difficulty": "normal",
-    "description": "Ce game designer légendaire nommé Shigeru Miyamoto a aussi créé Donkey Kong, Zelda et de nombreuses franchises Nintendo."
+    "category": "Art",
+    "difficulty": "facile",
+    "description": "La Persistance de la mémoire (1931) de Salvador Dalí est une peinture surréaliste célèbre pour ses montres molles. Picasso, Miró et Ernst sont d'autres artistes modernes, mais n'ont pas peint ce tableau."
   },
   {
-    "id": "716",
-    "question": "Quel vieil homme yōkai s'invite chez les gens comme s'il était chez lui ?",
-    "answer": "Nurarihyon",
+    "id": "1784",
+    "question": "Quel est la capitale de la Namibie ?",
+    "answer": "Windhoek",
     "badAnswers": [
-      "Zashiki-warashi",
-      "Tengu",
-      "Karasu-tengu"
+      "Swakopmund",
+      "Walvis Bay",
+      "Rundu"
+    ],
+    "category": "Géographie",
+    "difficulty": "normal",
+    "description": "Windhoek, capitale de la Namibie, est une ville entourée de montagnes, connue pour son architecture coloniale allemande."
+  },
+  {
+    "id": "1156",
+    "question": "Dans quel jeu vidéo trouve-t-on le personnage Ezio Auditore ?",
+    "answer": "Assassin's Creed",
+    "badAnswers": [
+      "Dishonored",
+      "Thief",
+      "Hitman"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "facile",
+    "description": "Ezio Auditore est le protagoniste principal de plusieurs jeux Assassin's Creed, un assassin charismatique de la Renaissance italienne."
+  },
+  {
+    "id": "700",
+    "question": "Quel est le nom de la déesse grecque de la sagesse ?",
+    "answer": "Athéna",
+    "badAnswers": [
+      "Artémis",
+      "Aphrodite",
+      "Héra"
     ],
     "category": "Mythologie",
-    "difficulty": "normal",
-    "description": "Le Nurarihyon se comporte comme le maître des lieux quand il pénètre dans une maison."
+    "difficulty": "facile",
+    "description": "Athéna est la déesse grecque de la sagesse, de la stratégie et de l'artisanat, souvent représentée avec une chouette. Artémis est la déesse de la chasse, Aphrodite de l'amour, et Héra la reine des dieux."
   },
   {
-    "id": "130",
-    "question": "Aux États-Unis, combien de présidents américains ont leur portrait taillé dans la roche du Mont Rushmore ?",
-    "answer": "4",
+    "id": "1171",
+    "question": "Quel est le nom du groupe qui a chanté 'Sweet Home Alabama' ?",
+    "answer": "Lynyrd Skynyrd",
     "badAnswers": [
-      "3",
-      "5",
-      "6"
+      "The Allman Brothers Band",
+      "Creedence Clearwater Revival",
+      "The Band"
     ],
-    "category": "Géographie",
-    "difficulty": "normal",
-    "description": "Le Mont Rushmore représente les visages de 4 présidents américains : George Washington, Thomas Jefferson, Theodore Roosevelt et Abraham Lincoln."
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Sweet Home Alabama', sorti en 1974 par Lynyrd Skynyrd, est un hymne rock sudiste célébrant l'Alabama et répondant à Neil Young."
   },
   {
-    "id": "1316",
-    "question": "Quel est le nom de l'inventeur de la première machine à écrire ?",
-    "answer": "Christopher Latham Sholes",
+    "id": "1801",
+    "question": "Quel est le nom de l'inventeur du premier système de dynamo ?",
+    "answer": "Michael Faraday",
     "badAnswers": [
       "Thomas Edison",
-      "Samuel Morse",
-      "Alexander Graham Bell"
+      "Nikola Tesla",
+      "George Westinghouse"
     ],
-    "category": "Histoire",
+    "category": "Technologie",
+    "difficulty": "normal",
+    "description": "Michael Faraday a jeté les bases de la dynamo dans les années 1830, contribuant à la production d'électricité."
+  },
+  {
+    "id": "1606",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Fl ?",
+    "answer": "Flérovium",
+    "badAnswers": [
+      "Fluor",
+      "Fermium",
+      "Francium"
+    ],
+    "category": "Science",
     "difficulty": "difficile",
-    "description": "Christopher Latham Sholes a inventé la première machine à écrire pratique en 1868, introduisant le clavier QWERTY encore utilisé aujourd'hui."
+    "description": "Le flérovium, symbolisé par Fl, est un élément radioactif synthétique, nommé d'après le laboratoire Flerov, utilisé dans la recherche."
+  },
+  {
+    "id": "666",
+    "question": "Quel est le plus grand carnivore terrestre du monde ?",
+    "answer": "Ours polaire",
+    "badAnswers": [
+      "Lion",
+      "Tigre",
+      "Ours brun"
+    ],
+    "category": "Animaux",
+    "difficulty": "normal",
+    "description": "L'ours polaire est le plus grand carnivore terrestre, pouvant peser jusqu'à 800 kg et mesurer 3 mètres. Le lion, le tigre et l'ours brun sont plus petits."
   }
 ]
