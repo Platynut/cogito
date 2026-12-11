@@ -1,130 +1,132 @@
 [
   {
-    "id": "38",
-    "question": "Dans quel jeu trouve-t-on des Creepers ?",
-    "answer": "Minecraft",
+    "id": "1686",
+    "question": "Dans quel jeu vidéo trouve-t-on le personnage Mew ?",
+    "answer": "Pokémon",
     "badAnswers": [
-      "Terraria",
-      "Roblox",
-      "Fortnite"
+      "Super Mario",
+      "The Legend of Zelda",
+      "Kirby"
     ],
     "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "Ces ennemies vertes qui explosent sont devenues l'icône involontaire de Minecraft depuis leur création en 2009."
+    "description": "Mew, Pokémon légendaire de type psy, est une créature rare et mythique dans la série Pokémon."
   },
   {
-    "id": "411",
-    "question": "Dans Pokémon Rouge et Bleu, quel est le Pokémon de départ de type Feu ?",
-    "answer": "Salamèche",
+    "id": "414",
+    "question": "Quel compositeur a écrit Les Quatre Saisons ?",
+    "answer": "Antonio Vivaldi",
     "badAnswers": [
-      "Bulbizarre",
-      "Carapuce",
-      "Pikachu"
+      "Johann Sebastian Bach",
+      "George Frideric Handel",
+      "Claudio Monteverdi"
     ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Salamèche est le Pokémon de départ de type Feu dans Pokémon Rouge et Bleu. Évoluant en Reptincel puis Dracaufeu, il est un choix populaire. Bulbizarre est de type Plante, Carapuce de type Eau, et Pikachu n’est pas un Pokémon de départ."
+    "category": "Musique",
+    "difficulty": "normal",
+    "description": "Antonio Vivaldi a composé Les Quatre Saisons, un ensemble de concertos pour violon publié en 1725, représentant les saisons à travers la musique baroque. Bach et Handel sont d’autres compositeurs baroques, et Monteverdi est un pionnier de l’opéra, mais aucun n’a écrit cette œuvre."
   },
   {
-    "id": "702",
-    "question": "Dans God of War (2018), quel est le nom de l'arme principale de Kratos ?",
-    "answer": "Hache Léviathan",
+    "id": "1876",
+    "question": "Quel est le nom de l'inventeur du premier système de clonage ?",
+    "answer": "Ian Wilmut",
     "badAnswers": [
-      "Lames du Chaos",
-      "Marteau Mjöllnir",
-      "Épée d'Olympe"
+      "John Gurdon",
+      "Robert Briggs",
+      "Thomas King"
     ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "La Hache Léviathan est l'arme principale de Kratos dans God of War (2018), utilisée pour combattre dans le monde nordique. Les Lames du Chaos sont dans les jeux précédents, Mjöllnir est l'arme de Thor, et l'Épée d'Olympe est fictive."
-  },
-  {
-    "id": "276",
-    "question": "La personnalité YouTube Jenna Marbles a été productrice exécutive du film Maximum Ride (2016).",
-    "answer": "Vrai",
-    "badAnswers": [
-      "Faux"
-    ],
-    "category": "Cinéma",
+    "category": "Médecine",
     "difficulty": "difficile",
-    "description": "Jenna Marbles, de son vrai nom Jenna Mourey, a effectivement été productrice exécutive du film Maximum Ride (2016), une adaptation du roman de James Patterson. Connue pour ses vidéos YouTube, elle a contribué à la production de ce film de science-fiction à petit budget, bien que son rôle ait été peu médiatisé."
+    "description": "Ian Wilmut a dirigé l'équipe qui a cloné la brebis Dolly en 1996, marquant une avancée majeure en biotechnologie."
   },
   {
-    "id": "301",
-    "question": "Dans la série Doctor Who, que signifie l'acronyme T.A.R.D.I.S. ?<br />(en français)",
-    "answer": "Temps et Dimensions Relatives Dans l'Espace",
+    "id": "666",
+    "question": "Quel est le plus grand carnivore terrestre du monde ?",
+    "answer": "Ours polaire",
     "badAnswers": [
-      "Temps et Réalité Dimensionnelle Dans l'Espace",
-      "Temps et Dimensions Relatives Dans le Style",
-      "Toilette, Corde, Chien, Soupe"
+      "Lion",
+      "Tigre",
+      "Ours brun"
     ],
-    "category": "Séries",
-    "difficulty": "facile",
-    "description": "Dans Doctor Who, T.A.R.D.I.S. signifie Temps et Dimensions Relatives Dans l'Espace (Time And Relative Dimension In Space). Cette machine, qui ressemble à une cabine téléphonique bleue, permet au Docteur de voyager dans le temps et l'espace. Les autres options sont des traductions incorrectes ou absurdes."
-  },
-  {
-    "id": "1504",
-    "question": "Quel est le nom de l'inventeur du premier télescope réfracteur ?",
-    "answer": "Hans Lippershey",
-    "badAnswers": [
-      "Galilée",
-      "Isaac Newton",
-      "Johannes Kepler"
-    ],
-    "category": "Technologie",
+    "category": "Animaux",
     "difficulty": "normal",
-    "description": "Hans Lippershey, opticien néerlandais, est crédité pour le premier télescope réfracteur en 1608, ouvrant la voie à l'astronomie moderne."
+    "description": "L'ours polaire est le plus grand carnivore terrestre, pouvant peser jusqu'à 800 kg et mesurer 3 mètres. Le lion, le tigre et l'ours brun sont plus petits."
   },
   {
-    "id": "980",
-    "question": "Quel film contient la réplique : 'Ce qu'on a ici, c'est un échec de communication.' ?",
-    "answer": "Luke la main froide",
+    "id": "363",
+    "question": "Dans Pokémon, quel type est super efficace contre le type Eau ?",
+    "answer": "Électrik",
     "badAnswers": [
-      "Bonnie and Clyde",
-      "Le Lauréat",
-      "Dans la chaleur de la nuit"
-    ],
-    "category": "Cinéma",
-    "difficulty": "normal",
-    "description": "Cette réplique célèbre vient du film Luke la main froide (Cool Hand Luke, 1967), où Paul Newman incarne un prisonnier rebelle face à l'autorité."
-  },
-  {
-    "id": "890",
-    "question": "Dans Star Wars, quel est le nom de la princesse de la Rébellion ?",
-    "answer": "Leia Organa",
-    "badAnswers": [
-      "Padmé Amidala",
-      "Rey",
-      "Ahsoka Tano"
-    ],
-    "category": "Cinéma",
-    "difficulty": "facile",
-    "description": "Leia Organa est la princesse de la Rébellion dans Star Wars : Un nouvel espoir. Padmé est sa mère, Rey une héroïne plus récente, et Ahsoka une Jedi."
-  },
-  {
-    "id": "310",
-    "question": "Quel est le nom de l'arme principale de Cloud Strife dans Final Fantasy VII ?",
-    "answer": "Épée broyeuse",
-    "badAnswers": [
-      "Gunblade",
-      "Masamune",
-      "Lame du chaos"
+      "Feu",
+      "Glace",
+      "Poison"
     ],
     "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "Dans Final Fantasy VII, Cloud Strife utilise l'Épée broyeuse (Buster Sword), une arme massive et emblématique qui symbolise son passé de SOLDAT. Cette épée est devenue un symbole iconique de la série Final Fantasy. Le Gunblade est associé à Squall dans Final Fantasy VIII, la Masamune à Sephiroth, et la Lame du chaos n'existe pas dans ce contexte."
+    "description": "Dans Pokémon, le type Électrik est super efficace contre le type Eau, infligeant le double des dégâts. Les attaques électriques, comme Tonnerre, exploitent la conductivité de l’eau. Le type Feu est faible contre Eau, Glace est neutre, et Poison n’a pas d’avantage particulier."
   },
   {
-    "id": "986",
-    "question": "Dans Calvin et Hobbes, comment s'appelle le lapin en peluche de Susie ?",
-    "answer": "M. Bun",
+    "id": "1184",
+    "question": "Quel est le nom du groupe qui a chanté 'Losing My Religion' ?",
+    "answer": "R.E.M.",
     "badAnswers": [
-      "M. Bunbun",
-      "M. Lapin",
-      "M. Hoppy"
+      "The Smiths",
+      "The Cure",
+      "U2"
     ],
-    "category": "Bandes dessinées",
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Losing My Religion', sorti en 1991 par R.E.M., est une chanson alternative rock devenue un classique, tirée de l'album Out of Time."
+  },
+  {
+    "id": "994",
+    "question": "Dans un orchestre, quel est l'instrument le plus grave de la famille des cuivres ?",
+    "answer": "Tuba",
+    "badAnswers": [
+      "Trombone",
+      "Contrebasse",
+      "Basson"
+    ],
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "Le tuba est l'instrument le plus grave de la famille des cuivres dans un orchestre, produisant des sons profonds et puissants."
+  },
+  {
+    "id": "707",
+    "question": "Quelle créature japonaise possède une tête de singe, un corps de tigre et une queue de serpent ?",
+    "answer": "Nue",
+    "badAnswers": [
+      "Jorōgumo",
+      "Oni",
+      "Tengu"
+    ],
+    "category": "Mythologie",
     "difficulty": "normal",
-    "description": "M. Bun est le lapin en peluche de Susie Derkins dans Calvin et Hobbes, souvent vu dans des scènes où Susie joue ou interagit avec Calvin."
+    "description": "Le Nue est une créature composite apportant malheur et maladie."
+  },
+  {
+    "id": "675",
+    "question": "Dans Mass Effect 3, quel est le nom de l'ennemi principal ?",
+    "answer": "Moissonneurs",
+    "badAnswers": [
+      "Geth",
+      "Cerberus",
+      "Collecteurs"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "facile",
+    "description": "Les Moissonneurs sont les ennemis principaux de Mass Effect 3, des machines cosmiques cherchant à détruire la vie organique. Les Geth, Cerberus et les Collecteurs sont d'autres antagonistes du jeu."
+  },
+  {
+    "id": "779",
+    "question": "Dans League of Legends, quel champion est surnommé Le Grand Maître des Armes ?",
+    "answer": "Jax",
+    "badAnswers": [
+      "Fiora",
+      "Yasuo",
+      "Riven"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "normal",
+    "description": "Jax, surnommé Le Grand Maître des Armes dans League of Legends, combat avec une lampe comme arme. Fiora, Yasuo et Riven sont d'autres champions maniant des armes."
   }
 ]
