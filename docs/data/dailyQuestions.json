@@ -1,132 +1,132 @@
 [
   {
-    "id": "1686",
-    "question": "Dans quel jeu vidéo trouve-t-on le personnage Mew ?",
-    "answer": "Pokémon",
+    "id": "1857",
+    "question": "Quel est le nom de l'auteur de 'Le Château' ?",
+    "answer": "Franz Kafka",
     "badAnswers": [
-      "Super Mario",
-      "The Legend of Zelda",
-      "Kirby"
+      "Thomas Mann",
+      "Hermann Hesse",
+      "Rainer Maria Rilke"
     ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Mew, Pokémon légendaire de type psy, est une créature rare et mythique dans la série Pokémon."
-  },
-  {
-    "id": "414",
-    "question": "Quel compositeur a écrit Les Quatre Saisons ?",
-    "answer": "Antonio Vivaldi",
-    "badAnswers": [
-      "Johann Sebastian Bach",
-      "George Frideric Handel",
-      "Claudio Monteverdi"
-    ],
-    "category": "Musique",
+    "category": "Livres",
     "difficulty": "normal",
-    "description": "Antonio Vivaldi a composé Les Quatre Saisons, un ensemble de concertos pour violon publié en 1725, représentant les saisons à travers la musique baroque. Bach et Handel sont d’autres compositeurs baroques, et Monteverdi est un pionnier de l’opéra, mais aucun n’a écrit cette œuvre."
+    "description": "Franz Kafka a écrit 'Le Château' (1926), un roman inachevé sur l'aliénation et la bureaucratie."
   },
   {
-    "id": "1876",
-    "question": "Quel est le nom de l'inventeur du premier système de clonage ?",
-    "answer": "Ian Wilmut",
+    "id": "259",
+    "question": "Qui a dit en 2022 : 'Je vis avec un homme déconstruit et j'en suis super heureuse !' ?",
+    "answer": "Sandrine Rousseau",
     "badAnswers": [
-      "John Gurdon",
-      "Robert Briggs",
-      "Thomas King"
+      "Marlène Schiappa",
+      "Brigitte Macron",
+      "Camilla Parker Bowles"
     ],
-    "category": "Médecine",
-    "difficulty": "difficile",
-    "description": "Ian Wilmut a dirigé l'équipe qui a cloné la brebis Dolly en 1996, marquant une avancée majeure en biotechnologie."
-  },
-  {
-    "id": "666",
-    "question": "Quel est le plus grand carnivore terrestre du monde ?",
-    "answer": "Ours polaire",
-    "badAnswers": [
-      "Lion",
-      "Tigre",
-      "Ours brun"
-    ],
-    "category": "Animaux",
+    "category": "Politique",
     "difficulty": "normal",
-    "description": "L'ours polaire est le plus grand carnivore terrestre, pouvant peser jusqu'à 800 kg et mesurer 3 mètres. Le lion, le tigre et l'ours brun sont plus petits."
+    "description": "Sandrine Rousseau, porte-parole d'EELV et figure du féminisme, a fait cette déclaration en 2022 pour décrire son compagnon qui a 'déconstruit sa masculinité toxique'. Cette phrase a suscité des débats sur les rôles de genre. Schiappa et Macron n'ont pas tenu ces propos."
   },
   {
-    "id": "363",
-    "question": "Dans Pokémon, quel type est super efficace contre le type Eau ?",
-    "answer": "Électrik",
+    "id": "1430",
+    "question": "Quel est le nom de la déesse grecque de la fortune ?",
+    "answer": "Tyché",
     "badAnswers": [
-      "Feu",
-      "Glace",
-      "Poison"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Dans Pokémon, le type Électrik est super efficace contre le type Eau, infligeant le double des dégâts. Les attaques électriques, comme Tonnerre, exploitent la conductivité de l’eau. Le type Feu est faible contre Eau, Glace est neutre, et Poison n’a pas d’avantage particulier."
-  },
-  {
-    "id": "1184",
-    "question": "Quel est le nom du groupe qui a chanté 'Losing My Religion' ?",
-    "answer": "R.E.M.",
-    "badAnswers": [
-      "The Smiths",
-      "The Cure",
-      "U2"
-    ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Losing My Religion', sorti en 1991 par R.E.M., est une chanson alternative rock devenue un classique, tirée de l'album Out of Time."
-  },
-  {
-    "id": "994",
-    "question": "Dans un orchestre, quel est l'instrument le plus grave de la famille des cuivres ?",
-    "answer": "Tuba",
-    "badAnswers": [
-      "Trombone",
-      "Contrebasse",
-      "Basson"
-    ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "Le tuba est l'instrument le plus grave de la famille des cuivres dans un orchestre, produisant des sons profonds et puissants."
-  },
-  {
-    "id": "707",
-    "question": "Quelle créature japonaise possède une tête de singe, un corps de tigre et une queue de serpent ?",
-    "answer": "Nue",
-    "badAnswers": [
-      "Jorōgumo",
-      "Oni",
-      "Tengu"
+      "Athéna",
+      "Héra",
+      "Aphrodite"
     ],
     "category": "Mythologie",
     "difficulty": "normal",
-    "description": "Le Nue est une créature composite apportant malheur et maladie."
+    "description": "Tyché, déesse grecque de la fortune et du destin, est souvent représentée avec une corne d'abondance ou une roue symbolisant le hasard."
   },
   {
-    "id": "675",
-    "question": "Dans Mass Effect 3, quel est le nom de l'ennemi principal ?",
-    "answer": "Moissonneurs",
+    "id": "37",
+    "question": "Quel compositeur était sourd à la fin de sa vie ?",
+    "answer": "Ludwig van Beethoven",
     "badAnswers": [
-      "Geth",
-      "Cerberus",
-      "Collecteurs"
+      "Wolfgang Amadeus Mozart",
+      "Johann Sebastian Bach",
+      "Frédéric Chopin"
     ],
-    "category": "Jeux vidéo",
+    "category": "Musique",
     "difficulty": "facile",
-    "description": "Les Moissonneurs sont les ennemis principaux de Mass Effect 3, des machines cosmiques cherchant à détruire la vie organique. Les Geth, Cerberus et les Collecteurs sont d'autres antagonistes du jeu."
+    "description": "Devenu complètement sourd vers 1814, il continua pourtant à composer des chefs-d'œuvre comme la 9e Symphonie."
   },
   {
-    "id": "779",
-    "question": "Dans League of Legends, quel champion est surnommé Le Grand Maître des Armes ?",
-    "answer": "Jax",
+    "id": "1220",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Cr ?",
+    "answer": "Chrome",
     "badAnswers": [
-      "Fiora",
-      "Yasuo",
-      "Riven"
+      "Cobalt",
+      "Cuivre",
+      "Césium"
+    ],
+    "category": "Science",
+    "difficulty": "facile",
+    "description": "Le chrome, symbolisé par Cr, est un métal utilisé pour ses propriétés anticorrosives, notamment dans l'acier inoxydable et le chromage."
+  },
+  {
+    "id": "1753",
+    "question": "Quel est le nom de l'inventeur du premier système de télévision mécanique ?",
+    "answer": "John Logie Baird",
+    "badAnswers": [
+      "Philo Farnsworth",
+      "Vladimir Zworykin",
+      "Walter Bruch"
+    ],
+    "category": "Technologie",
+    "difficulty": "normal",
+    "description": "John Logie Baird a démontré le premier système de télévision mécanique en 1925, pionnier de la télévision."
+  },
+  {
+    "id": "2094",
+    "question": "Quel est le nom de l'inventeur du premier système de prothèse auditive moderne ?",
+    "answer": "Graeme Clark",
+    "badAnswers": [
+      "Alexander Graham Bell",
+      "Thomas Edison",
+      "Wilson Greatbatch"
+    ],
+    "category": "Médecine",
+    "difficulty": "normal",
+    "description": "Graeme Clark a développé la première prothèse auditive cochléaire moderne dans les années 1970."
+  },
+  {
+    "id": "461",
+    "question": "Dans Pokémon Or et Argent, quel est le Pokémon légendaire associé à la Tour Cendrée ?",
+    "answer": "Ho-Oh",
+    "badAnswers": [
+      "Lugia",
+      "Suicune",
+      "Raikou"
     ],
     "category": "Jeux vidéo",
     "difficulty": "normal",
-    "description": "Jax, surnommé Le Grand Maître des Armes dans League of Legends, combat avec une lampe comme arme. Fiora, Yasuo et Riven sont d'autres champions maniant des armes."
+    "description": "Ho-Oh est le Pokémon légendaire associé à la Tour Cendrée dans Pokémon Or et Argent, apparaissant dans la version Or. Lugia est lié à la Tour Tourbillon, et Suicune et Raikou sont des bêtes légendaires errantes."
+  },
+  {
+    "id": "1702",
+    "question": "Quel est le nom du groupe qui a chanté 'Shine On You Crazy Diamond' ?",
+    "answer": "Pink Floyd",
+    "badAnswers": [
+      "Led Zeppelin",
+      "The Who",
+      "Deep Purple"
+    ],
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Shine On You Crazy Diamond', sorti en 1975 par Pink Floyd, est une chanson hommage tirée de l'album Wish You Were Here."
+  },
+  {
+    "id": "1162",
+    "question": "Quelle est la capitale administrative de la Bolivie ?",
+    "answer": "La Paz",
+    "badAnswers": [
+      "Sucre",
+      "Santa Cruz",
+      "Cochabamba"
+    ],
+    "category": "Géographie",
+    "difficulty": "facile",
+    "description": "La Paz est la capitale administrative de la Bolivie et la plus haute capitale du monde, située à plus de 3 600 mètres d'altitude."
   }
 ]
