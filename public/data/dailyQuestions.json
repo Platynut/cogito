@@ -1,132 +1,132 @@
 [
   {
-    "id": "1857",
-    "question": "Quel est le nom de l'auteur de 'Le Château' ?",
-    "answer": "Franz Kafka",
+    "id": "138",
+    "question": "Au repos, combien de fois en moyenne le cœur d’un homme bat-il en 1 minute ?",
+    "answer": "60 à 80",
     "badAnswers": [
-      "Thomas Mann",
-      "Hermann Hesse",
-      "Rainer Maria Rilke"
-    ],
-    "category": "Livres",
-    "difficulty": "normal",
-    "description": "Franz Kafka a écrit 'Le Château' (1926), un roman inachevé sur l'aliénation et la bureaucratie."
-  },
-  {
-    "id": "259",
-    "question": "Qui a dit en 2022 : 'Je vis avec un homme déconstruit et j'en suis super heureuse !' ?",
-    "answer": "Sandrine Rousseau",
-    "badAnswers": [
-      "Marlène Schiappa",
-      "Brigitte Macron",
-      "Camilla Parker Bowles"
-    ],
-    "category": "Politique",
-    "difficulty": "normal",
-    "description": "Sandrine Rousseau, porte-parole d'EELV et figure du féminisme, a fait cette déclaration en 2022 pour décrire son compagnon qui a 'déconstruit sa masculinité toxique'. Cette phrase a suscité des débats sur les rôles de genre. Schiappa et Macron n'ont pas tenu ces propos."
-  },
-  {
-    "id": "1430",
-    "question": "Quel est le nom de la déesse grecque de la fortune ?",
-    "answer": "Tyché",
-    "badAnswers": [
-      "Athéna",
-      "Héra",
-      "Aphrodite"
-    ],
-    "category": "Mythologie",
-    "difficulty": "normal",
-    "description": "Tyché, déesse grecque de la fortune et du destin, est souvent représentée avec une corne d'abondance ou une roue symbolisant le hasard."
-  },
-  {
-    "id": "37",
-    "question": "Quel compositeur était sourd à la fin de sa vie ?",
-    "answer": "Ludwig van Beethoven",
-    "badAnswers": [
-      "Wolfgang Amadeus Mozart",
-      "Johann Sebastian Bach",
-      "Frédéric Chopin"
-    ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "Devenu complètement sourd vers 1814, il continua pourtant à composer des chefs-d'œuvre comme la 9e Symphonie."
-  },
-  {
-    "id": "1220",
-    "question": "Quel est le nom de l'élément chimique avec le symbole Cr ?",
-    "answer": "Chrome",
-    "badAnswers": [
-      "Cobalt",
-      "Cuivre",
-      "Césium"
+      "25 à 40",
+      "40 à 60",
+      "80 à 100"
     ],
     "category": "Science",
+    "difficulty": "normal",
+    "description": "Au repos, le cœur d'un adulte bat en moyenne entre 60 et 80 fois par minute. Un rythme cardiaque inférieur ou supérieur peut indiquer des problèmes de santé."
+  },
+  {
+    "id": "363",
+    "question": "Dans Pokémon, quel type est super efficace contre le type Eau ?",
+    "answer": "Électrik",
+    "badAnswers": [
+      "Feu",
+      "Glace",
+      "Poison"
+    ],
+    "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "Le chrome, symbolisé par Cr, est un métal utilisé pour ses propriétés anticorrosives, notamment dans l'acier inoxydable et le chromage."
+    "description": "Dans Pokémon, le type Électrik est super efficace contre le type Eau, infligeant le double des dégâts. Les attaques électriques, comme Tonnerre, exploitent la conductivité de l’eau. Le type Feu est faible contre Eau, Glace est neutre, et Poison n’a pas d’avantage particulier."
   },
   {
-    "id": "1753",
-    "question": "Quel est le nom de l'inventeur du premier système de télévision mécanique ?",
-    "answer": "John Logie Baird",
+    "id": "313",
+    "question": "Dans Pokémon Or et Argent, quelle est la ville de départ du joueur ?",
+    "answer": "Bourg Geon",
     "badAnswers": [
-      "Philo Farnsworth",
-      "Vladimir Zworykin",
-      "Walter Bruch"
-    ],
-    "category": "Technologie",
-    "difficulty": "normal",
-    "description": "John Logie Baird a démontré le premier système de télévision mécanique en 1925, pionnier de la télévision."
-  },
-  {
-    "id": "2094",
-    "question": "Quel est le nom de l'inventeur du premier système de prothèse auditive moderne ?",
-    "answer": "Graeme Clark",
-    "badAnswers": [
-      "Alexander Graham Bell",
-      "Thomas Edison",
-      "Wilson Greatbatch"
-    ],
-    "category": "Médecine",
-    "difficulty": "normal",
-    "description": "Graeme Clark a développé la première prothèse auditive cochléaire moderne dans les années 1970."
-  },
-  {
-    "id": "461",
-    "question": "Dans Pokémon Or et Argent, quel est le Pokémon légendaire associé à la Tour Cendrée ?",
-    "answer": "Ho-Oh",
-    "badAnswers": [
-      "Lugia",
-      "Suicune",
-      "Raikou"
+      "Céladopole",
+      "Safrania",
+      "Jadielle"
     ],
     "category": "Jeux vidéo",
     "difficulty": "normal",
-    "description": "Ho-Oh est le Pokémon légendaire associé à la Tour Cendrée dans Pokémon Or et Argent, apparaissant dans la version Or. Lugia est lié à la Tour Tourbillon, et Suicune et Raikou sont des bêtes légendaires errantes."
+    "description": "Dans Pokémon Or et Argent, le joueur commence son aventure à Bourg Geon, une petite ville de la région de Johto. C'est là qu'il reçoit son premier Pokémon du Professeur Orme. Les autres villes mentionnées (Céladopole, Safrania, Jadielle) sont situées dans la région de Kanto, présente dans d'autres jeux Pokémon."
   },
   {
-    "id": "1702",
-    "question": "Quel est le nom du groupe qui a chanté 'Shine On You Crazy Diamond' ?",
-    "answer": "Pink Floyd",
+    "id": "1488",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1957 ?",
+    "answer": "The Bridge on the River Kwai",
     "badAnswers": [
-      "Led Zeppelin",
-      "The Who",
-      "Deep Purple"
+      "12 Angry Men",
+      "Sayonara",
+      "Peyton Place"
     ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Shine On You Crazy Diamond', sorti en 1975 par Pink Floyd, est une chanson hommage tirée de l'album Wish You Were Here."
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "The Bridge on the River Kwai, réalisé par David Lean, a remporté l'Oscar du meilleur film en 1957, un drame sur la guerre et l'honneur."
   },
   {
-    "id": "1162",
-    "question": "Quelle est la capitale administrative de la Bolivie ?",
-    "answer": "La Paz",
+    "id": "1102",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 2015 ?",
+    "answer": "Spotlight",
     "badAnswers": [
-      "Sucre",
-      "Santa Cruz",
-      "Cochabamba"
+      "The Revenant",
+      "The Big Short",
+      "Mad Max: Fury Road"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "Spotlight, réalisé par Tom McCarthy, a remporté l'Oscar du meilleur film en 2015 pour sa reconstitution journalistique d'une enquête sur des abus sexuels au sein de l'Église catholique."
+  },
+  {
+    "id": "1668",
+    "question": "Dans quel jeu vidéo trouve-t-on le personnage Herbizarre ?",
+    "answer": "Pokémon",
+    "badAnswers": [
+      "Super Mario",
+      "The Legend of Zelda",
+      "Kirby"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "facile",
+    "description": "Herbizarre, Pokémon de type plante et poison, est l'évolution finale de Bulbizarre dans la série Pokémon."
+  },
+  {
+    "id": "1342",
+    "question": "Quel est la capitale du Salvador ?",
+    "answer": "San Salvador",
+    "badAnswers": [
+      "Santa Ana",
+      "San Miguel",
+      "Sonsonate"
     ],
     "category": "Géographie",
-    "difficulty": "facile",
-    "description": "La Paz est la capitale administrative de la Bolivie et la plus haute capitale du monde, située à plus de 3 600 mètres d'altitude."
+    "difficulty": "normal",
+    "description": "San Salvador, capitale du Salvador, est une ville dynamique située dans une région volcanique, connue pour sa cathédrale et ses musées."
+  },
+  {
+    "id": "1556",
+    "question": "Quel est la capitale du Cap-Vert ?",
+    "answer": "Praia",
+    "badAnswers": [
+      "Mindelo",
+      "Sal",
+      "Santo Antão"
+    ],
+    "category": "Géographie",
+    "difficulty": "normal",
+    "description": "Praia, capitale du Cap-Vert, est une ville côtière sur l'île de Santiago, connue pour sa plage de Quebra Canela."
+  },
+  {
+    "id": "2054",
+    "question": "Quel est le nom du dieu grec du mariage ?",
+    "answer": "Hyménaios",
+    "badAnswers": [
+      "Apollon",
+      "Arès",
+      "Hermès"
+    ],
+    "category": "Mythologie",
+    "difficulty": "normal",
+    "description": "Hyménaios, dieu grec du mariage, est souvent représenté comme un jeune homme portant une torche lors des cérémonies nuptiales."
+  },
+  {
+    "id": "152",
+    "question": "Quel est l'acteur principal de la série Breaking Bad ?",
+    "answer": "Bryan Cranston",
+    "badAnswers": [
+      "Josh Radnor",
+      "Matt Damon",
+      "Andrew Lincoln"
+    ],
+    "category": "Séries",
+    "difficulty": "normal",
+    "description": "Bryan Cranston incarne Walter White, professeur de chimie devenu trafiquant de drogue dans 'Breaking Bad'. Josh Radnor joue dans 'How I Met Your Mother', Matt Damon est une star de cinéma, et Andrew Lincoln dans 'The Walking Dead'."
   }
 ]
