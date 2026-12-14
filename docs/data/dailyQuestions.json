@@ -1,132 +1,132 @@
 [
   {
-    "id": "138",
-    "question": "Au repos, combien de fois en moyenne le cœur d’un homme bat-il en 1 minute ?",
-    "answer": "60 à 80",
+    "id": "1744",
+    "question": "Quel est le nom du groupe qui a chanté 'Master of Puppets' ?",
+    "answer": "Metallica",
     "badAnswers": [
-      "25 à 40",
-      "40 à 60",
-      "80 à 100"
+      "Guns N' Roses",
+      "Megadeth",
+      "Slayer"
+    ],
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Master of Puppets', sorti en 1986 par Metallica, est une chanson heavy metal tirée de l'album éponyme."
+  },
+  {
+    "id": "741",
+    "question": "Quel est le plus grand oiseau volant préhistorique connu ?",
+    "answer": "Argentavis",
+    "badAnswers": [
+      "Ptérodactyle",
+      "Archaeopteryx",
+      "Quetzalcoatlus"
+    ],
+    "category": "Animaux",
+    "difficulty": "difficile",
+    "description": "L'Argentavis, un oiseau préhistorique, est le plus grand connu, avec une envergure de 7 mètres. Le ptérodactyle et le Quetzalcoatlus sont des ptérosaures, et l'Archaeopteryx est plus petit."
+  },
+  {
+    "id": "786",
+    "question": "Dans Horizon Forbidden West, quel est le nom du peuple tribal connu pour ses machines ?",
+    "answer": "Oseram",
+    "badAnswers": [
+      "Carja",
+      "Tenakth",
+      "Banjai"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "normal",
+    "description": "Les Oseram sont un peuple tribal dans Horizon Forbidden West, connu pour ses forgerons et sa maîtrise des machines. Carja, Tenakth et Banjai sont d'autres tribus du jeu."
+  },
+  {
+    "id": "999",
+    "question": "Dans Les Avantages d'être une discrète, quel livre Charlie NE lit-il PAS ?",
+    "answer": "Les Raisins de la colère",
+    "badAnswers": [
+      "Hamlet",
+      "Gatsby le Magnifique",
+      "Peter Pan"
+    ],
+    "category": "Livres",
+    "difficulty": "difficile",
+    "description": "Dans le roman de Stephen Chbosky, Charlie lit plusieurs classiques, mais Les Raisins de la colère de John Steinbeck n'est pas mentionné dans sa liste de lecture."
+  },
+  {
+    "id": "1464",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Po ?",
+    "answer": "Polonium",
+    "badAnswers": [
+      "Plomb",
+      "Potassium",
+      "Prométhium"
     ],
     "category": "Science",
     "difficulty": "normal",
-    "description": "Au repos, le cœur d'un adulte bat en moyenne entre 60 et 80 fois par minute. Un rythme cardiaque inférieur ou supérieur peut indiquer des problèmes de santé."
+    "description": "Le polonium, symbolisé par Po, est un élément radioactif découvert par Marie Curie, utilisé dans certaines applications industrielles."
   },
   {
-    "id": "363",
-    "question": "Dans Pokémon, quel type est super efficace contre le type Eau ?",
-    "answer": "Électrik",
+    "id": "1447",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1968 ?",
+    "answer": "Oliver!",
     "badAnswers": [
-      "Feu",
-      "Glace",
-      "Poison"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Dans Pokémon, le type Électrik est super efficace contre le type Eau, infligeant le double des dégâts. Les attaques électriques, comme Tonnerre, exploitent la conductivité de l’eau. Le type Feu est faible contre Eau, Glace est neutre, et Poison n’a pas d’avantage particulier."
-  },
-  {
-    "id": "313",
-    "question": "Dans Pokémon Or et Argent, quelle est la ville de départ du joueur ?",
-    "answer": "Bourg Geon",
-    "badAnswers": [
-      "Céladopole",
-      "Safrania",
-      "Jadielle"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "normal",
-    "description": "Dans Pokémon Or et Argent, le joueur commence son aventure à Bourg Geon, une petite ville de la région de Johto. C'est là qu'il reçoit son premier Pokémon du Professeur Orme. Les autres villes mentionnées (Céladopole, Safrania, Jadielle) sont situées dans la région de Kanto, présente dans d'autres jeux Pokémon."
-  },
-  {
-    "id": "1488",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1957 ?",
-    "answer": "The Bridge on the River Kwai",
-    "badAnswers": [
-      "12 Angry Men",
-      "Sayonara",
-      "Peyton Place"
+      "Funny Girl",
+      "The Lion in Winter",
+      "Romeo and Juliet"
     ],
     "category": "Cinéma",
     "difficulty": "normal",
-    "description": "The Bridge on the River Kwai, réalisé par David Lean, a remporté l'Oscar du meilleur film en 1957, un drame sur la guerre et l'honneur."
+    "description": "Oliver!, réalisé par Carol Reed, a remporté l'Oscar du meilleur film en 1968, une comédie musicale basée sur le roman de Charles Dickens."
   },
   {
-    "id": "1102",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 2015 ?",
-    "answer": "Spotlight",
+    "id": "969",
+    "question": "Quel personnage n'est PAS un boss dans le jeu Crash Bash ?",
+    "answer": "Ripper Roo",
     "badAnswers": [
-      "The Revenant",
-      "The Big Short",
-      "Mad Max: Fury Road"
-    ],
-    "category": "Cinéma",
-    "difficulty": "normal",
-    "description": "Spotlight, réalisé par Tom McCarthy, a remporté l'Oscar du meilleur film en 2015 pour sa reconstitution journalistique d'une enquête sur des abus sexuels au sein de l'Église catholique."
-  },
-  {
-    "id": "1668",
-    "question": "Dans quel jeu vidéo trouve-t-on le personnage Herbizarre ?",
-    "answer": "Pokémon",
-    "badAnswers": [
-      "Super Mario",
-      "The Legend of Zelda",
-      "Kirby"
+      "Papu Papu",
+      "Frères Komodo",
+      "Nitros Oxide"
     ],
     "category": "Jeux vidéo",
+    "difficulty": "normal",
+    "description": "Ripper Roo, bien qu'il soit un personnage emblématique de la série Crash Bandicoot, n'est pas un boss dans Crash Bash, contrairement aux autres mentionnés."
+  },
+  {
+    "id": "1162",
+    "question": "Quelle est la capitale administrative de la Bolivie ?",
+    "answer": "La Paz",
+    "badAnswers": [
+      "Sucre",
+      "Santa Cruz",
+      "Cochabamba"
+    ],
+    "category": "Géographie",
     "difficulty": "facile",
-    "description": "Herbizarre, Pokémon de type plante et poison, est l'évolution finale de Bulbizarre dans la série Pokémon."
+    "description": "La Paz est la capitale administrative de la Bolivie et la plus haute capitale du monde, située à plus de 3 600 mètres d'altitude."
   },
   {
-    "id": "1342",
-    "question": "Quel est la capitale du Salvador ?",
-    "answer": "San Salvador",
+    "id": "1160",
+    "question": "Quel est le nom du dieu grec de la mort ?",
+    "answer": "Thanatos",
     "badAnswers": [
-      "Santa Ana",
-      "San Miguel",
-      "Sonsonate"
-    ],
-    "category": "Géographie",
-    "difficulty": "normal",
-    "description": "San Salvador, capitale du Salvador, est une ville dynamique située dans une région volcanique, connue pour sa cathédrale et ses musées."
-  },
-  {
-    "id": "1556",
-    "question": "Quel est la capitale du Cap-Vert ?",
-    "answer": "Praia",
-    "badAnswers": [
-      "Mindelo",
-      "Sal",
-      "Santo Antão"
-    ],
-    "category": "Géographie",
-    "difficulty": "normal",
-    "description": "Praia, capitale du Cap-Vert, est une ville côtière sur l'île de Santiago, connue pour sa plage de Quebra Canela."
-  },
-  {
-    "id": "2054",
-    "question": "Quel est le nom du dieu grec du mariage ?",
-    "answer": "Hyménaios",
-    "badAnswers": [
-      "Apollon",
-      "Arès",
-      "Hermès"
+      "Hypnos",
+      "Morpheus",
+      "Hadès"
     ],
     "category": "Mythologie",
     "difficulty": "normal",
-    "description": "Hyménaios, dieu grec du mariage, est souvent représenté comme un jeune homme portant une torche lors des cérémonies nuptiales."
+    "description": "Thanatos, dieu grec de la mort, est souvent représenté comme un personnage ailé apportant une mort paisible, frère d'Hypnos."
   },
   {
-    "id": "152",
-    "question": "Quel est l'acteur principal de la série Breaking Bad ?",
-    "answer": "Bryan Cranston",
+    "id": "1236",
+    "question": "Quel est le nom du groupe qui a chanté 'Wish You Were Here' ?",
+    "answer": "Pink Floyd",
     "badAnswers": [
-      "Josh Radnor",
-      "Matt Damon",
-      "Andrew Lincoln"
+      "The Doors",
+      "Led Zeppelin",
+      "The Rolling Stones"
     ],
-    "category": "Séries",
-    "difficulty": "normal",
-    "description": "Bryan Cranston incarne Walter White, professeur de chimie devenu trafiquant de drogue dans 'Breaking Bad'. Josh Radnor joue dans 'How I Met Your Mother', Matt Damon est une star de cinéma, et Andrew Lincoln dans 'The Walking Dead'."
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Wish You Were Here', sorti en 1975 par Pink Floyd, est une chanson émouvante dédiée à Syd Barrett, tirée de l'album éponyme."
   }
 ]
