@@ -1,132 +1,132 @@
 [
   {
-    "id": "1744",
-    "question": "Quel est le nom du groupe qui a chanté 'Master of Puppets' ?",
-    "answer": "Metallica",
+    "id": "214",
+    "question": "À quelle date remonte la découverte du premier fossile de dinosaure entier ?",
+    "answer": "1815",
     "badAnswers": [
-      "Guns N' Roses",
-      "Megadeth",
-      "Slayer"
-    ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Master of Puppets', sorti en 1986 par Metallica, est une chanson heavy metal tirée de l'album éponyme."
-  },
-  {
-    "id": "741",
-    "question": "Quel est le plus grand oiseau volant préhistorique connu ?",
-    "answer": "Argentavis",
-    "badAnswers": [
-      "Ptérodactyle",
-      "Archaeopteryx",
-      "Quetzalcoatlus"
-    ],
-    "category": "Animaux",
-    "difficulty": "difficile",
-    "description": "L'Argentavis, un oiseau préhistorique, est le plus grand connu, avec une envergure de 7 mètres. Le ptérodactyle et le Quetzalcoatlus sont des ptérosaures, et l'Archaeopteryx est plus petit."
-  },
-  {
-    "id": "786",
-    "question": "Dans Horizon Forbidden West, quel est le nom du peuple tribal connu pour ses machines ?",
-    "answer": "Oseram",
-    "badAnswers": [
-      "Carja",
-      "Tenakth",
-      "Banjai"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "normal",
-    "description": "Les Oseram sont un peuple tribal dans Horizon Forbidden West, connu pour ses forgerons et sa maîtrise des machines. Carja, Tenakth et Banjai sont d'autres tribus du jeu."
-  },
-  {
-    "id": "999",
-    "question": "Dans Les Avantages d'être une discrète, quel livre Charlie NE lit-il PAS ?",
-    "answer": "Les Raisins de la colère",
-    "badAnswers": [
-      "Hamlet",
-      "Gatsby le Magnifique",
-      "Peter Pan"
-    ],
-    "category": "Livres",
-    "difficulty": "difficile",
-    "description": "Dans le roman de Stephen Chbosky, Charlie lit plusieurs classiques, mais Les Raisins de la colère de John Steinbeck n'est pas mentionné dans sa liste de lecture."
-  },
-  {
-    "id": "1464",
-    "question": "Quel est le nom de l'élément chimique avec le symbole Po ?",
-    "answer": "Polonium",
-    "badAnswers": [
-      "Plomb",
-      "Potassium",
-      "Prométhium"
+      "1380",
+      "1609",
+      "1920"
     ],
     "category": "Science",
     "difficulty": "normal",
-    "description": "Le polonium, symbolisé par Po, est un élément radioactif découvert par Marie Curie, utilisé dans certaines applications industrielles."
+    "description": "Le premier fossile complet (un iguanodon) fut découvert en 1815 par Mary Anning. En 1380 ou 1609, les dinosaures étaient inconnus, et en 1920, beaucoup avaient déjà été identifiés."
   },
   {
-    "id": "1447",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1968 ?",
-    "answer": "Oliver!",
+    "id": "1505",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1954 ?",
+    "answer": "On the Waterfront",
     "badAnswers": [
-      "Funny Girl",
-      "The Lion in Winter",
-      "Romeo and Juliet"
+      "The Caine Mutiny",
+      "Seven Brides for Seven Brothers",
+      "Three Coins in the Fountain"
     ],
     "category": "Cinéma",
     "difficulty": "normal",
-    "description": "Oliver!, réalisé par Carol Reed, a remporté l'Oscar du meilleur film en 1968, une comédie musicale basée sur le roman de Charles Dickens."
+    "description": "On the Waterfront, réalisé par Elia Kazan, a remporté l'Oscar du meilleur film en 1954, un drame sur la corruption et la rédemption."
   },
   {
-    "id": "969",
-    "question": "Quel personnage n'est PAS un boss dans le jeu Crash Bash ?",
-    "answer": "Ripper Roo",
+    "id": "694",
+    "question": "Dans Fortnite, quel est le nom du lieu emblématique avec une statue de lama ?",
+    "answer": "Junk Junction",
     "badAnswers": [
-      "Papu Papu",
-      "Frères Komodo",
-      "Nitros Oxide"
+      "Tilted Towers",
+      "Retail Row",
+      "Pleasant Park"
     ],
     "category": "Jeux vidéo",
     "difficulty": "normal",
-    "description": "Ripper Roo, bien qu'il soit un personnage emblématique de la série Crash Bandicoot, n'est pas un boss dans Crash Bash, contrairement aux autres mentionnés."
+    "description": "Junk Junction est un lieu de Fortnite connu pour sa statue de lama, un symbole du jeu. Tilted Towers, Retail Row et Pleasant Park sont d'autres lieux, mais sans cette statue."
   },
   {
-    "id": "1162",
-    "question": "Quelle est la capitale administrative de la Bolivie ?",
-    "answer": "La Paz",
+    "id": "1477",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1959 ?",
+    "answer": "Ben-Hur",
     "badAnswers": [
-      "Sucre",
-      "Santa Cruz",
-      "Cochabamba"
+      "The Diary of Anne Frank",
+      "Anatomy of a Murder",
+      "Room at the Top"
+    ],
+    "category": "Cinéma",
+    "difficulty": "facile",
+    "description": "Ben-Hur, réalisé par William Wyler, a remporté l'Oscar du meilleur film en 1959, une épopée sur la vengeance et la rédemption dans la Rome antique."
+  },
+  {
+    "id": "1996",
+    "question": "Quel est le nom de l'inventeur du premier système de stent coronarien ?",
+    "answer": "Julio Palmaz",
+    "badAnswers": [
+      "Andreas Gruentzig",
+      "René Favaloro",
+      "Michael DeBakey"
+    ],
+    "category": "Médecine",
+    "difficulty": "difficile",
+    "description": "Julio Palmaz a développé le premier stent coronarien en 1986, révolutionnant le traitement des maladies cardiovasculaires."
+  },
+  {
+    "id": "1944",
+    "question": "Quel est la capitale de l'Île Maurice ?",
+    "answer": "Port Louis",
+    "badAnswers": [
+      "Curepipe",
+      "Quatre Bornes",
+      "Vacoas-Phoenix"
     ],
     "category": "Géographie",
     "difficulty": "facile",
-    "description": "La Paz est la capitale administrative de la Bolivie et la plus haute capitale du monde, située à plus de 3 600 mètres d'altitude."
+    "description": "Port Louis, capitale de l'Île Maurice, est une ville portuaire connue pour son marché central et sa citadelle."
   },
   {
-    "id": "1160",
-    "question": "Quel est le nom du dieu grec de la mort ?",
-    "answer": "Thanatos",
+    "id": "1448",
+    "question": "Quel est la capitale de Bahreïn ?",
+    "answer": "Manama",
     "badAnswers": [
-      "Hypnos",
-      "Morpheus",
-      "Hadès"
+      "Riffa",
+      "Muharraq",
+      "Hamad Town"
     ],
-    "category": "Mythologie",
+    "category": "Géographie",
     "difficulty": "normal",
-    "description": "Thanatos, dieu grec de la mort, est souvent représenté comme un personnage ailé apportant une mort paisible, frère d'Hypnos."
+    "description": "Manama, capitale de Bahreïn, est une ville côtière connue pour son souk animé et la mosquée Al-Fateh."
   },
   {
-    "id": "1236",
-    "question": "Quel est le nom du groupe qui a chanté 'Wish You Were Here' ?",
-    "answer": "Pink Floyd",
+    "id": "1656",
+    "question": "Dans quel jeu vidéo trouve-t-on le personnage Bulbizarre ?",
+    "answer": "Pokémon",
     "badAnswers": [
-      "The Doors",
-      "Led Zeppelin",
-      "The Rolling Stones"
+      "Super Mario",
+      "The Legend of Zelda",
+      "Kirby"
     ],
-    "category": "Musique",
+    "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "'Wish You Were Here', sorti en 1975 par Pink Floyd, est une chanson émouvante dédiée à Syd Barrett, tirée de l'album éponyme."
+    "description": "Bulbizarre, Pokémon de type plante et poison, est l'un des starters de la série Pokémon, évoluant en Herbizarre."
+  },
+  {
+    "id": "1493",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1956 ?",
+    "answer": "Around the World in 80 Days",
+    "badAnswers": [
+      "The King and I",
+      "Giant",
+      "Friendly Persuasion"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "Around the World in 80 Days, réalisé par Michael Anderson, a remporté l'Oscar du meilleur film en 1956, une aventure basée sur le roman de Jules Verne."
+  },
+  {
+    "id": "1391",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1977 ?",
+    "answer": "Annie Hall",
+    "badAnswers": [
+      "Star Wars",
+      "Close Encounters of the Third Kind",
+      "The Goodbye Girl"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "Annie Hall, réalisé par Woody Allen, a remporté l'Oscar du meilleur film en 1977, une comédie romantique sur l'amour et la névrose."
   }
 ]
