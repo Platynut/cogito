@@ -1,132 +1,132 @@
 [
   {
-    "id": "214",
-    "question": "À quelle date remonte la découverte du premier fossile de dinosaure entier ?",
-    "answer": "1815",
+    "id": "418",
+    "question": "Dans God of War (2018), quel est le nom du fils de Kratos ?",
+    "answer": "Atreus",
     "badAnswers": [
-      "1380",
-      "1609",
-      "1920"
-    ],
-    "category": "Science",
-    "difficulty": "normal",
-    "description": "Le premier fossile complet (un iguanodon) fut découvert en 1815 par Mary Anning. En 1380 ou 1609, les dinosaures étaient inconnus, et en 1920, beaucoup avaient déjà été identifiés."
-  },
-  {
-    "id": "1505",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1954 ?",
-    "answer": "On the Waterfront",
-    "badAnswers": [
-      "The Caine Mutiny",
-      "Seven Brides for Seven Brothers",
-      "Three Coins in the Fountain"
-    ],
-    "category": "Cinéma",
-    "difficulty": "normal",
-    "description": "On the Waterfront, réalisé par Elia Kazan, a remporté l'Oscar du meilleur film en 1954, un drame sur la corruption et la rédemption."
-  },
-  {
-    "id": "694",
-    "question": "Dans Fortnite, quel est le nom du lieu emblématique avec une statue de lama ?",
-    "answer": "Junk Junction",
-    "badAnswers": [
-      "Tilted Towers",
-      "Retail Row",
-      "Pleasant Park"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "normal",
-    "description": "Junk Junction est un lieu de Fortnite connu pour sa statue de lama, un symbole du jeu. Tilted Towers, Retail Row et Pleasant Park sont d'autres lieux, mais sans cette statue."
-  },
-  {
-    "id": "1477",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1959 ?",
-    "answer": "Ben-Hur",
-    "badAnswers": [
-      "The Diary of Anne Frank",
-      "Anatomy of a Murder",
-      "Room at the Top"
-    ],
-    "category": "Cinéma",
-    "difficulty": "facile",
-    "description": "Ben-Hur, réalisé par William Wyler, a remporté l'Oscar du meilleur film en 1959, une épopée sur la vengeance et la rédemption dans la Rome antique."
-  },
-  {
-    "id": "1996",
-    "question": "Quel est le nom de l'inventeur du premier système de stent coronarien ?",
-    "answer": "Julio Palmaz",
-    "badAnswers": [
-      "Andreas Gruentzig",
-      "René Favaloro",
-      "Michael DeBakey"
-    ],
-    "category": "Médecine",
-    "difficulty": "difficile",
-    "description": "Julio Palmaz a développé le premier stent coronarien en 1986, révolutionnant le traitement des maladies cardiovasculaires."
-  },
-  {
-    "id": "1944",
-    "question": "Quel est la capitale de l'Île Maurice ?",
-    "answer": "Port Louis",
-    "badAnswers": [
-      "Curepipe",
-      "Quatre Bornes",
-      "Vacoas-Phoenix"
-    ],
-    "category": "Géographie",
-    "difficulty": "facile",
-    "description": "Port Louis, capitale de l'Île Maurice, est une ville portuaire connue pour son marché central et sa citadelle."
-  },
-  {
-    "id": "1448",
-    "question": "Quel est la capitale de Bahreïn ?",
-    "answer": "Manama",
-    "badAnswers": [
-      "Riffa",
-      "Muharraq",
-      "Hamad Town"
-    ],
-    "category": "Géographie",
-    "difficulty": "normal",
-    "description": "Manama, capitale de Bahreïn, est une ville côtière connue pour son souk animé et la mosquée Al-Fateh."
-  },
-  {
-    "id": "1656",
-    "question": "Dans quel jeu vidéo trouve-t-on le personnage Bulbizarre ?",
-    "answer": "Pokémon",
-    "badAnswers": [
-      "Super Mario",
-      "The Legend of Zelda",
-      "Kirby"
+      "Deimos",
+      "Thor",
+      "Loki"
     ],
     "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "Bulbizarre, Pokémon de type plante et poison, est l'un des starters de la série Pokémon, évoluant en Herbizarre."
+    "description": "Atreus est le fils de Kratos dans God of War (2018), un jeune garçon qui accompagne son père dans une quête nordique. Deimos est le frère de Kratos dans les jeux précédents, et Thor et Loki sont des figures mythologiques, pas son fils."
   },
   {
-    "id": "1493",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1956 ?",
-    "answer": "Around the World in 80 Days",
+    "id": "1201",
+    "question": "Quel est le nom du groupe qui a chanté 'Paint It Black' ?",
+    "answer": "The Rolling Stones",
     "badAnswers": [
-      "The King and I",
-      "Giant",
-      "Friendly Persuasion"
+      "The Beatles",
+      "The Who",
+      "The Kinks"
     ],
-    "category": "Cinéma",
-    "difficulty": "normal",
-    "description": "Around the World in 80 Days, réalisé par Michael Anderson, a remporté l'Oscar du meilleur film en 1956, une aventure basée sur le roman de Jules Verne."
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Paint It Black', sorti en 1966 par The Rolling Stones, est une chanson rock psychédélique connue pour son utilisation du sitar."
   },
   {
-    "id": "1391",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1977 ?",
-    "answer": "Annie Hall",
+    "id": "459",
+    "question": "Quel est la capitale de l'Égypte ?",
+    "answer": "Le Caire",
     "badAnswers": [
-      "Star Wars",
-      "Close Encounters of the Third Kind",
-      "The Goodbye Girl"
+      "Alexandrie",
+      "Louxor",
+      "Gizeh"
     ],
-    "category": "Cinéma",
+    "category": "Géographie",
+    "difficulty": "facile",
+    "description": "Le Caire est la capitale de l'Égypte, une métropole majeure abritant les pyramides de Gizeh à proximité et le musée égyptien. Alexandrie, Louxor et Gizeh sont d'autres villes ou sites importants, mais pas la capitale."
+  },
+  {
+    "id": "930",
+    "question": "Quel est le nom du premier président de la République française ?",
+    "answer": "Louis-Napoléon Bonaparte",
+    "badAnswers": [
+      "Adolphe Thiers",
+      "Jules Grevy",
+      "Patrice de Mac Mahon"
+    ],
+    "category": "Histoire",
     "difficulty": "normal",
-    "description": "Annie Hall, réalisé par Woody Allen, a remporté l'Oscar du meilleur film en 1977, une comédie romantique sur l'amour et la névrose."
+    "description": "Louis-Napoléon Bonaparte, élu en 1848, fut le premier président de la République française. Il devint plus tard empereur sous le nom de Napoléon III."
+  },
+  {
+    "id": "746",
+    "question": "Dans Super Smash Bros. Ultimate, quel personnage est le protagoniste de EarthBound ?",
+    "answer": "Ness",
+    "badAnswers": [
+      "Lucas",
+      "Poo",
+      "Jeff"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "facile",
+    "description": "Ness est le protagoniste de EarthBound et un personnage jouable dans Super Smash Bros. Ultimate, utilisant des pouvoirs psychiques. Lucas est dans Mother 3, et Poo et Jeff sont des alliés."
+  },
+  {
+    "id": "49",
+    "question": "Quel est le seul mammifère capable de voler ?",
+    "answer": "Chauve-souris",
+    "badAnswers": [
+      "Écureuil volant",
+      "Lémurien",
+      "Opossum"
+    ],
+    "category": "Nature",
+    "difficulty": "normal",
+    "description": "Avec environ 1.400 espèces, ce sont les seuls mammifères maîtrisant le vol actif (contrairement au planage)."
+  },
+  {
+    "id": "1912",
+    "question": "Quel est le nom de l'inventeur du premier système de réfrigérateur ?",
+    "answer": "Carl von Linde",
+    "badAnswers": [
+      "Jacob Perkins",
+      "John Gorrie",
+      "Oliver Evans"
+    ],
+    "category": "Technologie",
+    "difficulty": "normal",
+    "description": "Carl von Linde a développé le premier réfrigérateur moderne à compression en 1876, utilisé pour la conservation alimentaire."
+  },
+  {
+    "id": "95",
+    "question": "Quelle est la capitale de la Thaïlande ?",
+    "answer": "Bangkok",
+    "badAnswers": [
+      "Phuket",
+      "Chiang Mai",
+      "Pattaya"
+    ],
+    "category": "Géographie",
+    "difficulty": "facile",
+    "description": "Officiellement 'Krung Thep Maha Nakhon', Bangkok est une mégapole de 10 millions d'habitants. Son nom complet détient le record mondial du plus long nom de ville (168 lettres en thaï)."
+  },
+  {
+    "id": "1000",
+    "question": "Quel est le pseudo par défaut de la princesse Garnet dans Final Fantasy IX ?",
+    "answer": "Dague",
+    "badAnswers": [
+      "Dirk",
+      "Garnet",
+      "Quina"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "facile",
+    "description": "Dans Final Fantasy IX, la princesse Garnet adopte le pseudo 'Dague' pour se cacher lorsqu'elle s'échappe du château d'Alexandrie."
+  },
+  {
+    "id": "1805",
+    "question": "Quel est le nom de l'auteur de 'Une vie' ?",
+    "answer": "Guy de Maupassant",
+    "badAnswers": [
+      "Émile Zola",
+      "Victor Hugo",
+      "Gustave Flaubert"
+    ],
+    "category": "Livres",
+    "difficulty": "normal",
+    "description": "Guy de Maupassant a écrit 'Une vie' (1883), un roman réaliste sur les désillusions d'une femme."
   }
 ]
