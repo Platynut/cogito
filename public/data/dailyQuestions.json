@@ -1,132 +1,132 @@
 [
   {
-    "id": "418",
-    "question": "Dans God of War (2018), quel est le nom du fils de Kratos ?",
-    "answer": "Atreus",
+    "id": "1210",
+    "question": "Quel est le nom de l'inventeur de la première dynamo pratique ?",
+    "answer": "Zénobe Gramme",
     "badAnswers": [
-      "Deimos",
-      "Thor",
-      "Loki"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Atreus est le fils de Kratos dans God of War (2018), un jeune garçon qui accompagne son père dans une quête nordique. Deimos est le frère de Kratos dans les jeux précédents, et Thor et Loki sont des figures mythologiques, pas son fils."
-  },
-  {
-    "id": "1201",
-    "question": "Quel est le nom du groupe qui a chanté 'Paint It Black' ?",
-    "answer": "The Rolling Stones",
-    "badAnswers": [
-      "The Beatles",
-      "The Who",
-      "The Kinks"
-    ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Paint It Black', sorti en 1966 par The Rolling Stones, est une chanson rock psychédélique connue pour son utilisation du sitar."
-  },
-  {
-    "id": "459",
-    "question": "Quel est la capitale de l'Égypte ?",
-    "answer": "Le Caire",
-    "badAnswers": [
-      "Alexandrie",
-      "Louxor",
-      "Gizeh"
-    ],
-    "category": "Géographie",
-    "difficulty": "facile",
-    "description": "Le Caire est la capitale de l'Égypte, une métropole majeure abritant les pyramides de Gizeh à proximité et le musée égyptien. Alexandrie, Louxor et Gizeh sont d'autres villes ou sites importants, mais pas la capitale."
-  },
-  {
-    "id": "930",
-    "question": "Quel est le nom du premier président de la République française ?",
-    "answer": "Louis-Napoléon Bonaparte",
-    "badAnswers": [
-      "Adolphe Thiers",
-      "Jules Grevy",
-      "Patrice de Mac Mahon"
+      "Michael Faraday",
+      "Thomas Edison",
+      "Nikola Tesla"
     ],
     "category": "Histoire",
     "difficulty": "normal",
-    "description": "Louis-Napoléon Bonaparte, élu en 1848, fut le premier président de la République française. Il devint plus tard empereur sous le nom de Napoléon III."
+    "description": "Zénobe Gramme a inventé la première dynamo pratique en 1871, une machine capable de produire de l'électricité en continu, basée sur le principe d'induction électromagnétique découvert par Michael Faraday."
   },
   {
-    "id": "746",
-    "question": "Dans Super Smash Bros. Ultimate, quel personnage est le protagoniste de EarthBound ?",
-    "answer": "Ness",
+    "id": "1579",
+    "question": "Quel est la capitale du Malawi ?",
+    "answer": "Lilongwe",
     "badAnswers": [
-      "Lucas",
-      "Poo",
-      "Jeff"
+      "Blantyre",
+      "Mzuzu",
+      "Zomba"
     ],
-    "category": "Jeux vidéo",
+    "category": "Géographie",
+    "difficulty": "normal",
+    "description": "Lilongwe, capitale du Malawi, est une ville planifiée connue pour son marché central et ses réserves naturelles environnantes."
+  },
+  {
+    "id": "1774",
+    "question": "Quel est le nom du groupe qui a chanté 'Ramblin' Man' ?",
+    "answer": "The Allman Brothers Band",
+    "badAnswers": [
+      "Lynyrd Skynyrd",
+      "ZZ Top",
+      "Creedence Clearwater Revival"
+    ],
+    "category": "Musique",
     "difficulty": "facile",
-    "description": "Ness est le protagoniste de EarthBound et un personnage jouable dans Super Smash Bros. Ultimate, utilisant des pouvoirs psychiques. Lucas est dans Mother 3, et Poo et Jeff sont des alliés."
+    "description": "'Ramblin' Man', sorti en 1973 par The Allman Brothers Band, est une chanson rock sudiste tirée de l'album Brothers and Sisters."
   },
   {
-    "id": "49",
-    "question": "Quel est le seul mammifère capable de voler ?",
-    "answer": "Chauve-souris",
+    "id": "180",
+    "question": "Dans quelle ville se trouve la fontaine de Trevi ?",
+    "answer": "Rome",
     "badAnswers": [
-      "Écureuil volant",
-      "Lémurien",
-      "Opossum"
-    ],
-    "category": "Nature",
-    "difficulty": "normal",
-    "description": "Avec environ 1.400 espèces, ce sont les seuls mammifères maîtrisant le vol actif (contrairement au planage)."
-  },
-  {
-    "id": "1912",
-    "question": "Quel est le nom de l'inventeur du premier système de réfrigérateur ?",
-    "answer": "Carl von Linde",
-    "badAnswers": [
-      "Jacob Perkins",
-      "John Gorrie",
-      "Oliver Evans"
-    ],
-    "category": "Technologie",
-    "difficulty": "normal",
-    "description": "Carl von Linde a développé le premier réfrigérateur moderne à compression en 1876, utilisé pour la conservation alimentaire."
-  },
-  {
-    "id": "95",
-    "question": "Quelle est la capitale de la Thaïlande ?",
-    "answer": "Bangkok",
-    "badAnswers": [
-      "Phuket",
-      "Chiang Mai",
-      "Pattaya"
+      "Venise",
+      "Barcelone",
+      "Séville"
     ],
     "category": "Géographie",
     "difficulty": "facile",
-    "description": "Officiellement 'Krung Thep Maha Nakhon', Bangkok est une mégapole de 10 millions d'habitants. Son nom complet détient le record mondial du plus long nom de ville (168 lettres en thaï)."
+    "description": "La fontaine de Trevi, chef-d'œuvre baroque, est située à Rome. Venise a ses canaux, Barcelone la Sagrada Família, et Séville l'Alcázar."
   },
   {
-    "id": "1000",
-    "question": "Quel est le pseudo par défaut de la princesse Garnet dans Final Fantasy IX ?",
-    "answer": "Dague",
+    "id": "2060",
+    "question": "Quel est le nom de l'inventeur du premier système de réseau Ethernet ?",
+    "answer": "Robert Metcalfe",
     "badAnswers": [
-      "Dirk",
-      "Garnet",
-      "Quina"
+      "Vinton Cerf",
+      "Tim Berners-Lee",
+      "Ray Tomlinson"
     ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Dans Final Fantasy IX, la princesse Garnet adopte le pseudo 'Dague' pour se cacher lorsqu'elle s'échappe du château d'Alexandrie."
+    "category": "Informatique",
+    "difficulty": "normal",
+    "description": "Robert Metcalfe, avec l'aide de son équipe chez Xerox PARC, a inventé Ethernet en 1973, un protocole clé pour les réseaux locaux (LAN)."
   },
   {
-    "id": "1805",
-    "question": "Quel est le nom de l'auteur de 'Une vie' ?",
-    "answer": "Guy de Maupassant",
+    "id": "1822",
+    "question": "Quel est le nom de l'auteur de 'De la Terre à la Lune' ?",
+    "answer": "Jules Verne",
     "badAnswers": [
-      "Émile Zola",
       "Victor Hugo",
+      "Émile Zola",
       "Gustave Flaubert"
     ],
     "category": "Livres",
+    "difficulty": "facile",
+    "description": "Jules Verne a écrit 'De la Terre à la Lune' (1865), un roman de science-fiction sur un voyage spatial."
+  },
+  {
+    "id": "213",
+    "question": "Quel arbre à la floraison rouge et abondante fleurit pour les fêtes de fin d’année sur l’île de la Réunion ?",
+    "answer": "Le flamboyant",
+    "badAnswers": [
+      "Le tamarin",
+      "Le frangipanier",
+      "Le vacoa"
+    ],
+    "category": "Nature",
     "difficulty": "normal",
-    "description": "Guy de Maupassant a écrit 'Une vie' (1883), un roman réaliste sur les désillusions d'une femme."
+    "description": "Le flamboyant, avec ses fleurs rouges spectaculaires, fleurit en décembre à La Réunion. Le tamarin produit des fruits, le frangipanier a des fleurs blanches/jaunes."
+  },
+  {
+    "id": "1115",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Mg ?",
+    "answer": "Magnésium",
+    "badAnswers": [
+      "Manganèse",
+      "Mercure",
+      "Molybdène"
+    ],
+    "category": "Science",
+    "difficulty": "facile",
+    "description": "Le magnésium, symbolisé par Mg, est un métal léger utilisé dans les alliages et essentiel pour les fonctions biologiques comme la photosynthèse."
+  },
+  {
+    "id": "1074",
+    "question": "Quel est le nom de l'élément chimique avec le symbole H ?",
+    "answer": "Hydrogène",
+    "badAnswers": [
+      "Hélium",
+      "Hafnium",
+      "Holmium"
+    ],
+    "category": "Science",
+    "difficulty": "facile",
+    "description": "L'hydrogène, avec le symbole H, est l'élément le plus léger et le plus abondant de l'univers, essentiel pour la formation des étoiles et des molécules."
+  },
+  {
+    "id": "300",
+    "question": "Quel était le métier de Frank West dans Dead Rising ?",
+    "answer": "Photojournaliste",
+    "badAnswers": [
+      "Concierge",
+      "Cuisinier",
+      "Chauffeur de taxi"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "normal",
+    "description": "Dans Dead Rising (2006), Frank West est un photojournaliste freelance qui se rend dans un centre commercial infesté de zombies pour couvrir une histoire. Son métier influence son gameplay, avec des mécaniques de photographie pour gagner des points. Les autres professions listées ne correspondent pas à son rôle."
   }
 ]
