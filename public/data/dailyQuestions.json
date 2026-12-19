@@ -1,132 +1,132 @@
 [
   {
-    "id": "594",
-    "question": "Quel est le nom du plus haut sommet d'Afrique ?",
-    "answer": "Kilimandjaro",
+    "id": "1373",
+    "question": "Quel est la capitale du Suriname ?",
+    "answer": "Paramaribo",
     "badAnswers": [
-      "Mont Kenya",
-      "Ruwenzori",
-      "Ras Dashen"
+      "Nieuw Nickerie",
+      "Moengo",
+      "Albina"
     ],
     "category": "Géographie",
-    "difficulty": "facile",
-    "description": "Le Kilimandjaro, en Tanzanie, est le plus haut sommet d'Afrique, culminant à 5 895 mètres. C'est un volcan emblématique. Le mont Kenya, le Ruwenzori et le Ras Dashen sont d'autres sommets africains, mais plus bas."
-  },
-  {
-    "id": "743",
-    "question": "Quel est la capitale de l'Autriche ?",
-    "answer": "Vienne",
-    "badAnswers": [
-      "Salzbourg",
-      "Innsbruck",
-      "Graz"
-    ],
-    "category": "Géographie",
-    "difficulty": "facile",
-    "description": "Vienne est la capitale de l'Autriche, connue pour ses palais comme Schönbrunn et sa scène musicale. Salzbourg, Innsbruck et Graz sont d'autres villes autrichiennes, mais pas la capitale."
-  },
-  {
-    "id": "739",
-    "question": "Dans Super Smash Bros. Ultimate, quel personnage est le protagoniste de Pikmin ?",
-    "answer": "Olimar",
-    "badAnswers": [
-      "Alph",
-      "Louie",
-      "Brittany"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Olimar est le protagoniste de la série Pikmin et un personnage jouable dans Super Smash Bros. Ultimate, commandant des Pikmin. Alph, Louie et Brittany sont d'autres personnages de la série."
-  },
-  {
-    "id": "708",
-    "question": "Quel est le plus grand rapace diurne du monde ?",
-    "answer": "Condor des Andes",
-    "badAnswers": [
-      "Aigle royal",
-      "Vautour fauve",
-      "Faucon pèlerin"
-    ],
-    "category": "Animaux",
     "difficulty": "normal",
-    "description": "Le condor des Andes est le plus grand rapace diurne, avec une envergure pouvant atteindre 3,2 mètres. L'aigle royal, le vautour fauve et le faucon pèlerin sont plus petits."
+    "description": "Paramaribo, capitale du Suriname, est une ville portuaire connue pour son architecture coloniale néerlandaise et son multiculturalisme."
   },
   {
-    "id": "661",
-    "question": "Dans Dota 2, quel héros est connu pour son sort Black Hole ?",
-    "answer": "Enigma",
+    "id": "1768",
+    "question": "Quel est le nom de l'auteur de 'Thérèse Raquin' ?",
+    "answer": "Émile Zola",
     "badAnswers": [
-      "Void Spirit",
-      "Dark Seer",
-      "Faceless Void"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "normal",
-    "description": "Enigma est un héros de Dota 2 connu pour son sort ultime Black Hole, qui aspire les ennemis dans une zone. Void Spirit, Dark Seer et Faceless Void ont d'autres sorts ultimes."
-  },
-  {
-    "id": "1678",
-    "question": "Dans quel jeu vidéo trouve-t-on le personnage Léviator ?",
-    "answer": "Pokémon",
-    "badAnswers": [
-      "Super Mario",
-      "The Legend of Zelda",
-      "Kirby"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Léviator, Pokémon de type eau et vol, est l'évolution de Magicarpe dans la série Pokémon, connu pour sa puissance."
-  },
-  {
-    "id": "1880",
-    "question": "Quel est le nom du groupe qui a chanté 'Foxy Lady' ?",
-    "answer": "Jimi Hendrix",
-    "badAnswers": [
-      "The Rolling Stones",
-      "The Who",
-      "The Doors"
-    ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Foxy Lady', sorti en 1967 par Jimi Hendrix, est une chanson rock tirée de l'album Are You Experienced."
-  },
-  {
-    "id": "1415",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1974 ?",
-    "answer": "The Godfather Part II",
-    "badAnswers": [
-      "Chinatown",
-      "The Conversation",
-      "Lenny"
-    ],
-    "category": "Cinéma",
-    "difficulty": "facile",
-    "description": "The Godfather Part II, réalisé par Francis Ford Coppola, a remporté l'Oscar du meilleur film en 1974, une suite épique sur la famille Corleone."
-  },
-  {
-    "id": "1292",
-    "question": "Quel est le nom de l'élément chimique avec le symbole Kr ?",
-    "answer": "Krypton",
-    "badAnswers": [
-      "Xenon",
-      "Radon",
-      "Argon"
-    ],
-    "category": "Science",
-    "difficulty": "normal",
-    "description": "Le krypton, symbolisé par Kr, est un gaz noble utilisé dans les lampes fluorescentes et les lasers, connu pour son éclat lumineux."
-  },
-  {
-    "id": "1735",
-    "question": "Quel est le nom de l'auteur de 'Les Essais' ?",
-    "answer": "Michel de Montaigne",
-    "badAnswers": [
-      "François Rabelais",
-      "Jean-Jacques Rousseau",
-      "Voltaire"
+      "Victor Hugo",
+      "Gustave Flaubert",
+      "Honoré de Balzac"
     ],
     "category": "Livres",
     "difficulty": "normal",
-    "description": "Michel de Montaigne a écrit 'Les Essais' (1580), une collection d'écrits philosophiques et introspectifs."
+    "description": "Émile Zola a écrit 'Thérèse Raquin' (1867), un roman naturaliste sur la passion et la culpabilité."
+  },
+  {
+    "id": "144",
+    "question": "Quelle capitale actuelle était appelée 'Philadelphia' du temps des Romains ?",
+    "answer": "Amman",
+    "badAnswers": [
+      "Téhéran",
+      "Damas",
+      "Bagdad"
+    ],
+    "category": "Histoire",
+    "difficulty": "difficile",
+    "description": "Amman, capitale de la Jordanie, s'appelait Philadelphia à l'époque romaine. Téhéran, Damas et Bagdad ont des noms historiques différents."
+  },
+  {
+    "id": "1234",
+    "question": "Quel est le nom du dieu grec de la justice ?",
+    "answer": "Thémis",
+    "badAnswers": [
+      "Athéna",
+      "Héra",
+      "Aphrodite"
+    ],
+    "category": "Mythologie",
+    "difficulty": "normal",
+    "description": "Thémis, déesse grecque de la justice et de l'ordre, est souvent représentée avec une balance, symbolisant l'équité et le droit."
+  },
+  {
+    "id": "204",
+    "question": "Quel est le nom du premier album des Black Eyed Peas ?",
+    "answer": "Behind the Front",
+    "badAnswers": [
+      "Bridging the Gap",
+      "Elephunk",
+      "Monkey Business"
+    ],
+    "category": "Musique",
+    "difficulty": "difficile",
+    "description": "'Behind the Front' (1998) est le premier album du groupe, avant leur succès mondial. 'Elephunk' (2003) inclut 'Where Is the Love?', et 'Monkey Business' (2005) 'My Humps'."
+  },
+  {
+    "id": "1791",
+    "question": "Quel est le nom du groupe qui a chanté 'Fortunate Son' ?",
+    "answer": "Creedence Clearwater Revival",
+    "badAnswers": [
+      "Lynyrd Skynyrd",
+      "The Allman Brothers Band",
+      "ZZ Top"
+    ],
+    "category": "Musique",
+    "difficulty": "facile",
+    "description": "'Fortunate Son', sorti en 1969 par Creedence Clearwater Revival, est une chanson rock tirée de l'album Willy and the Poor Boys."
+  },
+  {
+    "id": "1143",
+    "question": "Quel est le nom du dieu grec du sommeil ?",
+    "answer": "Hypnos",
+    "badAnswers": [
+      "Morpheus",
+      "Thanatos",
+      "Éros"
+    ],
+    "category": "Mythologie",
+    "difficulty": "normal",
+    "description": "Hypnos, dieu grec du sommeil, est souvent représenté comme un jeune homme ailé, frère de Thanatos (la mort) et père de Morpheus."
+  },
+  {
+    "id": "1970",
+    "question": "Quel est le nom de l'inventeur du premier système de défibrillateur ?",
+    "answer": "William Kouwenhoven",
+    "badAnswers": [
+      "Paul Zoll",
+      "Claude Beck",
+      "Bernard Lown"
+    ],
+    "category": "Médecine",
+    "difficulty": "difficile",
+    "description": "William Kouwenhoven a développé le premier défibrillateur à courant alternatif dans les années 1930, sauvant des vies."
+  },
+  {
+    "id": "1117",
+    "question": "Quel est le nom de l'auteur de 'Dracula' ?",
+    "answer": "Bram Stoker",
+    "badAnswers": [
+      "Mary Shelley",
+      "Edgar Allan Poe",
+      "H.P. Lovecraft"
+    ],
+    "category": "Livres",
+    "difficulty": "facile",
+    "description": "Bram Stoker a écrit 'Dracula' (1897), un roman gothique qui a popularisé le mythe du vampire et influencé la culture populaire."
+  },
+  {
+    "id": "1068",
+    "question": "Quel est le nom du dieu romain de la guerre ?",
+    "answer": "Mars",
+    "badAnswers": [
+      "Jupiter",
+      "Mercure",
+      "Neptune"
+    ],
+    "category": "Mythologie",
+    "difficulty": "facile",
+    "description": "Mars, équivalent romain d'Arès, est le dieu de la guerre, souvent associé à la bravoure et à la protection de Rome dans la mythologie."
   }
 ]
