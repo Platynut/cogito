@@ -1,132 +1,132 @@
 [
   {
-    "id": "1373",
-    "question": "Quel est la capitale du Suriname ?",
-    "answer": "Paramaribo",
+    "id": "1329",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Y ?",
+    "answer": "Yttrium",
     "badAnswers": [
-      "Nieuw Nickerie",
-      "Moengo",
-      "Albina"
+      "Ytterbium",
+      "Zirconium",
+      "Xenon"
     ],
-    "category": "Géographie",
+    "category": "Science",
     "difficulty": "normal",
-    "description": "Paramaribo, capitale du Suriname, est une ville portuaire connue pour son architecture coloniale néerlandaise et son multiculturalisme."
+    "description": "L'yttrium, symbolisé par Y, est un métal rare utilisé dans les lasers, les supraconducteurs et les écrans LED."
   },
   {
-    "id": "1768",
-    "question": "Quel est le nom de l'auteur de 'Thérèse Raquin' ?",
-    "answer": "Émile Zola",
+    "id": "1471",
+    "question": "Quel est le nom de l'inventeur du premier stéthoscope ?",
+    "answer": "René Laennec",
     "badAnswers": [
-      "Victor Hugo",
-      "Gustave Flaubert",
-      "Honoré de Balzac"
-    ],
-    "category": "Livres",
-    "difficulty": "normal",
-    "description": "Émile Zola a écrit 'Thérèse Raquin' (1867), un roman naturaliste sur la passion et la culpabilité."
-  },
-  {
-    "id": "144",
-    "question": "Quelle capitale actuelle était appelée 'Philadelphia' du temps des Romains ?",
-    "answer": "Amman",
-    "badAnswers": [
-      "Téhéran",
-      "Damas",
-      "Bagdad"
-    ],
-    "category": "Histoire",
-    "difficulty": "difficile",
-    "description": "Amman, capitale de la Jordanie, s'appelait Philadelphia à l'époque romaine. Téhéran, Damas et Bagdad ont des noms historiques différents."
-  },
-  {
-    "id": "1234",
-    "question": "Quel est le nom du dieu grec de la justice ?",
-    "answer": "Thémis",
-    "badAnswers": [
-      "Athéna",
-      "Héra",
-      "Aphrodite"
-    ],
-    "category": "Mythologie",
-    "difficulty": "normal",
-    "description": "Thémis, déesse grecque de la justice et de l'ordre, est souvent représentée avec une balance, symbolisant l'équité et le droit."
-  },
-  {
-    "id": "204",
-    "question": "Quel est le nom du premier album des Black Eyed Peas ?",
-    "answer": "Behind the Front",
-    "badAnswers": [
-      "Bridging the Gap",
-      "Elephunk",
-      "Monkey Business"
-    ],
-    "category": "Musique",
-    "difficulty": "difficile",
-    "description": "'Behind the Front' (1998) est le premier album du groupe, avant leur succès mondial. 'Elephunk' (2003) inclut 'Where Is the Love?', et 'Monkey Business' (2005) 'My Humps'."
-  },
-  {
-    "id": "1791",
-    "question": "Quel est le nom du groupe qui a chanté 'Fortunate Son' ?",
-    "answer": "Creedence Clearwater Revival",
-    "badAnswers": [
-      "Lynyrd Skynyrd",
-      "The Allman Brothers Band",
-      "ZZ Top"
-    ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Fortunate Son', sorti en 1969 par Creedence Clearwater Revival, est une chanson rock tirée de l'album Willy and the Poor Boys."
-  },
-  {
-    "id": "1143",
-    "question": "Quel est le nom du dieu grec du sommeil ?",
-    "answer": "Hypnos",
-    "badAnswers": [
-      "Morpheus",
-      "Thanatos",
-      "Éros"
-    ],
-    "category": "Mythologie",
-    "difficulty": "normal",
-    "description": "Hypnos, dieu grec du sommeil, est souvent représenté comme un jeune homme ailé, frère de Thanatos (la mort) et père de Morpheus."
-  },
-  {
-    "id": "1970",
-    "question": "Quel est le nom de l'inventeur du premier système de défibrillateur ?",
-    "answer": "William Kouwenhoven",
-    "badAnswers": [
-      "Paul Zoll",
-      "Claude Beck",
-      "Bernard Lown"
+      "Edward Jenner",
+      "Louis Pasteur",
+      "Joseph Lister"
     ],
     "category": "Médecine",
-    "difficulty": "difficile",
-    "description": "William Kouwenhoven a développé le premier défibrillateur à courant alternatif dans les années 1930, sauvant des vies."
+    "difficulty": "normal",
+    "description": "René Laennec a inventé le stéthoscope en 1816, permettant aux médecins d'écouter les sons internes du corps pour diagnostiquer les maladies."
   },
   {
-    "id": "1117",
-    "question": "Quel est le nom de l'auteur de 'Dracula' ?",
-    "answer": "Bram Stoker",
+    "id": "20",
+    "question": "Quelle est la plus grande planète du système solaire ?",
+    "answer": "Jupiter",
     "badAnswers": [
-      "Mary Shelley",
-      "Edgar Allan Poe",
-      "H.P. Lovecraft"
+      "Saturne",
+      "Neptune",
+      "Terre"
+    ],
+    "category": "Science",
+    "difficulty": "facile",
+    "description": "Avec un diamètre de 142.984 km, Jupiter pourrait contenir 1.300 Terres. C'est une géante gazeuse."
+  },
+  {
+    "id": "1817",
+    "question": "Quel est le nom de l'auteur de 'Vingt mille lieues sous les mers' ?",
+    "answer": "Jules Verne",
+    "badAnswers": [
+      "Victor Hugo",
+      "Émile Zola",
+      "Gustave Flaubert"
     ],
     "category": "Livres",
     "difficulty": "facile",
-    "description": "Bram Stoker a écrit 'Dracula' (1897), un roman gothique qui a popularisé le mythe du vampire et influencé la culture populaire."
+    "description": "Jules Verne a écrit 'Vingt mille lieues sous les mers' (1870), un roman d'aventure sur le sous-marin Nautilus."
   },
   {
-    "id": "1068",
-    "question": "Quel est le nom du dieu romain de la guerre ?",
-    "answer": "Mars",
+    "id": "795",
+    "question": "Dans Death Stranding, quel est le nom du protagoniste ?",
+    "answer": "Sam Porter Bridges",
     "badAnswers": [
-      "Jupiter",
-      "Mercure",
-      "Neptune"
+      "Cliff Unger",
+      "Die-Hardman",
+      "Fragile"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "facile",
+    "description": "Sam Porter Bridges est le protagoniste de Death Stranding, chargé de reconnecter un monde fragmenté. Cliff Unger, Die-Hardman et Fragile sont d'autres personnages du jeu."
+  },
+  {
+    "id": "998",
+    "question": "D'où vient le titre du livre 'Le Silence des agneaux' ?",
+    "answer": "Le traumatisme d'enfance du personnage principal",
+    "badAnswers": [
+      "Le lien avec le meurtre d'innocents",
+      "Le plat préféré du méchant",
+      "La voix des innocents étouffée par les puissants"
+    ],
+    "category": "Livres",
+    "difficulty": "difficile",
+    "description": "Le titre Le Silence des agneaux fait référence au souvenir traumatique de Clarice Starling, qui associe le silence des agneaux à son enfance difficile."
+  },
+  {
+    "id": "1377",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1980 ?",
+    "answer": "Ordinary People",
+    "badAnswers": [
+      "Raging Bull",
+      "The Elephant Man",
+      "Coal Miner's Daughter"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "Ordinary People, réalisé par Robert Redford, a remporté l'Oscar du meilleur film en 1980, un drame sur les tensions familiales."
+  },
+  {
+    "id": "715",
+    "question": "Quel est le plus grand reptile marin du monde ?",
+    "answer": "Crocodile marin",
+    "badAnswers": [
+      "Tortue luth",
+      "Iguane marin",
+      "Serpent de mer"
+    ],
+    "category": "Animaux",
+    "difficulty": "normal",
+    "description": "Le crocodile marin est le plus grand reptile marin, pouvant atteindre 7 mètres de long. La tortue luth, l'iguane marin et le serpent de mer sont plus petits."
+  },
+  {
+    "id": "420",
+    "question": "Quel artiste a peint La Persistance de la mémoire, célèbre pour ses horloges molles ?",
+    "answer": "Salvador Dalí",
+    "badAnswers": [
+      "Pablo Picasso",
+      "Max Ernst",
+      "René Magritte"
+    ],
+    "category": "Art",
+    "difficulty": "facile",
+    "description": "La Persistance de la mémoire (1931) de Salvador Dalí est une œuvre surréaliste emblématique, connue pour ses horloges molles fondant dans un paysage onirique. Picasso, Ernst et Magritte sont d’autres artistes surréalistes ou modernes, mais Dalí est l’auteur de ce tableau."
+  },
+  {
+    "id": "601",
+    "question": "Quel dieu japonais est associé à la foudre, au tonnerre et aux tempêtes ?",
+    "answer": "Raijin",
+    "badAnswers": [
+      "Fujin",
+      "Susanoo",
+      "Hachiman"
     ],
     "category": "Mythologie",
-    "difficulty": "facile",
-    "description": "Mars, équivalent romain d'Arès, est le dieu de la guerre, souvent associé à la bravoure et à la protection de Rome dans la mythologie."
+    "difficulty": "normal",
+    "description": "Raijin est représenté avec des marteaux et des tambours, craignant de provoquer des tempêtes. Il est gardien des entrées de temple, symbole de protection."
   }
 ]
