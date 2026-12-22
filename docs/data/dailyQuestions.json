@@ -1,99 +1,86 @@
 [
   {
-    "id": "1985",
-    "question": "Quel est le nom de l'auteur de 'La Critique de la raison dialectique' ?",
-    "answer": "Jean-Paul Sartre",
+    "id": "1105",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 2023 ?",
+    "answer": "Oppenheimer",
     "badAnswers": [
-      "Albert Camus",
-      "Simone de Beauvoir",
-      "André Gide"
-    ],
-    "category": "Livres",
-    "difficulty": "normal",
-    "description": "Jean-Paul Sartre a écrit 'La Critique de la raison dialectique' (1960), un traité philosophique sur le marxisme."
-  },
-  {
-    "id": "183",
-    "question": "Qui a écrit la pièce de théâtre Cyrano de Bergerac ?",
-    "answer": "Edmond Rostand",
-    "badAnswers": [
-      "Victor Hugo",
-      "Molière",
-      "Alfred de Musset"
-    ],
-    "category": "Littérature",
-    "difficulty": "normal",
-    "description": "'Cyrano de Bergerac' (1897) est une pièce en vers d'Edmond Rostand. Victor Hugo a écrit 'Hernani', Molière 'Le Misanthrope', et Musset 'Lorenzaccio'."
-  },
-  {
-    "id": "1964",
-    "question": "Quel est le nom de l'auteur de 'Les Beaux Quartiers' ?",
-    "answer": "Louis Aragon",
-    "badAnswers": [
-      "Jean-Paul Sartre",
-      "Albert Camus",
-      "André Gide"
-    ],
-    "category": "Livres",
-    "difficulty": "normal",
-    "description": "Louis Aragon a écrit 'Les Beaux Quartiers' (1936), un roman sur les inégalités sociales dans la France bourgeoise."
-  },
-  {
-    "id": "516",
-    "question": "Quel est la capitale de l'Inde ?",
-    "answer": "New Delhi",
-    "badAnswers": [
-      "Mumbai",
-      "Kolkata",
-      "Chennai"
-    ],
-    "category": "Géographie",
-    "difficulty": "facile",
-    "description": "New Delhi est la capitale de l'Inde, abritant le Parlement et la Porte de l'Inde. C'est une ville planifiée distincte de Delhi. Mumbai, Kolkata et Chennai sont d'autres grandes villes indiennes, mais pas la capitale."
-  },
-  {
-    "id": "1219",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 2005 ?",
-    "answer": "Crash",
-    "badAnswers": [
-      "Brokeback Mountain",
-      "Capote",
-      "Munich"
+      "Poor Things",
+      "Killers of the Flower Moon",
+      "Barbie"
     ],
     "category": "Cinéma",
     "difficulty": "normal",
-    "description": "Crash, réalisé par Paul Haggis, a remporté l'Oscar du meilleur film en 2005, explorant les tensions raciales à Los Angeles."
+    "description": "Oppenheimer, réalisé par Christopher Nolan, a remporté l'Oscar du meilleur film lors de la 95ᵉ cérémonie en 2023, avec sept statuettes au total, dont meilleur réalisateur et meilleur acteur."
   },
   {
-    "id": "581",
-    "question": "Dans Dark Souls III, quel est le nom du royaume où se déroule l'histoire ?",
-    "answer": "Lothric",
+    "id": "1188",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 2009 ?",
+    "answer": "The Hurt Locker",
     "badAnswers": [
-      "Lordran",
-      "Drangleic",
-      "Yharnam"
+      "Avatar",
+      "Inglourious Basterds",
+      "Up in the Air"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "The Hurt Locker, réalisé par Kathryn Bigelow, a remporté l'Oscar du meilleur film en 2009, explorant la tension des démineurs en Irak."
+  },
+  {
+    "id": "1598",
+    "question": "Dans quel jeu vidéo trouve-t-on le personnage Zelda ?",
+    "answer": "The Legend of Zelda",
+    "badAnswers": [
+      "Super Mario",
+      "Metroid",
+      "Fire Emblem"
     ],
     "category": "Jeux vidéo",
-    "difficulty": "normal",
-    "description": "Dark Souls III se déroule dans le royaume de Lothric, où le joueur explore un monde en déclin pour rallumer la Première Flamme. Lordran et Drangleic sont dans Dark Souls et Dark Souls II, et Yharnam dans Bloodborne."
+    "difficulty": "facile",
+    "description": "Zelda, princesse d'Hyrule, est un personnage central de la série The Legend of Zelda, souvent sauvée par le héros Link."
   },
   {
-    "id": "784",
-    "question": "Quel scientifique a découvert la loi de la conservation de la charge électrique ?",
-    "answer": "Benjamin Franklin",
+    "id": "2128",
+    "question": "Quel est le nom de l'auteur de 'Orphée' ?",
+    "answer": "Jean Cocteau",
     "badAnswers": [
-      "Michael Faraday",
-      "André-Marie Ampère",
-      "Georg Ohm"
+      "Jean-Paul Sartre",
+      "Albert Camus",
+      "Simone de Beauvoir"
     ],
-    "category": "Science",
-    "difficulty": "difficile",
-    "description": "Benjamin Franklin a établi les bases de la conservation de la charge électrique au XVIIIe siècle avec ses travaux sur l'électricité. Faraday, Ampère et Ohm ont contribué à d'autres aspects de l'électromagnétisme."
+    "category": "Livres",
+    "difficulty": "normal",
+    "description": "Jean Cocteau a écrit 'Orphée' (1926), une pièce de théâtre inspirée du mythe grec d'Orphée et Eurydice."
   },
   {
-    "id": "2008",
-    "question": "Quel est le nom du groupe qui a chanté 'Please Please Me' ?",
-    "answer": "The Beatles",
+    "id": "672",
+    "question": "Dans Star Wars, quel est le nom du maître Jedi qui découvre Anakin Skywalker ?",
+    "answer": "Qui-Gon Jinn",
+    "badAnswers": [
+      "Obi-Wan Kenobi",
+      "Yoda",
+      "Mace Windu"
+    ],
+    "category": "Cinéma",
+    "difficulty": "facile",
+    "description": "Qui-Gon Jinn découvre Anakin Skywalker dans Star Wars : La Menace fantôme sur Tatooine. Obi-Wan devient son maître, Yoda est un leader Jedi, et Mace Windu un membre du Conseil."
+  },
+  {
+    "id": "120",
+    "question": "Quelle est cette danse d’origine espagnole ?",
+    "answer": "Flamenco",
+    "badAnswers": [
+      "Mambo",
+      "Jive",
+      "Valse"
+    ],
+    "category": "Danse",
+    "difficulty": "normal",
+    "description": "Le flamenco est une danse traditionnelle espagnole, originaire d'Andalousie. Le mambo est cubain, le jive est américain et la valse est européenne."
+  },
+  {
+    "id": "1875",
+    "question": "Quel est le nom du groupe qui a chanté 'Hey Joe' ?",
+    "answer": "Jimi Hendrix",
     "badAnswers": [
       "The Rolling Stones",
       "The Who",
@@ -101,32 +88,45 @@
     ],
     "category": "Musique",
     "difficulty": "facile",
-    "description": "'Please Please Me', sorti en 1963 par The Beatles, est une chanson pop tirée de leur premier album éponyme."
+    "description": "'Hey Joe', sorti en 1966 par Jimi Hendrix, est une chanson rock tirée de l'album Are You Experienced."
   },
   {
-    "id": "167",
-    "question": "Dans quelle série peut-on entendre la phrase : 'Faut arrêter ces conneries de nord et de sud ! Une fois pour toutes, le nord, suivant comment on est tourné, ça change tout !' ?",
-    "answer": "Kaamelott",
+    "id": "651",
+    "question": "Dans Bloodborne, quel est le nom du boss connu pour son apparence de loup-garou ?",
+    "answer": "Vicaire Amelia",
     "badAnswers": [
-      "Loïs & Clark",
-      "Caméra Café",
-      "Game of Thrones"
+      "Clerc Bestial",
+      "Père Gascoigne",
+      "Ludwig"
     ],
-    "category": "Séries",
-    "difficulty": "facile",
-    "description": "Cette réplique culte est prononcée par le roi Arthur dans 'Kaamelott' (Livre I, épisode 'La Réponse'). Les autres séries n'ont pas ce type d'humour absurde."
-  },
-  {
-    "id": "1263",
-    "question": "Quel est le nom de l'élément chimique avec le symbole Bi ?",
-    "answer": "Bismuth",
-    "badAnswers": [
-      "Bore",
-      "Brome",
-      "Baryum"
-    ],
-    "category": "Science",
+    "category": "Jeux vidéo",
     "difficulty": "normal",
-    "description": "Le bismuth, symbolisé par Bi, est un métal utilisé dans les alliages et les médicaments, connu pour ses cristaux iridescents."
+    "description": "Le Vicaire Amelia est un boss de Bloodborne qui se transforme en une créature lupine géante dans la cathédrale. Le Clerc Bestial, Gascoigne et Ludwig sont d'autres boss, mais avec des caractéristiques différentes."
+  },
+  {
+    "id": "81",
+    "question": "Qui a dirigé 'Le Parrain' ?",
+    "answer": "Francis Ford Coppola",
+    "badAnswers": [
+      "Martin Scorsese",
+      "Steven Spielberg",
+      "Alfred Hitchcock"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "Sorti en 1972, ce film adapté du roman de Mario Puzo a révolutionné le cinéma avec Marlon Brando et Al Pacino. Il a remporté 3 Oscars."
+  },
+  {
+    "id": "2123",
+    "question": "Quel est le nom de l'inventeur du premier système de stimulateur cardiaque implantable ?",
+    "answer": "Wilson Greatbatch",
+    "badAnswers": [
+      "William Kouwenhoven",
+      "Michel Mirowski",
+      "Paul Zoll"
+    ],
+    "category": "Médecine",
+    "difficulty": "normal",
+    "description": "Wilson Greatbatch a inventé le premier stimulateur cardiaque implantable en 1958, révolutionnant la cardiologie."
   }
 ]
