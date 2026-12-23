@@ -1,132 +1,132 @@
 [
   {
-    "id": "1105",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 2023 ?",
-    "answer": "Oppenheimer",
+    "id": "1060",
+    "question": "Quel est le nom du dieu grec de l'amour ?",
+    "answer": "Éros",
     "badAnswers": [
-      "Poor Things",
-      "Killers of the Flower Moon",
-      "Barbie"
+      "Arès",
+      "Apollon",
+      "Dionysos"
     ],
-    "category": "Cinéma",
-    "difficulty": "normal",
-    "description": "Oppenheimer, réalisé par Christopher Nolan, a remporté l'Oscar du meilleur film lors de la 95ᵉ cérémonie en 2023, avec sept statuettes au total, dont meilleur réalisateur et meilleur acteur."
+    "category": "Mythologie",
+    "difficulty": "facile",
+    "description": "Éros, dans la mythologie grecque, est le dieu de l'amour et du désir, souvent représenté comme un jeune homme ailé armé d'un arc et de flèches."
   },
   {
-    "id": "1188",
-    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 2009 ?",
-    "answer": "The Hurt Locker",
+    "id": "357",
+    "question": "Dans The Sims, quel est le nom de la monnaie utilisée dans le jeu ?",
+    "answer": "Simflouz",
     "badAnswers": [
-      "Avatar",
-      "Inglourious Basterds",
-      "Up in the Air"
-    ],
-    "category": "Cinéma",
-    "difficulty": "normal",
-    "description": "The Hurt Locker, réalisé par Kathryn Bigelow, a remporté l'Oscar du meilleur film en 2009, explorant la tension des démineurs en Irak."
-  },
-  {
-    "id": "1598",
-    "question": "Dans quel jeu vidéo trouve-t-on le personnage Zelda ?",
-    "answer": "The Legend of Zelda",
-    "badAnswers": [
-      "Super Mario",
-      "Metroid",
-      "Fire Emblem"
+      "Simoleons",
+      "Simdollars",
+      "Simcents"
     ],
     "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "Zelda, princesse d'Hyrule, est un personnage central de la série The Legend of Zelda, souvent sauvée par le héros Link."
+    "description": "Dans The Sims, la monnaie utilisée est appelée Simflouz en français (Simoleons en anglais). C'est l'unité monétaire pour acheter des objets, construire des maisons, etc. Les autres options sont des termes inventés ou incorrects dans le contexte du jeu."
   },
   {
-    "id": "2128",
-    "question": "Quel est le nom de l'auteur de 'Orphée' ?",
-    "answer": "Jean Cocteau",
+    "id": "1747",
+    "question": "Quel est le nom de l'auteur de 'La Condition humaine' ?",
+    "answer": "André Malraux",
     "badAnswers": [
       "Jean-Paul Sartre",
       "Albert Camus",
-      "Simone de Beauvoir"
+      "André Gide"
     ],
     "category": "Livres",
     "difficulty": "normal",
-    "description": "Jean Cocteau a écrit 'Orphée' (1926), une pièce de théâtre inspirée du mythe grec d'Orphée et Eurydice."
+    "description": "André Malraux a écrit 'La Condition humaine' (1933), un roman sur la révolution chinoise et l'existentialisme."
   },
   {
-    "id": "672",
-    "question": "Dans Star Wars, quel est le nom du maître Jedi qui découvre Anakin Skywalker ?",
-    "answer": "Qui-Gon Jinn",
+    "id": "321",
+    "question": "Dans Super Mario Bros., quel est le nom de la princesse que Mario doit sauver ?",
+    "answer": "Peach",
     "badAnswers": [
-      "Obi-Wan Kenobi",
-      "Yoda",
-      "Mace Windu"
+      "Daisy",
+      "Rosalina",
+      "Toadette"
     ],
-    "category": "Cinéma",
+    "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "Qui-Gon Jinn découvre Anakin Skywalker dans Star Wars : La Menace fantôme sur Tatooine. Obi-Wan devient son maître, Yoda est un leader Jedi, et Mace Windu un membre du Conseil."
+    "description": "Dans Super Mario Bros., Mario doit sauver la Princesse Peach, enlevée par Bowser. Peach est un personnage central de la série, régnant sur le Royaume Champignon. Daisy, Rosalina et Toadette sont d'autres personnages féminins, mais elles ne sont pas la princesse à sauver dans ce jeu."
   },
   {
-    "id": "120",
-    "question": "Quelle est cette danse d’origine espagnole ?",
-    "answer": "Flamenco",
+    "id": "571",
+    "question": "Quel est le plus grand amphibien du monde ?",
+    "answer": "Salamandre géante de Chine",
     "badAnswers": [
-      "Mambo",
-      "Jive",
-      "Valse"
+      "Grenouille Goliath",
+      "Crapaud buffle",
+      "Triton à crête"
     ],
-    "category": "Danse",
+    "category": "Animaux",
     "difficulty": "normal",
-    "description": "Le flamenco est une danse traditionnelle espagnole, originaire d'Andalousie. Le mambo est cubain, le jive est américain et la valse est européenne."
+    "description": "La salamandre géante de Chine est le plus grand amphibien, pouvant atteindre 1,8 mètre de long. La grenouille Goliath, le crapaud buffle et le triton à crête sont plus petits."
   },
   {
-    "id": "1875",
-    "question": "Quel est le nom du groupe qui a chanté 'Hey Joe' ?",
-    "answer": "Jimi Hendrix",
+    "id": "1699",
+    "question": "Quel est la capitale de Taïwan ?",
+    "answer": "Taipei",
     "badAnswers": [
-      "The Rolling Stones",
-      "The Who",
-      "The Doors"
+      "Kaohsiung",
+      "Tainan",
+      "Taichung"
     ],
-    "category": "Musique",
+    "category": "Géographie",
     "difficulty": "facile",
-    "description": "'Hey Joe', sorti en 1966 par Jimi Hendrix, est une chanson rock tirée de l'album Are You Experienced."
+    "description": "Taipei, capitale de Taïwan, est connue pour sa tour Taipei 101, ses marchés de nuit et ses temples."
   },
   {
-    "id": "651",
-    "question": "Dans Bloodborne, quel est le nom du boss connu pour son apparence de loup-garou ?",
-    "answer": "Vicaire Amelia",
+    "id": "783",
+    "question": "Dans The Witcher 3: Wild Hunt, quel est le nom de la sorcière rousse de Velen ?",
+    "answer": "Keira Metz",
     "badAnswers": [
-      "Clerc Bestial",
-      "Père Gascoigne",
-      "Ludwig"
+      "Yennefer",
+      "Triss",
+      "Ciri"
     ],
     "category": "Jeux vidéo",
     "difficulty": "normal",
-    "description": "Le Vicaire Amelia est un boss de Bloodborne qui se transforme en une créature lupine géante dans la cathédrale. Le Clerc Bestial, Gascoigne et Ludwig sont d'autres boss, mais avec des caractéristiques différentes."
+    "description": "Keira Metz est la sorcière rousse de Velen dans The Witcher 3: Wild Hunt, alliée de Geralt. Yennefer et Triss sont d'autres sorcières, et Ciri est sa fille adoptive."
   },
   {
-    "id": "81",
-    "question": "Qui a dirigé 'Le Parrain' ?",
-    "answer": "Francis Ford Coppola",
+    "id": "1174",
+    "question": "Quel est la capitale de l'Ouganda ?",
+    "answer": "Kampala",
     "badAnswers": [
-      "Martin Scorsese",
-      "Steven Spielberg",
-      "Alfred Hitchcock"
+      "Gulu",
+      "Jinja",
+      "Mbale"
     ],
-    "category": "Cinéma",
+    "category": "Géographie",
     "difficulty": "normal",
-    "description": "Sorti en 1972, ce film adapté du roman de Mario Puzo a révolutionné le cinéma avec Marlon Brando et Al Pacino. Il a remporté 3 Oscars."
+    "description": "Kampala, capitale de l'Ouganda, est une ville animée située près du lac Victoria, centre économique et culturel du pays."
   },
   {
-    "id": "2123",
-    "question": "Quel est le nom de l'inventeur du premier système de stimulateur cardiaque implantable ?",
-    "answer": "Wilson Greatbatch",
+    "id": "22",
+    "question": "Quelle ville est surnommée 'la Grosse Pomme' ?",
+    "answer": "New York",
     "badAnswers": [
-      "William Kouwenhoven",
-      "Michel Mirowski",
-      "Paul Zoll"
+      "Paris",
+      "Londres",
+      "Tokyo"
     ],
-    "category": "Médecine",
+    "category": "Géographie",
+    "difficulty": "facile",
+    "description": "Ce surnom date des années 1920 quand un journaliste sportif l'utilisa pour désigner les prix hippiques new-yorkais."
+  },
+  {
+    "id": "1178",
+    "question": "Quel est la capitale du Zimbabwe ?",
+    "answer": "Harare",
+    "badAnswers": [
+      "Bulawayo",
+      "Gweru",
+      "Mutare"
+    ],
+    "category": "Géographie",
     "difficulty": "normal",
-    "description": "Wilson Greatbatch a inventé le premier stimulateur cardiaque implantable en 1958, révolutionnant la cardiologie."
+    "description": "Harare, capitale du Zimbabwe, est une ville moderne connue pour ses musées, ses parcs et son rôle économique en Afrique australe."
   }
 ]
