@@ -1,132 +1,132 @@
 [
   {
-    "id": "1060",
-    "question": "Quel est le nom du dieu grec de l'amour ?",
-    "answer": "Éros",
+    "id": "326",
+    "question": "Quel peintre a créé La Nuit étoilée ?",
+    "answer": "Vincent van Gogh",
     "badAnswers": [
-      "Arès",
-      "Apollon",
-      "Dionysos"
+      "Pablo Picasso",
+      "Claude Monet",
+      "Edvard Munch"
+    ],
+    "category": "Art",
+    "difficulty": "facile",
+    "description": "La Nuit étoilée est une œuvre emblématique de Vincent van Gogh, peinte en 1889. Ce tableau post-impressionniste, représentant un ciel étoilé tourbillonnant, est l'une des œuvres les plus reconnaissables au monde. Picasso, Monet et Munch sont d'autres artistes célèbres, mais ils n'ont pas créé cette œuvre."
+  },
+  {
+    "id": "703",
+    "question": "Quelle femme fantomatique des côtes attire les pêcheurs vers la noyade ?",
+    "answer": "Iso-onna",
+    "badAnswers": [
+      "Yuki-onna",
+      "Jorōgumo",
+      "Onryō"
     ],
     "category": "Mythologie",
-    "difficulty": "facile",
-    "description": "Éros, dans la mythologie grecque, est le dieu de l'amour et du désir, souvent représenté comme un jeune homme ailé armé d'un arc et de flèches."
-  },
-  {
-    "id": "357",
-    "question": "Dans The Sims, quel est le nom de la monnaie utilisée dans le jeu ?",
-    "answer": "Simflouz",
-    "badAnswers": [
-      "Simoleons",
-      "Simdollars",
-      "Simcents"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Dans The Sims, la monnaie utilisée est appelée Simflouz en français (Simoleons en anglais). C'est l'unité monétaire pour acheter des objets, construire des maisons, etc. Les autres options sont des termes inventés ou incorrects dans le contexte du jeu."
-  },
-  {
-    "id": "1747",
-    "question": "Quel est le nom de l'auteur de 'La Condition humaine' ?",
-    "answer": "André Malraux",
-    "badAnswers": [
-      "Jean-Paul Sartre",
-      "Albert Camus",
-      "André Gide"
-    ],
-    "category": "Livres",
     "difficulty": "normal",
-    "description": "André Malraux a écrit 'La Condition humaine' (1933), un roman sur la révolution chinoise et l'existentialisme."
+    "description": "L'Iso-onna est un esprit féminin qui hante les côtes et séduit les pêcheurs pour les entraîner sous l'eau."
   },
   {
-    "id": "321",
-    "question": "Dans Super Mario Bros., quel est le nom de la princesse que Mario doit sauver ?",
-    "answer": "Peach",
+    "id": "1129",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Al ?",
+    "answer": "Aluminium",
     "badAnswers": [
-      "Daisy",
-      "Rosalina",
-      "Toadette"
+      "Argon",
+      "Antimoine",
+      "Astatine"
     ],
-    "category": "Jeux vidéo",
+    "category": "Science",
     "difficulty": "facile",
-    "description": "Dans Super Mario Bros., Mario doit sauver la Princesse Peach, enlevée par Bowser. Peach est un personnage central de la série, régnant sur le Royaume Champignon. Daisy, Rosalina et Toadette sont d'autres personnages féminins, mais elles ne sont pas la princesse à sauver dans ce jeu."
+    "description": "L'aluminium, symbolisé par Al, est un métal léger et résistant utilisé dans l'industrie, notamment pour les avions et les emballages."
   },
   {
-    "id": "571",
-    "question": "Quel est le plus grand amphibien du monde ?",
-    "answer": "Salamandre géante de Chine",
+    "id": "1360",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Nd ?",
+    "answer": "Néodyme",
     "badAnswers": [
-      "Grenouille Goliath",
-      "Crapaud buffle",
-      "Triton à crête"
+      "Nickel",
+      "Niobium",
+      "Nobelium"
     ],
-    "category": "Animaux",
-    "difficulty": "normal",
-    "description": "La salamandre géante de Chine est le plus grand amphibien, pouvant atteindre 1,8 mètre de long. La grenouille Goliath, le crapaud buffle et le triton à crête sont plus petits."
+    "category": "Science",
+    "difficulty": "difficile",
+    "description": "Le néodyme, symbolisé par Nd, est un métal rare utilisé dans les aimants puissants et les lasers."
   },
   {
-    "id": "1699",
-    "question": "Quel est la capitale de Taïwan ?",
-    "answer": "Taipei",
+    "id": "398",
+    "question": "Dans Hollow Knight, quel est le nom du royaume où se déroule l’aventure ?",
+    "answer": "Hallownest",
     "badAnswers": [
-      "Kaohsiung",
-      "Tainan",
-      "Taichung"
-    ],
-    "category": "Géographie",
-    "difficulty": "facile",
-    "description": "Taipei, capitale de Taïwan, est connue pour sa tour Taipei 101, ses marchés de nuit et ses temples."
-  },
-  {
-    "id": "783",
-    "question": "Dans The Witcher 3: Wild Hunt, quel est le nom de la sorcière rousse de Velen ?",
-    "answer": "Keira Metz",
-    "badAnswers": [
-      "Yennefer",
-      "Triss",
-      "Ciri"
+      "Dirtmouth",
+      "Pharloom",
+      "Deepnest"
     ],
     "category": "Jeux vidéo",
     "difficulty": "normal",
-    "description": "Keira Metz est la sorcière rousse de Velen dans The Witcher 3: Wild Hunt, alliée de Geralt. Yennefer et Triss sont d'autres sorcières, et Ciri est sa fille adoptive."
+    "description": "Hollow Knight se déroule dans le royaume souterrain de Hallownest, un monde sombre et complexe peuplé d’insectes. Dirtmouth est une ville de Hallownest, Deepnest une région, et Pharloom est le cadre de Hollow Knight: Silksong, pas du jeu original."
   },
   {
-    "id": "1174",
-    "question": "Quel est la capitale de l'Ouganda ?",
-    "answer": "Kampala",
+    "id": "1528",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1950 ?",
+    "answer": "All About Eve",
     "badAnswers": [
-      "Gulu",
-      "Jinja",
-      "Mbale"
+      "Sunset Boulevard",
+      "Born Yesterday",
+      "King Solomon's Mines"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "All About Eve, réalisé par Joseph L. Mankiewicz, a remporté l'Oscar du meilleur film en 1950, un drame sur la rivalité dans le théâtre."
+  },
+  {
+    "id": "98",
+    "question": "Comment s'appelle le petit-fils de Raymond Poulidor ?",
+    "answer": "Mathieu van der Poel",
+    "badAnswers": [
+      "Thibault Pinot",
+      "Romain Bardet",
+      "Victor Lafay"
+    ],
+    "category": "Sports",
+    "difficulty": "normal",
+    "description": "Mathieu van der Poel, coureur cycliste néerlandais, est le petit-fils de Raymond Poulidor, légende du cyclisme français. Thibault Pinot, Romain Bardet et Victor Lafay sont d'autres cyclistes français."
+  },
+  {
+    "id": "90",
+    "question": "Quelle est la capitale du Canada ?",
+    "answer": "Ottawa",
+    "badAnswers": [
+      "Toronto",
+      "Montréal",
+      "Vancouver"
     ],
     "category": "Géographie",
     "difficulty": "normal",
-    "description": "Kampala, capitale de l'Ouganda, est une ville animée située près du lac Victoria, centre économique et culturel du pays."
+    "description": "Choix de compromis en 1857 entre Toronto (anglophone) et Québec (francophone), Ottawa se situe dans la province majoritairement anglophone de l'Ontario, à la frontière avec le Québec."
   },
   {
-    "id": "22",
-    "question": "Quelle ville est surnommée 'la Grosse Pomme' ?",
-    "answer": "New York",
+    "id": "1165",
+    "question": "Quel est la capitale du Ghana ?",
+    "answer": "Accra",
     "badAnswers": [
-      "Paris",
-      "Londres",
-      "Tokyo"
+      "Kumasi",
+      "Tamale",
+      "Sekondi"
     ],
     "category": "Géographie",
     "difficulty": "facile",
-    "description": "Ce surnom date des années 1920 quand un journaliste sportif l'utilisa pour désigner les prix hippiques new-yorkais."
+    "description": "Accra, capitale du Ghana, est une ville côtière dynamique, centre économique et culturel de l'Afrique de l'Ouest."
   },
   {
-    "id": "1178",
-    "question": "Quel est la capitale du Zimbabwe ?",
-    "answer": "Harare",
+    "id": "152",
+    "question": "Quel est l'acteur principal de la série Breaking Bad ?",
+    "answer": "Bryan Cranston",
     "badAnswers": [
-      "Bulawayo",
-      "Gweru",
-      "Mutare"
+      "Josh Radnor",
+      "Matt Damon",
+      "Andrew Lincoln"
     ],
-    "category": "Géographie",
+    "category": "Séries",
     "difficulty": "normal",
-    "description": "Harare, capitale du Zimbabwe, est une ville moderne connue pour ses musées, ses parcs et son rôle économique en Afrique australe."
+    "description": "Bryan Cranston incarne Walter White, professeur de chimie devenu trafiquant de drogue dans 'Breaking Bad'. Josh Radnor joue dans 'How I Met Your Mother', Matt Damon est une star de cinéma, et Andrew Lincoln dans 'The Walking Dead'."
   }
 ]
