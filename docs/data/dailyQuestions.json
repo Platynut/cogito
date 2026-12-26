@@ -1,132 +1,132 @@
 [
   {
-    "id": "1002",
-    "question": "Qui est considéré comme le premier Européen à avoir 'découvert' la Nouvelle-Zélande ?",
-    "answer": "Abel Tasman",
+    "id": "537",
+    "question": "Dans Dota 2, quel héros est connu pour son sort Requiem of Souls ?",
+    "answer": "Shadow Fiend",
     "badAnswers": [
-      "Christophe Colomb",
-      "Jeanne Baré",
-      "John Cabot"
+      "Necrophos",
+      "Lich",
+      "Death Prophet"
     ],
-    "category": "Histoire",
+    "category": "Jeux vidéo",
     "difficulty": "normal",
-    "description": "Abel Tasman, explorateur néerlandais, fut le premier Européen à apercevoir la Nouvelle-Zélande en 1642, bien que les Maoris y vivaient déjà depuis des siècles."
+    "description": "Shadow Fiend est un héros de Dota 2 connu pour son sort ultime Requiem of Souls, libérant des vagues d'énergie destructrice. Necrophos, Lich et Death Prophet ont d'autres sorts ultimes."
   },
   {
-    "id": "1404",
-    "question": "Quel est la capitale de l'Ouzbékistan ?",
-    "answer": "Tachkent",
+    "id": "903",
+    "question": "Dans The Legend of Zelda: Ocarina of Time, quel est le nom du cheval de Link ?",
+    "answer": "Epona",
     "badAnswers": [
-      "Samarcande",
-      "Boukhara",
-      "Khiva"
+      "Navi",
+      "Tatl",
+      "Midna"
+    ],
+    "category": "Jeux vidéo",
+    "difficulty": "facile",
+    "description": "Epona est le cheval de Link dans The Legend of Zelda: Ocarina of Time, utilisé pour voyager. Navi, Tatl et Midna sont des compagnons dans d'autres jeux Zelda."
+  },
+  {
+    "id": "1537",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 1948 ?",
+    "answer": "Hamlet",
+    "badAnswers": [
+      "The Treasure of the Sierra Madre",
+      "Johnny Belinda",
+      "The Red Shoes"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "Hamlet, réalisé par Laurence Olivier, a remporté l'Oscar du meilleur film en 1948, une adaptation de la tragédie de Shakespeare."
+  },
+  {
+    "id": "606",
+    "question": "Quel dieu japonais est le protecteur des guerriers et de la guerre ?",
+    "answer": "Hachiman",
+    "badAnswers": [
+      "Susanoo",
+      "Raijin",
+      "Ebisu"
+    ],
+    "category": "Mythologie",
+    "difficulty": "normal",
+    "description": "Hachiman est le défenseur des îles japonaises et protecteur des guerriers."
+  },
+  {
+    "id": "198",
+    "question": "Combien de temps dure le mandat du président des États-Unis ?",
+    "answer": "4 ans",
+    "badAnswers": [
+      "5 ans",
+      "6 ans",
+      "7 ans"
+    ],
+    "category": "Politique",
+    "difficulty": "facile",
+    "description": "Le président américain est élu pour un mandat de 4 ans, renouvelable une fois. En France, le mandat est de 5 ans, et 6 ans pour certains sénateurs."
+  },
+  {
+    "id": "1017",
+    "question": "Quel est le nom du vaisseau spatial dans le film Alien (1979) ?",
+    "answer": "Nostromo",
+    "badAnswers": [
+      "Sulaco",
+      "Prometheus",
+      "Auriga"
+    ],
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "Le Nostromo est le vaisseau spatial commercial dans Alien (1979), où l'équipage rencontre le xénomorphe mortel pour la première fois."
+  },
+  {
+    "id": "1289",
+    "question": "Quel est le nom de l'élément chimique avec le symbole Ge ?",
+    "answer": "Germanium",
+    "badAnswers": [
+      "Gallium",
+      "Gadolinium",
+      "Graphite"
+    ],
+    "category": "Science",
+    "difficulty": "normal",
+    "description": "Le germanium, symbolisé par Ge, est un semi-conducteur utilisé dans l'électronique, notamment dans les transistors et les fibres optiques."
+  },
+  {
+    "id": "616",
+    "question": "Quel est le nom du plus grand lac d'Amérique du Sud ?",
+    "answer": "Lac Titicaca",
+    "badAnswers": [
+      "Lac Maracaibo",
+      "Lac de Patzcuaro",
+      "Lac de Nicaragua"
     ],
     "category": "Géographie",
     "difficulty": "normal",
-    "description": "Tachkent, capitale de l'Ouzbékistan, est une ville moderne avec des influences soviétiques et des sites historiques comme le bazar Chorsu."
+    "description": "Le lac Titicaca, situé entre le Pérou et la Bolivie, est le plus grand lac d'Amérique du Sud par superficie, à 3 812 mètres d'altitude. Maracaibo, Patzcuaro et Nicaragua sont d'autres lacs, mais plus petits."
   },
   {
-    "id": "1024",
-    "question": "Dans quel jeu vidéo trouve-t-on le personnage Lara Croft ?",
-    "answer": "Tomb Raider",
+    "id": "399",
+    "question": "Quel est la capitale de l’Espagne ?",
+    "answer": "Madrid",
     "badAnswers": [
-      "Uncharted",
-      "Assassin's Creed",
-      "Far Cry"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Lara Croft est l'héroïne emblématique de la série Tomb Raider, une aventurière et archéologue connue pour ses explorations de tombes et de ruines."
-  },
-  {
-    "id": "810",
-    "question": "Quel est le nom du plus grand glacier d'Antarctique ?",
-    "answer": "Glacier Lambert",
-    "badAnswers": [
-      "Glacier Beardmore",
-      "Glacier Ross",
-      "Glacier Pine Island"
+      "Barcelone",
+      "Valence",
+      "Séville"
     ],
     "category": "Géographie",
-    "difficulty": "difficile",
-    "description": "Le glacier Lambert est le plus grand glacier d'Antarctique, s'étendant sur environ 400 km. Beardmore, Ross et Pine Island sont d'autres glaciers antarctiques, mais plus petits."
-  },
-  {
-    "id": "2092",
-    "question": "Quel est le nom de l'auteur de 'La Porte étroite' ?",
-    "answer": "André Gide",
-    "badAnswers": [
-      "Jean-Paul Sartre",
-      "Albert Camus",
-      "Simone de Beauvoir"
-    ],
-    "category": "Livres",
-    "difficulty": "normal",
-    "description": "André Gide a écrit 'La Porte étroite' (1909), un roman sur l'amour et la spiritualité."
-  },
-  {
-    "id": "129",
-    "question": "Quelle est la durée d'une mi-temps dans un match de rugby à XV ?",
-    "answer": "40 min",
-    "badAnswers": [
-      "30 min",
-      "35 min",
-      "45 min"
-    ],
-    "category": "Sports",
-    "difficulty": "normal",
-    "description": "Un match de rugby à XV est divisé en deux mi-temps de 40 minutes chacune. Les autres durées ne correspondent pas aux règles officielles."
-  },
-  {
-    "id": "2116",
-    "question": "Quel est le nom de l'inventeur du premier système de CT scan (tomographie) ?",
-    "answer": "Godfrey Hounsfield",
-    "badAnswers": [
-      "Raymond Damadian",
-      "Paul Lauterbur",
-      "Peter Mansfield"
-    ],
-    "category": "Médecine",
-    "difficulty": "normal",
-    "description": "Godfrey Hounsfield a développé le premier scanner de tomographie en 1971, une avancée majeure en imagerie médicale."
-  },
-  {
-    "id": "83",
-    "question": "Quel jeu vidéo permet de construire avec des blocs ?",
-    "answer": "Minecraft",
-    "badAnswers": [
-      "Terraria",
-      "Roblox",
-      "Fortnite Creative"
-    ],
-    "category": "Jeux vidéo",
     "difficulty": "facile",
-    "description": "Créé par Markus Persson en 2009, Minecraft est le jeu le plus vendu de l'histoire avec plus de 238 millions d'exemplaires en 2023."
+    "description": "Madrid est la capitale de l’Espagne, un centre culturel et politique abritant le Palais royal et le musée du Prado. Barcelone, Valence et Séville sont d’autres grandes villes espagnoles, mais pas la capitale."
   },
   {
-    "id": "1843",
-    "question": "Quel est le nom du groupe qui a chanté 'Break on Through' ?",
-    "answer": "The Doors",
+    "id": "1102",
+    "question": "Quel est le nom du film qui a remporté l'Oscar du meilleur film en 2015 ?",
+    "answer": "Spotlight",
     "badAnswers": [
-      "The Rolling Stones",
-      "The Who",
-      "Led Zeppelin"
+      "The Revenant",
+      "The Big Short",
+      "Mad Max: Fury Road"
     ],
-    "category": "Musique",
-    "difficulty": "facile",
-    "description": "'Break on Through', sorti en 1967 par The Doors, est une chanson rock psychédélique tirée de l'album The Doors."
-  },
-  {
-    "id": "378",
-    "question": "Dans Cyberpunk 2077, quelle est la ville où se déroule l’histoire ?",
-    "answer": "Night City",
-    "badAnswers": [
-      "Neo Tokyo",
-      "Liberty City",
-      "New Vegas"
-    ],
-    "category": "Jeux vidéo",
-    "difficulty": "facile",
-    "description": "Cyberpunk 2077 se déroule à Night City, une métropole futuriste fictive en Californie, connue pour sa technologie avancée et sa criminalité. Neo Tokyo est une ville d’autres œuvres, Liberty City est dans GTA, et New Vegas dans Fallout."
+    "category": "Cinéma",
+    "difficulty": "normal",
+    "description": "Spotlight, réalisé par Tom McCarthy, a remporté l'Oscar du meilleur film en 2015 pour sa reconstitution journalistique d'une enquête sur des abus sexuels au sein de l'Église catholique."
   }
 ]
